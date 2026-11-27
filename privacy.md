@@ -12,9 +12,9 @@ If you allow iOS to share analytics with app developers, Apple may send the deve
 
 ### Data on your iPhone
 
-The app stores on your iPhone the selected place, your favourites, your settings, which in-app hints you have seen and cached forecasts. A place is stored as its name and its coordinates rounded to 2 decimal places (about 1 km).
+The app stores on your iPhone the selected place, your favourites, your settings, which in-app hints you have seen, on how many days you have viewed a forecast (in all and since the last rating request) and the last of those days, whether, on which day and in which app version it last asked you for a rating, and cached forecasts. A searched place or a favourite is stored as the town's name and its published coordinates. My location is stored as its name and its position rounded to 2 decimal places (about 1 km).
 
-The app does not sync this data. The selected place, your favourites, your settings and which in-app hints you have seen are part of your device backup (iCloud or computer) if you make one. Cached forecasts are excluded from backups, and the app keeps them only for the selected place and your favourites.
+The app does not sync this data. The selected place, your favourites, your settings, which in-app hints you have seen and the forecast-day and rating-request record are part of your device backup (iCloud or computer) if you make one. Cached forecasts are excluded from backups, and the app keeps them only for the selected place and your favourites.
 
 ### Weather data from Open-Meteo
 
@@ -26,7 +26,7 @@ Open-Meteo states that it may collect IP addresses for technical reasons, such a
 
 The app uses your location only after you tap My location or Use my location, and only while you use the app. The position is rounded to 2 decimal places (about 1 km) at once. The exact position is never stored or sent.
 
-To show a place name, the app sends the rounded coordinates to Apple's geocoding service. To get the forecast, it sends them to Open-Meteo.
+To show a place name, the app sends the rounded coordinates to Apple's geocoding service. To get the forecast, it sends them to Open-Meteo. When you add My location to your favourites, the app sends the place name, not your coordinates, to Open-Meteo to find the matching town.
 
 ### Deleting your data
 
@@ -38,7 +38,7 @@ Tips are optional in-app purchases that unlock nothing. Apple processes the paym
 
 ### Links
 
-Links in the app, such as the data sources, this policy on the web and Help, open in your browser. Those websites have their own privacy policies.
+Links in the app, such as the data sources, this policy on the web and Help, open in your browser. Those websites have their own privacy policies. Rate Meteogram opens the App Store. Share Meteogram opens the iOS share sheet; the app shares only its App Store link and one sentence, and only where you choose.
 
 ### Contact
 
@@ -48,7 +48,7 @@ For questions about privacy, use the Help link in Settings under About, or the c
 
 If this policy changes, the new version with a new date is published in the app and on the web.
 
-Last updated: 16 November 2026
+Last updated: 26 November 2026
 
 ## Polski
 
@@ -58,9 +58,9 @@ Jeśli pozwolisz iOS udostępniać analizy deweloperom aplikacji, Apple może pr
 
 ### Dane na Twoim iPhonie
 
-Aplikacja przechowuje na Twoim iPhonie wybrane miejsce, ulubione, ustawienia, informację o tym, które podpowiedzi w aplikacji już widziałeś, i zapisane prognozy. Miejsce jest zapisywane jako nazwa i współrzędne zaokrąglone do 2 miejsc po przecinku (około 1 km).
+Aplikacja przechowuje na Twoim iPhonie wybrane miejsce, ulubione, ustawienia, informację o tym, które podpowiedzi w aplikacji już widziałeś, liczbę dni, w których oglądałeś prognozę (łącznie i od ostatniej prośby o ocenę), i ostatni z tych dni, informację, czy, kiedy i w której wersji aplikacja ostatnio prosiła Cię o ocenę, oraz zapisane prognozy. Wyszukane miejsce lub ulubione jest zapisywane jako nazwa miejscowości i jej opublikowane współrzędne. Moja lokalizacja jest zapisywana jako nazwa i pozycja zaokrąglona do 2 miejsc po przecinku (około 1 km).
 
-Aplikacja nie synchronizuje tych danych. Wybrane miejsce, ulubione, ustawienia i informacja o widzianych podpowiedziach są częścią kopii zapasowej urządzenia (iCloud lub komputer), jeśli ją tworzysz. Zapisane prognozy są wyłączone z kopii zapasowych, a aplikacja przechowuje je tylko dla wybranego miejsca i ulubionych.
+Aplikacja nie synchronizuje tych danych. Wybrane miejsce, ulubione, ustawienia, informacja o widzianych podpowiedziach oraz zapis dni z prognozą i próśb o ocenę są częścią kopii zapasowej urządzenia (iCloud lub komputer), jeśli ją tworzysz. Zapisane prognozy są wyłączone z kopii zapasowych, a aplikacja przechowuje je tylko dla wybranego miejsca i ulubionych.
 
 ### Dane pogodowe z Open-Meteo
 
@@ -72,7 +72,7 @@ Open-Meteo informuje, że może zbierać adresy IP z przyczyn technicznych, taki
 
 Aplikacja używa Twojej lokalizacji tylko po stuknięciu Moja lokalizacja lub Użyj mojej lokalizacji i tylko podczas korzystania z aplikacji. Pozycja jest od razu zaokrąglana do 2 miejsc po przecinku (około 1 km). Dokładna pozycja nigdy nie jest zapisywana ani wysyłana.
 
-Aby pokazać nazwę miejsca, aplikacja wysyła zaokrąglone współrzędne do usługi geokodowania Apple. Aby pobrać prognozę, wysyła je do Open-Meteo.
+Aby pokazać nazwę miejsca, aplikacja wysyła zaokrąglone współrzędne do usługi geokodowania Apple. Aby pobrać prognozę, wysyła je do Open-Meteo. Gdy dodajesz Moją lokalizację do ulubionych, aplikacja wysyła do Open-Meteo nazwę miejsca, a nie Twoje współrzędne, aby znaleźć pasującą miejscowość.
 
 ### Usuwanie danych
 
@@ -84,7 +84,7 @@ Napiwki to dobrowolne zakupy w aplikacji, które niczego nie odblokowują. Płat
 
 ### Linki
 
-Linki w aplikacji, na przykład do źródeł danych, tej polityki w internecie i Pomocy, otwierają się w przeglądarce. Te strony mają własne polityki prywatności.
+Linki w aplikacji, na przykład do źródeł danych, tej polityki w internecie i Pomocy, otwierają się w przeglądarce. Te strony mają własne polityki prywatności. Oceń Meteogram otwiera App Store. Poleć Meteogram otwiera systemowe udostępnianie; aplikacja udostępnia tylko swój link do App Store i jedno zdanie, i tylko tam, gdzie wybierzesz.
 
 ### Kontakt
 
@@ -94,4 +94,4 @@ W sprawie prywatności użyj linku Pomoc w Ustawieniach, w sekcji Informacje, lu
 
 Jeśli ta polityka się zmieni, nowa wersja z nową datą zostanie opublikowana w aplikacji i w internecie.
 
-Ostatnia aktualizacja: 16 listopada 2026
+Ostatnia aktualizacja: 26 listopada 2026
