@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meteogram: hourly forecast on one chart</title>
+<meta name="description" content="Meteogram for iPhone shows the hourly weather forecast for any place as a classic meteogram. Free, without ads, without an account and without tracking.">
+<link rel="canonical" href="https://rafalpienkowski.github.io/Meteogram/en-gb/">
+<link rel="alternate" hreflang="en-US" href="https://rafalpienkowski.github.io/Meteogram/">
+<link rel="alternate" hreflang="en-GB" href="https://rafalpienkowski.github.io/Meteogram/en-gb/">
+<link rel="alternate" hreflang="pl" href="https://rafalpienkowski.github.io/Meteogram/pl/">
+<link rel="alternate" hreflang="de" href="https://rafalpienkowski.github.io/Meteogram/de/">
+<link rel="alternate" hreflang="fr" href="https://rafalpienkowski.github.io/Meteogram/fr/">
+<link rel="alternate" hreflang="it" href="https://rafalpienkowski.github.io/Meteogram/it/">
+<link rel="alternate" hreflang="es" href="https://rafalpienkowski.github.io/Meteogram/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://rafalpienkowski.github.io/Meteogram/pt-br/">
+<link rel="alternate" hreflang="nb" href="https://rafalpienkowski.github.io/Meteogram/nb/">
+<link rel="alternate" hreflang="sv" href="https://rafalpienkowski.github.io/Meteogram/sv/">
+<link rel="alternate" hreflang="cs" href="https://rafalpienkowski.github.io/Meteogram/cs/">
+<link rel="alternate" hreflang="sk" href="https://rafalpienkowski.github.io/Meteogram/sk/">
+<link rel="alternate" hreflang="hu" href="https://rafalpienkowski.github.io/Meteogram/hu/">
+<link rel="alternate" hreflang="ro" href="https://rafalpienkowski.github.io/Meteogram/ro/">
+<link rel="alternate" hreflang="nl" href="https://rafalpienkowski.github.io/Meteogram/nl/">
+<link rel="alternate" hreflang="da" href="https://rafalpienkowski.github.io/Meteogram/da/">
+<link rel="alternate" hreflang="fi" href="https://rafalpienkowski.github.io/Meteogram/fi/">
+<link rel="alternate" hreflang="x-default" href="https://rafalpienkowski.github.io/Meteogram/">
+<link rel="icon" type="image/png" href="../assets/icon.png">
+<style>
+:root{color-scheme:light dark;--bg:#fff;--fg:#1c1c1e;--muted:#5b5f66;--accent:#1f66c8;--line:#d9dde3;--card:#f4f6f9}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f2f2f7;--muted:#a1a6ad;--accent:#6aa8ff;--line:#38383a;--card:#1c1c1e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.5 -apple-system,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.wrap{max-width:46rem;margin:0 auto;padding:0 16px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;padding:8px 0;border-bottom:1px solid var(--line)}
+.nav-label{font-size:15px;color:var(--muted)}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:2px}
+nav a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;font-size:26px;line-height:1;text-decoration:none;border-radius:10px}
+nav a[aria-current]{outline:2px solid var(--accent);outline-offset:-2px;background:var(--card)}
+.hero{text-align:center;padding:32px 0 8px}
+.icon{width:96px;height:96px;border-radius:22px}
+h1{font-size:2.2rem;margin:12px 0 4px}
+.pitch{font-size:1.15rem;margin:8px auto;max-width:36rem}
+.muted{color:var(--muted)}
+.badge{display:inline-block;padding:12px}
+.badge img{height:48px;width:auto;display:block}
+h2{font-size:1.35rem;margin:32px 0 8px}
+ul.list{padding-left:1.2em}
+ul.list li{margin:6px 0}
+.soon{background:var(--card);border-radius:12px;padding:4px 16px 8px;margin-top:32px}
+.soon h2{margin-top:16px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:12px 0}
+.shots img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+footer{margin:40px 0 24px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer p{margin:6px 0}
+</style>
+</head>
+<body>
+<header class="wrap">
+<nav aria-label="Language">
+<span class="nav-label" lang="en">Language:</span>
+<ul>
+<li><a href="../" hreflang="en-US" lang="en-US" title="English (US)" aria-label="English (US)">🇺🇸</a></li>
+<li><a href="../en-gb/" hreflang="en-GB" lang="en-GB" title="English (UK)" aria-label="English (UK)" aria-current="page">🇬🇧</a></li>
+<li><a href="../pl/" hreflang="pl" lang="pl" title="Polski" aria-label="Polski">🇵🇱</a></li>
+<li><a href="../de/" hreflang="de" lang="de" title="Deutsch" aria-label="Deutsch">🇩🇪</a></li>
+<li><a href="../fr/" hreflang="fr" lang="fr" title="Français" aria-label="Français">🇫🇷</a></li>
+<li><a href="../it/" hreflang="it" lang="it" title="Italiano" aria-label="Italiano">🇮🇹</a></li>
+<li><a href="../es/" hreflang="es" lang="es" title="Español" aria-label="Español">🇪🇸</a></li>
+<li><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR" title="Português (Brasil)" aria-label="Português (Brasil)">🇧🇷</a></li>
+<li><a href="../nb/" hreflang="nb" lang="nb" title="Norsk bokmål" aria-label="Norsk bokmål">🇳🇴</a></li>
+<li><a href="../sv/" hreflang="sv" lang="sv" title="Svenska" aria-label="Svenska">🇸🇪</a></li>
+<li><a href="../cs/" hreflang="cs" lang="cs" title="Čeština" aria-label="Čeština">🇨🇿</a></li>
+<li><a href="../sk/" hreflang="sk" lang="sk" title="Slovenčina" aria-label="Slovenčina">🇸🇰</a></li>
+<li><a href="../hu/" hreflang="hu" lang="hu" title="Magyar" aria-label="Magyar">🇭🇺</a></li>
+<li><a href="../ro/" hreflang="ro" lang="ro" title="Română" aria-label="Română">🇷🇴</a></li>
+<li><a href="../nl/" hreflang="nl" lang="nl" title="Nederlands" aria-label="Nederlands">🇳🇱</a></li>
+<li><a href="../da/" hreflang="da" lang="da" title="Dansk" aria-label="Dansk">🇩🇰</a></li>
+<li><a href="../fi/" hreflang="fi" lang="fi" title="Suomi" aria-label="Suomi">🇫🇮</a></li>
+</ul>
+</nav>
+</header>
+<main class="wrap">
+<div class="hero">
+<img class="icon" src="../assets/icon.png" alt="" width="96" height="96">
+<h1>Meteogram</h1>
+<p class="pitch">Meteogram for iPhone shows the hourly forecast for any place as a classic meteogram: temperature, precipitation, clouds, wind and pressure on one shared time axis.</p>
+<p class="muted">Free, without ads, without an account and without tracking.</p>
+<a class="badge" href="https://apps.apple.com/app/id6838388566"><img src="../assets/badges/en-GB.svg" alt="Download on the App Store" width="144" height="48"></a>
+</div>
+<section>
+<h2>What it does</h2>
+<ul class="list">
+<li>Stacked panels for temperature with dew point, rain and snow, low, mid and high clouds, wind with gusts and direction, and air pressure.</li>
+<li>Touch and drag across the chart, or tap it, to read the values for any hour.</li>
+<li>Weather models are combined automatically hour by hour, and the chart shows where the data comes from. You can also pick a single model.</li>
+<li>Search for a city, save favourites, or use My location (optional, asked only when you tap it).</li>
+<li>The latest forecast is saved on your iPhone, so it opens instantly and works offline.</li>
+<li>Light and dark mode, Dynamic Type and VoiceOver support.</li>
+<li>In English and Polish.</li>
+</ul>
+</section>
+<section>
+<h2>Screenshots</h2>
+<div class="shots">
+<img src="../assets/screenshots/en/1.jpg" alt="Forecast chart in light mode" width="600" height="1303" loading="lazy">
+<img src="../assets/screenshots/en/2.jpg" alt="Values of every panel for the selected hour" width="600" height="1303" loading="lazy">
+<img src="../assets/screenshots/en/3.jpg" alt="Forecast chart in dark mode" width="600" height="1303" loading="lazy">
+</div>
+</section>
+<section class="soon">
+<h2>Planned for version 1.1</h2>
+<p class="muted">In the works, not available yet.</p>
+<ul class="list">
+<li>Home Screen and Lock Screen widgets</li>
+<li>Feels-like temperature</li>
+<li>Share the chart as an image</li>
+<li>A version for iPad</li>
+<li>14 more European languages</li>
+<li>Alternative app icons</li>
+</ul>
+</section>
+</main>
+<footer class="wrap">
+<p><a href="../privacy">Privacy policy</a> · <a href="../support">Support</a></p>
+<p>Weather data: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0)</p>
+<p lang="en">Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+</footer>
+</body>
+</html>

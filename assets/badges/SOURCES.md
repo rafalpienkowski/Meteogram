@@ -2,11 +2,12 @@
 
 Apple's official black "Download on the App Store" badges, one per site language, downloaded on 2026-11-27 (owner approval 2026-11-27) from Apple's marketing tools and committed unmodified, byte for byte as served. Apple's App Store marketing guidelines apply: never modify, recolour, angle or animate a badge.
 
-Download URL pattern: `https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/<locale>`. Norwegian Bokmal uses Apple's `no-no` badge (Apple has no `nb-no` badge).
+Download URL pattern: `https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/<locale>`. Norwegian Bokmal uses Apple's `no-no` badge (Apple has no `nb-no` badge). Apple has one English badge (`en-us`, titled US-UK) and no `en-gb` badge, so `en-US.svg` and `en-GB.svg` are both that download (the second fetched on 2026-11-27 for the UK page, owner decision of the same day).
 
 | File | Apple locale | SHA-256 |
 |---|---|---|
-| en.svg | en-us | a26fc5b38380272c92e9019a2eb8b45542a66814b3e2b203772db8904b9fb99f |
+| en-US.svg | en-us | a26fc5b38380272c92e9019a2eb8b45542a66814b3e2b203772db8904b9fb99f |
+| en-GB.svg | en-us | a26fc5b38380272c92e9019a2eb8b45542a66814b3e2b203772db8904b9fb99f |
 | pl.svg | pl-pl | da8b2cc13afd456e9000a8d2d061eee9c505bd6c8e66de1b40c02c2570fb1442 |
 | de.svg | de-de | 4f2967e1f642dd16eec36ac4022f07b7a881cab6301a13be3a4ccfcd3206a614 |
 | fr.svg | fr-fr | 86b6a05f6c8ac9e9a0637edf4f15420d06c8c7bc69662792a46793c1f948b023 |
