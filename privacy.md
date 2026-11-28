@@ -12,9 +12,9 @@ If you allow iOS to share analytics with app developers, Apple may send the deve
 
 ### Data on your iPhone
 
-The app stores on your iPhone the selected place, your favourites, your settings, which in-app hints you have seen, on how many days you have viewed a forecast (in all and since the last rating request) and the last of those days, whether, on which day and in which app version it last asked you for a rating, and cached forecasts. A searched place or a favourite is stored as the town's name and its published coordinates. My location is stored as its name and its position rounded to 2 decimal places (about 1 km).
+The app stores on your iPhone the selected place, your favourites, your settings, which in-app hints you have seen, on how many days you have viewed a forecast (in all and since the last rating request) and the last of those days, whether, on which day and in which app version it last asked you for a rating, which version of the What's new screen you have seen, the date you first opened the app, when it last showed the support card, and cached forecasts. A searched place or a favourite is stored as the town's name and its published coordinates. My location is stored as its name and its position rounded to 2 decimal places (about 1 km).
 
-The app does not sync this data. The selected place, your favourites, your settings, which in-app hints you have seen and the forecast-day and rating-request record are part of your device backup (iCloud or computer) if you make one. Cached forecasts are excluded from backups, and the app keeps them only for the selected place and your favourites.
+The app does not sync this data. The selected place, your favourites, your settings, which in-app hints you have seen, the forecast-day and rating-request record and the What's new and support card record are part of your device backup (iCloud or computer) if you make one. Cached forecasts are excluded from backups, and the app keeps them only for the selected place and your favourites.
 
 ### Weather data from Open-Meteo
 
@@ -48,7 +48,7 @@ For questions about privacy, use the Help link in Settings under About, or the c
 
 If this policy changes, the new version with a new date is published in the app and on the web.
 
-Last updated: 27 November 2026
+Last updated: 28 November 2026
 
 ## Polski
 
@@ -58,9 +58,9 @@ Jeśli pozwolisz iOS udostępniać analizy deweloperom aplikacji, Apple może pr
 
 ### Dane na Twoim iPhonie
 
-Aplikacja przechowuje na Twoim iPhonie wybrane miejsce, ulubione, ustawienia, informację o tym, które podpowiedzi w aplikacji już widziałeś, liczbę dni, w których oglądałeś prognozę (łącznie i od ostatniej prośby o ocenę), i ostatni z tych dni, informację, czy, kiedy i w której wersji aplikacja ostatnio prosiła Cię o ocenę, oraz zapisane prognozy. Wyszukane miejsce lub ulubione jest zapisywane jako nazwa miejscowości i jej opublikowane współrzędne. Moja lokalizacja jest zapisywana jako nazwa i pozycja zaokrąglona do 2 miejsc po przecinku (około 1 km).
+Aplikacja przechowuje na Twoim iPhonie wybrane miejsce, ulubione, ustawienia, informację o tym, które podpowiedzi w aplikacji już widziałeś, liczbę dni, w których oglądałeś prognozę (łącznie i od ostatniej prośby o ocenę), i ostatni z tych dni, informację, czy, kiedy i w której wersji aplikacja ostatnio prosiła Cię o ocenę, którą wersję ekranu „Co nowego” już widziałeś, datę pierwszego uruchomienia aplikacji, informację, kiedy ostatnio pokazała kartę wsparcia, oraz zapisane prognozy. Wyszukane miejsce lub ulubione jest zapisywane jako nazwa miejscowości i jej opublikowane współrzędne. Moja lokalizacja jest zapisywana jako nazwa i pozycja zaokrąglona do 2 miejsc po przecinku (około 1 km).
 
-Aplikacja nie synchronizuje tych danych. Wybrane miejsce, ulubione, ustawienia, informacja o widzianych podpowiedziach oraz zapis dni z prognozą i próśb o ocenę są częścią kopii zapasowej urządzenia (iCloud lub komputer), jeśli ją tworzysz. Zapisane prognozy są wyłączone z kopii zapasowych, a aplikacja przechowuje je tylko dla wybranego miejsca i ulubionych.
+Aplikacja nie synchronizuje tych danych. Wybrane miejsce, ulubione, ustawienia, informacja o widzianych podpowiedziach, zapis dni z prognozą i próśb o ocenę oraz zapis ekranu „Co nowego” i karty wsparcia są częścią kopii zapasowej urządzenia (iCloud lub komputer), jeśli ją tworzysz. Zapisane prognozy są wyłączone z kopii zapasowych, a aplikacja przechowuje je tylko dla wybranego miejsca i ulubionych.
 
 ### Dane pogodowe z Open-Meteo
 
@@ -94,4 +94,4 @@ W sprawie prywatności użyj linku Pomoc w Ustawieniach, w sekcji Informacje, lu
 
 Jeśli ta polityka się zmieni, nowa wersja z nową datą zostanie opublikowana w aplikacji i w internecie.
 
-Ostatnia aktualizacja: 27 listopada 2026
+Ostatnia aktualizacja: 28 listopada 2026
