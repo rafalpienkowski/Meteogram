@@ -38,7 +38,7 @@ Tips are optional in-app purchases that unlock nothing. Apple processes the paym
 
 ### Links
 
-Links in the app, such as the data sources, this policy on the web and Help, open in your browser. Those websites have their own privacy policies. Rate Meteogram opens the App Store. Share Meteogram opens the iOS share sheet; the app shares only its App Store link and one sentence, and only where you choose. Share chart creates on your iPhone an image of the visible forecast with the place name, the time range, the time of the forecast data and the data sources, and opens the iOS share sheet with one sentence and the App Store link of Meteogram. The image contains no coordinates and is kept only as a temporary file until the app next starts, and the app sends it nowhere unless you choose a destination. Saving the image to Photos asks for your permission first.
+Links in the app, such as the data sources, this policy on the web and Help, open in your browser. Those websites have their own privacy policies. Rate Meteogram opens the App Store. Share Meteogram opens the iOS share sheet; the app shares only its App Store link and one sentence, and only where you choose. Share chart creates on your iPhone an image of the visible forecast with the place name, the time range, the time of the forecast data and the data sources, and opens the iOS share sheet with a short message that names the place and gives the App Store link of Meteogram. The image contains no coordinates and is kept only as a temporary file until the app next starts, and the app sends it nowhere unless you choose a destination. Saving the image to Photos asks for your permission first.
 
 ### Contact
 
@@ -48,7 +48,7 @@ For questions about privacy, use the Help link in Settings under About, or the c
 
 If this policy changes, the new version with a new date is published in the app and on the web.
 
-Last updated: 28 November 2026
+Last updated: 30 November 2026
 
 ## Polski
 
@@ -84,7 +84,7 @@ Napiwki to dobrowolne zakupy w aplikacji, które niczego nie odblokowują. Płat
 
 ### Linki
 
-Linki w aplikacji, na przykład do źródeł danych, tej polityki w internecie i Pomocy, otwierają się w przeglądarce. Te strony mają własne polityki prywatności. Oceń Meteogram otwiera App Store. Poleć Meteogram otwiera systemowe udostępnianie; aplikacja udostępnia tylko swój link do App Store i jedno zdanie, i tylko tam, gdzie wybierzesz. Udostępnij wykres tworzy na Twoim iPhonie obraz widocznej prognozy z nazwą miejsca, zakresem czasu, czasem danych prognozy i źródłami danych oraz otwiera systemowe udostępnianie z jednym zdaniem i linkiem do Meteogramu w App Store. Obraz nie zawiera współrzędnych i jest przechowywany tylko jako plik tymczasowy do następnego uruchomienia aplikacji, a aplikacja nigdzie go nie wysyła, chyba że sam wybierzesz miejsce docelowe. Zapisanie obrazu w Zdjęciach wymaga najpierw Twojej zgody.
+Linki w aplikacji, na przykład do źródeł danych, tej polityki w internecie i Pomocy, otwierają się w przeglądarce. Te strony mają własne polityki prywatności. Oceń Meteogram otwiera App Store. Poleć Meteogram otwiera systemowe udostępnianie; aplikacja udostępnia tylko swój link do App Store i jedno zdanie, i tylko tam, gdzie wybierzesz. Udostępnij wykres tworzy na Twoim iPhonie obraz widocznej prognozy z nazwą miejsca, zakresem czasu, czasem danych prognozy i źródłami danych oraz otwiera systemowe udostępnianie z krótką wiadomością z nazwą miejsca i linkiem do Meteogramu w App Store. Obraz nie zawiera współrzędnych i jest przechowywany tylko jako plik tymczasowy do następnego uruchomienia aplikacji, a aplikacja nigdzie go nie wysyła, chyba że sam wybierzesz miejsce docelowe. Zapisanie obrazu w Zdjęciach wymaga najpierw Twojej zgody.
 
 ### Kontakt
 
@@ -94,4 +94,4 @@ W sprawie prywatności użyj linku Pomoc w Ustawieniach, w sekcji Informacje, lu
 
 Jeśli ta polityka się zmieni, nowa wersja z nową datą zostanie opublikowana w aplikacji i w internecie.
 
-Ostatnia aktualizacja: 28 listopada 2026
+Ostatnia aktualizacja: 30 listopada 2026
