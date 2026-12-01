@@ -17,11 +17,13 @@ This website (meteogram.dev) uses Cloudflare Web Analytics to count visits. It s
 
 The app stores on your iPhone the selected place, your favourites, your settings, which in-app hints you have seen, on how many days you have viewed a forecast (in all and since the last rating request) and the last of those days, whether, on which day and in which app version it last asked you for a rating, which version of the What's new screen you have seen, the date you first opened the app, when it last showed the support card, and cached forecasts. A searched place or a favourite is stored as the town's name and its published coordinates. My location is stored as its name and its position rounded to 2 decimal places (about 1 km).
 
-The app does not sync this data. The selected place, your favourites, your settings, which in-app hints you have seen, the forecast-day and rating-request record and the What's new and support card record are part of your device backup (iCloud or computer) if you make one. Cached forecasts are excluded from backups, and the app keeps them only for the selected place and your favourites.
+The app does not sync this data. The selected place, your favourites, your settings, which in-app hints you have seen, the forecast-day and rating-request record and the What's new and support card record are part of your device backup (iCloud or computer) if you make one. Cached forecasts are excluded from backups, and the app keeps them only for the selected place, your favourites and the last place found with My location.
 
 ### Weather data from Open-Meteo
 
 To get forecasts and search for places, the app connects to Open-Meteo, a service of OpenMeteo GmbH (Switzerland). Each forecast request contains the coordinates of the place, rounded to 2 decimal places. A city search sends the text you type and the app language. Like every internet connection, each request also shows your device's IP address to the server.
+
+Widgets: if you add a Meteogram widget, the app shares the forecasts it has stored and your list of places with the widget on your device. The widget may download a forecast for its place from Open-Meteo in the same way as the app (coordinates rounded to about 1 km). Lock Screen widgets show the place name and forecast on the locked screen. Nothing leaves your device except these forecast requests.
 
 Open-Meteo states that it may collect IP addresses for technical reasons, such as server maintenance or preventing misuse, that its web server logs may contain geographical coordinates, that it does not share this data with third parties and that it deletes all log files after 90 days.
 
@@ -67,11 +69,13 @@ Ta strona (meteogram.dev) liczy odwiedziny przez Cloudflare Web Analytics. Nie z
 
 Aplikacja przechowuje na Twoim iPhonie wybrane miejsce, ulubione, ustawienia, informację o tym, które podpowiedzi w aplikacji już widziałeś, liczbę dni, w których oglądałeś prognozę (łącznie i od ostatniej prośby o ocenę), i ostatni z tych dni, informację, czy, kiedy i w której wersji aplikacja ostatnio prosiła Cię o ocenę, którą wersję ekranu „Co nowego” już widziałeś, datę pierwszego uruchomienia aplikacji, informację, kiedy ostatnio pokazała kartę wsparcia, oraz zapisane prognozy. Wyszukane miejsce lub ulubione jest zapisywane jako nazwa miejscowości i jej opublikowane współrzędne. Moja lokalizacja jest zapisywana jako nazwa i pozycja zaokrąglona do 2 miejsc po przecinku (około 1 km).
 
-Aplikacja nie synchronizuje tych danych. Wybrane miejsce, ulubione, ustawienia, informacja o widzianych podpowiedziach, zapis dni z prognozą i próśb o ocenę oraz zapis ekranu „Co nowego” i karty wsparcia są częścią kopii zapasowej urządzenia (iCloud lub komputer), jeśli ją tworzysz. Zapisane prognozy są wyłączone z kopii zapasowych, a aplikacja przechowuje je tylko dla wybranego miejsca i ulubionych.
+Aplikacja nie synchronizuje tych danych. Wybrane miejsce, ulubione, ustawienia, informacja o widzianych podpowiedziach, zapis dni z prognozą i próśb o ocenę oraz zapis ekranu „Co nowego” i karty wsparcia są częścią kopii zapasowej urządzenia (iCloud lub komputer), jeśli ją tworzysz. Zapisane prognozy są wyłączone z kopii zapasowych, a aplikacja przechowuje je tylko dla wybranego miejsca, ulubionych i ostatniego miejsca znalezionego przez Moją lokalizację.
 
 ### Dane pogodowe z Open-Meteo
 
 Aby pobierać prognozy i wyszukiwać miejsca, aplikacja łączy się z Open-Meteo, usługą firmy OpenMeteo GmbH (Szwajcaria). Każde zapytanie o prognozę zawiera współrzędne miejsca zaokrąglone do 2 miejsc po przecinku. Wyszukiwanie miasta wysyła wpisany tekst i język aplikacji. Jak każde połączenie z internetem, każde zapytanie pokazuje też serwerowi adres IP Twojego urządzenia.
+
+Widżety: jeśli dodasz widżet Meteogramu, aplikacja udostępnia mu na Twoim urządzeniu zapisane prognozy i listę Twoich miejsc. Widżet może pobrać prognozę dla swojego miejsca z Open-Meteo tak samo jak aplikacja (współrzędne zaokrąglone do około 1 km). Widżety na ekranie blokady pokazują nazwę miejsca i prognozę na zablokowanym ekranie. Poza tymi zapytaniami o prognozę nic nie opuszcza Twojego urządzenia.
 
 Open-Meteo informuje, że może zbierać adresy IP z przyczyn technicznych, takich jak utrzymanie serwerów lub zapobieganie nadużyciom, że logi jego serwerów mogą zawierać współrzędne geograficzne, że nie udostępnia tych danych stronom trzecim i że usuwa wszystkie logi po 90 dniach.
 
