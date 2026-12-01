@@ -1,5 +1,6 @@
 ---
 title: Meteogram privacy policy
+layout: default
 ---
 
 # Meteogram
@@ -9,6 +10,8 @@ title: Meteogram privacy policy
 Meteogram shows weather forecasts. It has no account, no ads, no analytics, no tracking and no third-party SDKs. The app sends the developer no data.
 
 If you allow iOS to share analytics with app developers, Apple may send the developer crash reports from this app.
+
+This website (meteogram.dev) uses Cloudflare Web Analytics to count visits. It sets no cookies and does not identify or track you. The app itself collects no analytics.
 
 ### Data on your iPhone
 
@@ -44,17 +47,21 @@ Links in the app, such as the data sources, this policy on the web and Help, ope
 
 For questions about privacy, use the Help link in Settings under About, or the contact details on the App Store page. If you contact support, we receive only what you send us.
 
+Send feedback in Settings opens your own mail app with a draft message that contains the app version, the iOS version, the iPhone model and the app language; nothing is sent unless you send that message.
+
 ### Changes
 
 If this policy changes, the new version with a new date is published in the app and on the web.
 
-Last updated: 30 November 2026
+Last updated: 1 December 2026
 
 ## Polski
 
 Meteogram pokazuje prognozy pogody. Aplikacja nie ma kont, reklam, analityki ani śledzenia i nie zawiera zewnętrznych SDK. Aplikacja nie wysyła deweloperowi żadnych danych.
 
 Jeśli pozwolisz iOS udostępniać analizy deweloperom aplikacji, Apple może przesyłać deweloperowi raporty awarii tej aplikacji.
+
+Ta strona (meteogram.dev) liczy odwiedziny przez Cloudflare Web Analytics. Nie zapisuje ciasteczek i nie identyfikuje ani nie śledzi odwiedzających. Sama aplikacja nie zbiera żadnych statystyk.
 
 ### Dane na Twoim iPhonie
 
@@ -90,8 +97,10 @@ Linki w aplikacji, na przykład do źródeł danych, tej polityki w internecie i
 
 W sprawie prywatności użyj linku Pomoc w Ustawieniach, w sekcji Informacje, lub danych kontaktowych na stronie aplikacji w App Store. Jeśli skontaktujesz się z pomocą, otrzymamy tylko to, co nam wyślesz.
 
+Pozycja Wyślij uwagi w Ustawieniach otwiera Twoją aplikację pocztową z wersją roboczą wiadomości, która zawiera wersję aplikacji, wersję iOS, model iPhone'a i język aplikacji; nic nie zostaje wysłane, dopóki nie wyślesz tej wiadomości.
+
 ### Zmiany
 
 Jeśli ta polityka się zmieni, nowa wersja z nową datą zostanie opublikowana w aplikacji i w internecie.
 
-Ostatnia aktualizacja: 30 listopada 2026
+Ostatnia aktualizacja: 1 grudnia 2026
