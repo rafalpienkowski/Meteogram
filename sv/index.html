@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meteogram: timprognos i ett diagram</title>
-<meta name="description" content="Meteogram för iPhone visar timprognosen för vilken plats som helst som ett klassiskt meteogram. Gratis, utan reklam, utan konto och utan spårning.">
+<meta name="description" content="Meteogram för iPhone och iPad visar timprognosen för vilken plats som helst som ett klassiskt meteogram. Gratis, utan reklam, utan konto och utan spårning.">
 <link rel="canonical" href="https://meteogram.dev/sv/">
 <link rel="alternate" hreflang="en-US" href="https://meteogram.dev/">
 <link rel="alternate" hreflang="en-GB" href="https://meteogram.dev/en-gb/">
@@ -24,6 +24,21 @@
 <link rel="alternate" hreflang="da" href="https://meteogram.dev/da/">
 <link rel="alternate" hreflang="fi" href="https://meteogram.dev/fi/">
 <link rel="alternate" hreflang="x-default" href="https://meteogram.dev/">
+<meta name="apple-itunes-app" content="app-id=6838388566">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Meteogram">
+<meta property="og:title" content="Meteogram: timprognos i ett diagram">
+<meta property="og:description" content="Meteogram för iPhone och iPad visar timprognosen för vilken plats som helst som ett klassiskt meteogram. Gratis, utan reklam, utan konto och utan spårning.">
+<meta property="og:url" content="https://meteogram.dev/sv/">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:image" content="https://meteogram.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Meteogram: timprognos i ett diagram">
+<meta name="twitter:description" content="Meteogram för iPhone och iPad visar timprognosen för vilken plats som helst som ett klassiskt meteogram. Gratis, utan reklam, utan konto och utan spårning.">
+<meta name="twitter:image" content="https://meteogram.dev/assets/og.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Meteogram", "description": "Meteogram för iPhone och iPad visar timprognosen för vilken plats som helst som ett klassiskt meteogram. Gratis, utan reklam, utan konto och utan spårning.", "url": "https://meteogram.dev/sv/", "inLanguage": "sv", "operatingSystem": "iOS 17 and later, iPadOS", "applicationCategory": "WeatherApplication", "image": "https://meteogram.dev/assets/og.png", "downloadUrl": "https://apps.apple.com/app/id6838388566", "installUrl": "https://apps.apple.com/app/id6838388566", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Rafał Pieńkowski"}}</script>
 <link rel="icon" type="image/png" href="../assets/icon.png">
 <style>
 :root{color-scheme:light dark;--bg:#fff;--fg:#1c1c1e;--muted:#5b5f66;--accent:#1f66c8;--line:#d9dde3;--card:#f4f6f9}
@@ -41,6 +56,7 @@ nav a[aria-current]{outline:2px solid var(--accent);outline-offset:-2px;backgrou
 .hero{text-align:center;padding:32px 0 8px}
 .icon{width:96px;height:96px;border-radius:22px}
 h1{font-size:2.2rem;margin:12px 0 4px}
+.tagline{font-size:1.3rem;font-weight:600;margin:4px 0}
 .pitch{font-size:1.15rem;margin:8px auto;max-width:36rem}
 .muted{color:var(--muted)}
 .badge{display:inline-block;padding:12px}
@@ -48,9 +64,10 @@ h1{font-size:2.2rem;margin:12px 0 4px}
 h2{font-size:1.35rem;margin:32px 0 8px}
 ul.list{padding-left:1.2em}
 ul.list li{margin:6px 0}
-.soon{background:var(--card);border-radius:12px;padding:4px 16px 8px;margin-top:32px}
-.soon h2{margin-top:16px}
+.new,.next{background:var(--card);border-radius:12px;padding:4px 16px 8px;margin-top:32px}
+.new h2,.next h2{margin-top:16px}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:12px 0}
+.shots-ipad{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .shots img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 footer{margin:40px 0 24px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
 footer p{margin:6px 0}
@@ -86,47 +103,67 @@ footer p{margin:6px 0}
 <div class="hero">
 <img class="icon" src="../assets/icon.png" alt="" width="96" height="96">
 <h1>Meteogram</h1>
-<p class="pitch">Meteogram för iPhone visar timprognosen för vilken plats som helst som ett klassiskt meteogram: temperatur, nederbörd, moln, vind och lufttryck på en gemensam tidsaxel.</p>
+<p class="tagline">Prognosen som ett ärligt diagram</p>
+<p class="pitch">Meteogram för iPhone och iPad visar timprognosen för vilken plats som helst som ett klassiskt meteogram: temperatur, nederbörd, moln, vind och lufttryck på en gemensam tidsaxel.</p>
 <p class="muted">Gratis, utan reklam, utan konto och utan spårning.</p>
 <a class="badge" href="https://apps.apple.com/app/id6838388566"><img src="../assets/badges/sv.svg" alt="Hämta i App Store" width="144" height="48"></a>
 </div>
 <section>
 <h2>Vad appen gör</h2>
 <ul class="list">
-<li>Paneler ovanför varandra: temperatur med daggpunkt, regn och snö, låga, medelhöga och höga moln, vind med byar och riktning samt lufttryck.</li>
+<li>Paneler ovanför varandra: temperatur med upplevd temperatur och daggpunkt, regn och snö, låga, medelhöga och höga moln, vind med byar och riktning samt lufttryck.</li>
 <li>Tryck på diagrammet eller dra fingret över det för att läsa av värdena för valfri timme.</li>
 <li>Vädermodeller kombineras automatiskt timme för timme, och diagrammet visar var data kommer ifrån. Du kan också välja en enda modell.</li>
 <li>Sök efter en stad, spara favoriter eller använd Min plats (valfritt, du tillfrågas först när du trycker på den).</li>
-<li>Den senaste prognosen sparas på iPhone, så den öppnas direkt och fungerar offline.</li>
+<li>Den senaste prognosen sparas på din enhet, så den öppnas direkt och fungerar offline.</li>
 <li>Ljust och mörkt läge, stöd för Dynamic Type och VoiceOver.</li>
-<li>På engelska och polska.</li>
+<li>På 16 språk.</li>
+</ul>
+</section>
+<section class="new">
+<h2>Nytt i version 1.1</h2>
+<ul class="list">
+<li>Widgetar för hemskärmen och låsskärmen, även i StandBy.</li>
+<li>Meteogram för iPad, med fler timmar på den större skärmen.</li>
+<li>Upplevd temperatur, timme för timme.</li>
+<li>Dela diagrammet som bild, med dess datakällor.</li>
+<li>Lägg till Min plats i favoriter med ett tryck.</li>
+<li>Välj en av tre alternativa appsymboler.</li>
+<li>Nu på 16 språk.</li>
 </ul>
 </section>
 <section>
 <h2>Skärmbilder</h2>
-<p class="muted">Skärmbilderna visar den engelska versionen av appen.</p>
 <div class="shots">
-<img src="../assets/screenshots/en/1.jpg" alt="Prognosdiagram i ljust läge" width="600" height="1303" loading="lazy">
-<img src="../assets/screenshots/en/2.jpg" alt="Värden för alla paneler för vald timme" width="600" height="1303" loading="lazy">
-<img src="../assets/screenshots/en/3.jpg" alt="Prognosdiagram i mörkt läge" width="600" height="1303" loading="lazy">
+<img src="../assets/screenshots/sv/1.jpg" alt="Prognosdiagram" width="600" height="1303" loading="lazy">
+<img src="../assets/screenshots/sv/2.jpg" alt="Värden för alla paneler för vald timme" width="600" height="1303" loading="lazy">
+<img src="../assets/screenshots/sv/3.jpg" alt="Widget för hemskärmen med prognosdiagrammet" width="600" height="1303" loading="lazy">
+</div>
+<div class="shots shots-ipad">
+<img src="../assets/screenshots/sv/ipad-1.jpg" alt="Prognosdiagram på iPad" width="900" height="675" loading="lazy">
+<img src="../assets/screenshots/sv/ipad-2.jpg" alt="Värden för vald timme på iPad" width="900" height="675" loading="lazy">
 </div>
 </section>
-<section class="soon">
-<h2>Planerat för version 1.1</h2>
-<p class="muted">Under arbete, inte tillgängligt än.</p>
+<section class="next">
+<h2>På gång</h2>
+<p class="muted">Planerat, i den här ordningen. Planerna kan ändras.</p>
 <ul class="list">
-<li>Widgetar för hemskärmen och låsskärmen</li>
-<li>Upplevd temperatur</li>
-<li>Dela diagrammet som bild</li>
-<li>En version för iPad</li>
-<li>Appen på svenska, 16 språk totalt</li>
-<li>Alternativa appsymboler</li>
+<li>Välj vilka linjer och paneler diagrammet visar.</li>
+<li>Enheter efter eget val för temperatur, vind, nederbörd och lufttryck.</li>
+<li>Nattens lägsta temperatur med klockslag, med frost tydligt markerad.</li>
+<li>Nederbördsmängden alltid bredvid sannolikheten.</li>
+<li>Skymning, gyllene timmen och Månen på tidsaxeln.</li>
+<li>Ukrainskt språk.</li>
+<li>Jämför två vädermodeller, med ett dagligt samstämmighetsband.</li>
+<li>En extra stor widget för iPad.</li>
+<li>Uppdatering i bakgrunden och valfria lokala vädervarningar.</li>
+<li>Luftkvalitet och pollen.</li>
+<li>Aktivitetsförval för diagrammet.</li>
 </ul>
 </section>
 </main>
 <footer class="wrap">
-<p><a href="../privacy">Integritetspolicy</a> · <a href="../support">Support</a></p>
-<p>Integritetspolicyn och supportsidan finns på engelska och polska.</p>
+<p><a href="../privacy">Integritetspolicy</a> · <a href="../support">Support</a> · <a href="../changelog">Nyheter</a></p>
 <p>Väderdata: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0)</p>
 <p lang="en">Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
 </footer>

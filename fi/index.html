@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meteogram: tuntiennuste yhdessä kaaviossa</title>
-<meta name="description" content="Meteogram on iPhone-sovellus, joka näyttää minkä tahansa paikan tuntiennusteen klassisena meteogrammina. Ilmainen, ilman mainoksia, ilman tiliä ja ilman seurantaa.">
+<meta name="description" content="Meteogram on iPhone- ja iPad-sovellus, joka näyttää minkä tahansa paikan tuntiennusteen klassisena meteogrammina. Ilmainen, ilman mainoksia, ilman tiliä ja ilman seurantaa.">
 <link rel="canonical" href="https://meteogram.dev/fi/">
 <link rel="alternate" hreflang="en-US" href="https://meteogram.dev/">
 <link rel="alternate" hreflang="en-GB" href="https://meteogram.dev/en-gb/">
@@ -24,6 +24,21 @@
 <link rel="alternate" hreflang="da" href="https://meteogram.dev/da/">
 <link rel="alternate" hreflang="fi" href="https://meteogram.dev/fi/">
 <link rel="alternate" hreflang="x-default" href="https://meteogram.dev/">
+<meta name="apple-itunes-app" content="app-id=6838388566">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Meteogram">
+<meta property="og:title" content="Meteogram: tuntiennuste yhdessä kaaviossa">
+<meta property="og:description" content="Meteogram on iPhone- ja iPad-sovellus, joka näyttää minkä tahansa paikan tuntiennusteen klassisena meteogrammina. Ilmainen, ilman mainoksia, ilman tiliä ja ilman seurantaa.">
+<meta property="og:url" content="https://meteogram.dev/fi/">
+<meta property="og:locale" content="fi_FI">
+<meta property="og:image" content="https://meteogram.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Meteogram: tuntiennuste yhdessä kaaviossa">
+<meta name="twitter:description" content="Meteogram on iPhone- ja iPad-sovellus, joka näyttää minkä tahansa paikan tuntiennusteen klassisena meteogrammina. Ilmainen, ilman mainoksia, ilman tiliä ja ilman seurantaa.">
+<meta name="twitter:image" content="https://meteogram.dev/assets/og.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Meteogram", "description": "Meteogram on iPhone- ja iPad-sovellus, joka näyttää minkä tahansa paikan tuntiennusteen klassisena meteogrammina. Ilmainen, ilman mainoksia, ilman tiliä ja ilman seurantaa.", "url": "https://meteogram.dev/fi/", "inLanguage": "fi", "operatingSystem": "iOS 17 and later, iPadOS", "applicationCategory": "WeatherApplication", "image": "https://meteogram.dev/assets/og.png", "downloadUrl": "https://apps.apple.com/app/id6838388566", "installUrl": "https://apps.apple.com/app/id6838388566", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Rafał Pieńkowski"}}</script>
 <link rel="icon" type="image/png" href="../assets/icon.png">
 <style>
 :root{color-scheme:light dark;--bg:#fff;--fg:#1c1c1e;--muted:#5b5f66;--accent:#1f66c8;--line:#d9dde3;--card:#f4f6f9}
@@ -41,6 +56,7 @@ nav a[aria-current]{outline:2px solid var(--accent);outline-offset:-2px;backgrou
 .hero{text-align:center;padding:32px 0 8px}
 .icon{width:96px;height:96px;border-radius:22px}
 h1{font-size:2.2rem;margin:12px 0 4px}
+.tagline{font-size:1.3rem;font-weight:600;margin:4px 0}
 .pitch{font-size:1.15rem;margin:8px auto;max-width:36rem}
 .muted{color:var(--muted)}
 .badge{display:inline-block;padding:12px}
@@ -48,9 +64,10 @@ h1{font-size:2.2rem;margin:12px 0 4px}
 h2{font-size:1.35rem;margin:32px 0 8px}
 ul.list{padding-left:1.2em}
 ul.list li{margin:6px 0}
-.soon{background:var(--card);border-radius:12px;padding:4px 16px 8px;margin-top:32px}
-.soon h2{margin-top:16px}
+.new,.next{background:var(--card);border-radius:12px;padding:4px 16px 8px;margin-top:32px}
+.new h2,.next h2{margin-top:16px}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:12px 0}
+.shots-ipad{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .shots img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 footer{margin:40px 0 24px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
 footer p{margin:6px 0}
@@ -86,47 +103,67 @@ footer p{margin:6px 0}
 <div class="hero">
 <img class="icon" src="../assets/icon.png" alt="" width="96" height="96">
 <h1>Meteogram</h1>
-<p class="pitch">Meteogram on iPhone-sovellus, joka näyttää minkä tahansa paikan tuntiennusteen klassisena meteogrammina: lämpötila, sade, pilvisyys, tuuli ja ilmanpaine samalla aika-akselilla.</p>
+<p class="tagline">Ennuste yhdessä rehellisessä kaaviossa</p>
+<p class="pitch">Meteogram on iPhone- ja iPad-sovellus, joka näyttää minkä tahansa paikan tuntiennusteen klassisena meteogrammina: lämpötila, sade, pilvisyys, tuuli ja ilmanpaine samalla aika-akselilla.</p>
 <p class="muted">Ilmainen, ilman mainoksia, ilman tiliä ja ilman seurantaa.</p>
 <a class="badge" href="https://apps.apple.com/app/id6838388566"><img src="../assets/badges/fi.svg" alt="Lataa App Storesta" width="171" height="48"></a>
 </div>
 <section>
 <h2>Mitä sovellus tekee</h2>
 <ul class="list">
-<li>Paneelit allekkain: lämpötila ja kastepiste, sade ja lumi, ala-, keski- ja yläpilvet, tuuli puuskineen ja suuntineen sekä ilmanpaine.</li>
+<li>Paneelit allekkain: lämpötila sekä tuntuu kuin -lämpötila ja kastepiste, sade ja lumi, ala-, keski- ja yläpilvet, tuuli puuskineen ja suuntineen sekä ilmanpaine.</li>
 <li>Napauta kaaviota tai liu’uta sormea sen yli, niin näet minkä tahansa tunnin arvot.</li>
 <li>Säämallit yhdistetään automaattisesti tunti tunnilta, ja kaavio näyttää, mistä tiedot tulevat. Voit myös valita yhden mallin.</li>
 <li>Hae kaupunkia, tallenna suosikkeja tai käytä Oma sijainti -toimintoa (valinnainen, lupaa kysytään vasta, kun napautat sitä).</li>
-<li>Viimeisin ennuste tallennetaan iPhone-laitteeseen, joten se avautuu heti ja toimii ilman verkkoyhteyttä.</li>
+<li>Viimeisin ennuste tallennetaan laitteeseen, joten se avautuu heti ja toimii ilman verkkoyhteyttä.</li>
 <li>Vaalea ja tumma tila, Dynamic Type- ja VoiceOver-tuki.</li>
-<li>Englanniksi ja puolaksi.</li>
+<li>16 kielellä.</li>
+</ul>
+</section>
+<section class="new">
+<h2>Uutta versiossa 1.1</h2>
+<ul class="list">
+<li>Widgetit Koti-valikkoon ja lukitulle näytölle, myös StandBy-tilassa.</li>
+<li>Meteogram iPad-laitteille, enemmän tunteja isommalla näytöllä.</li>
+<li>Tuntuu kuin -lämpötila, tunti tunnilta.</li>
+<li>Jaa kaavio kuvana datalähteineen.</li>
+<li>Lisää Oma sijainti suosikkeihin yhdellä napautuksella.</li>
+<li>Valitse yksi kolmesta vaihtoehtoisesta sovelluskuvakkeesta.</li>
+<li>Nyt 16 kielellä.</li>
 </ul>
 </section>
 <section>
 <h2>Kuvakaappaukset</h2>
-<p class="muted">Kuvakaappaukset näyttävät sovelluksen englanninkielisen version.</p>
 <div class="shots">
-<img src="../assets/screenshots/en/1.jpg" alt="Ennustekaavio vaaleassa tilassa" width="600" height="1303" loading="lazy">
-<img src="../assets/screenshots/en/2.jpg" alt="Kaikkien paneelien arvot valitulle tunnille" width="600" height="1303" loading="lazy">
-<img src="../assets/screenshots/en/3.jpg" alt="Ennustekaavio tummassa tilassa" width="600" height="1303" loading="lazy">
+<img src="../assets/screenshots/fi/1.jpg" alt="Ennustekaavio" width="600" height="1303" loading="lazy">
+<img src="../assets/screenshots/fi/2.jpg" alt="Kaikkien paneelien arvot valitulle tunnille" width="600" height="1303" loading="lazy">
+<img src="../assets/screenshots/fi/3.jpg" alt="Koti-valikon widget ennustekaavion kanssa" width="600" height="1303" loading="lazy">
+</div>
+<div class="shots shots-ipad">
+<img src="../assets/screenshots/fi/ipad-1.jpg" alt="Ennustekaavio iPad-laitteella" width="900" height="675" loading="lazy">
+<img src="../assets/screenshots/fi/ipad-2.jpg" alt="Valitun tunnin arvot iPad-laitteella" width="900" height="675" loading="lazy">
 </div>
 </section>
-<section class="soon">
-<h2>Suunnitteilla versioon 1.1</h2>
-<p class="muted">Työn alla, ei vielä saatavilla.</p>
+<section class="next">
+<h2>Seuraavaksi</h2>
+<p class="muted">Suunniteltu tässä järjestyksessä. Suunnitelmat voivat muuttua.</p>
 <ul class="list">
-<li>Widgetit Koti-valikkoon ja lukitulle näytölle</li>
-<li>Tuntuu kuin -lämpötila</li>
-<li>Kaavion jakaminen kuvana</li>
-<li>iPad-versio</li>
-<li>Sovellus suomeksi, yhteensä 16 kieltä</li>
-<li>Vaihtoehtoiset sovelluskuvakkeet</li>
+<li>Valitse, mitä viivoja ja paneeleita kaavio näyttää.</li>
+<li>Valitsemasi yksiköt lämpötilalle, tuulelle, sateelle ja ilmanpaineelle.</li>
+<li>Yön alin lämpötila kellonaikoineen, halla selvästi merkittynä.</li>
+<li>Sademäärä aina todennäköisyyden vieressä.</li>
+<li>Hämärä, kultainen hetki ja Kuu aika-akselilla.</li>
+<li>Ukrainan kieli.</li>
+<li>Kahden säämallin vertailu päivittäisellä yhteensopivuuskaistalla.</li>
+<li>Erittäin suuri widget iPad-laitteille.</li>
+<li>Päivitys taustalla ja valinnaiset paikalliset säähälytykset.</li>
+<li>Ilmanlaatu ja siitepöly.</li>
+<li>Aktiviteettiesiasetukset kaaviolle.</li>
 </ul>
 </section>
 </main>
 <footer class="wrap">
-<p><a href="../privacy">Tietosuojakäytäntö</a> · <a href="../support">Tuki</a></p>
-<p>Tietosuojakäytäntö ja tukisivu ovat saatavilla englanniksi ja puolaksi.</p>
+<p><a href="../privacy">Tietosuojakäytäntö</a> · <a href="../support">Tuki</a> · <a href="../changelog">Uutta</a></p>
 <p>Säätiedot: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0)</p>
 <p lang="en">Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
 </footer>

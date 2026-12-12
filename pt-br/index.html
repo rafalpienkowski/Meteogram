@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meteogram: previsão por hora em um único gráfico</title>
-<meta name="description" content="Meteogram para iPhone mostra a previsão do tempo hora a hora de qualquer lugar como um meteograma clássico. Grátis, sem anúncios, sem conta e sem rastreamento.">
+<meta name="description" content="Meteogram para iPhone e iPad mostra a previsão do tempo hora a hora de qualquer lugar como um meteograma clássico. Grátis, sem anúncios, sem conta e sem rastreamento.">
 <link rel="canonical" href="https://meteogram.dev/pt-br/">
 <link rel="alternate" hreflang="en-US" href="https://meteogram.dev/">
 <link rel="alternate" hreflang="en-GB" href="https://meteogram.dev/en-gb/">
@@ -24,6 +24,21 @@
 <link rel="alternate" hreflang="da" href="https://meteogram.dev/da/">
 <link rel="alternate" hreflang="fi" href="https://meteogram.dev/fi/">
 <link rel="alternate" hreflang="x-default" href="https://meteogram.dev/">
+<meta name="apple-itunes-app" content="app-id=6838388566">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Meteogram">
+<meta property="og:title" content="Meteogram: previsão por hora em um único gráfico">
+<meta property="og:description" content="Meteogram para iPhone e iPad mostra a previsão do tempo hora a hora de qualquer lugar como um meteograma clássico. Grátis, sem anúncios, sem conta e sem rastreamento.">
+<meta property="og:url" content="https://meteogram.dev/pt-br/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://meteogram.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Meteogram: previsão por hora em um único gráfico">
+<meta name="twitter:description" content="Meteogram para iPhone e iPad mostra a previsão do tempo hora a hora de qualquer lugar como um meteograma clássico. Grátis, sem anúncios, sem conta e sem rastreamento.">
+<meta name="twitter:image" content="https://meteogram.dev/assets/og.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Meteogram", "description": "Meteogram para iPhone e iPad mostra a previsão do tempo hora a hora de qualquer lugar como um meteograma clássico. Grátis, sem anúncios, sem conta e sem rastreamento.", "url": "https://meteogram.dev/pt-br/", "inLanguage": "pt-BR", "operatingSystem": "iOS 17 and later, iPadOS", "applicationCategory": "WeatherApplication", "image": "https://meteogram.dev/assets/og.png", "downloadUrl": "https://apps.apple.com/app/id6838388566", "installUrl": "https://apps.apple.com/app/id6838388566", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Rafał Pieńkowski"}}</script>
 <link rel="icon" type="image/png" href="../assets/icon.png">
 <style>
 :root{color-scheme:light dark;--bg:#fff;--fg:#1c1c1e;--muted:#5b5f66;--accent:#1f66c8;--line:#d9dde3;--card:#f4f6f9}
@@ -41,6 +56,7 @@ nav a[aria-current]{outline:2px solid var(--accent);outline-offset:-2px;backgrou
 .hero{text-align:center;padding:32px 0 8px}
 .icon{width:96px;height:96px;border-radius:22px}
 h1{font-size:2.2rem;margin:12px 0 4px}
+.tagline{font-size:1.3rem;font-weight:600;margin:4px 0}
 .pitch{font-size:1.15rem;margin:8px auto;max-width:36rem}
 .muted{color:var(--muted)}
 .badge{display:inline-block;padding:12px}
@@ -48,9 +64,10 @@ h1{font-size:2.2rem;margin:12px 0 4px}
 h2{font-size:1.35rem;margin:32px 0 8px}
 ul.list{padding-left:1.2em}
 ul.list li{margin:6px 0}
-.soon{background:var(--card);border-radius:12px;padding:4px 16px 8px;margin-top:32px}
-.soon h2{margin-top:16px}
+.new,.next{background:var(--card);border-radius:12px;padding:4px 16px 8px;margin-top:32px}
+.new h2,.next h2{margin-top:16px}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:12px 0}
+.shots-ipad{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .shots img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 footer{margin:40px 0 24px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
 footer p{margin:6px 0}
@@ -86,47 +103,67 @@ footer p{margin:6px 0}
 <div class="hero">
 <img class="icon" src="../assets/icon.png" alt="" width="96" height="96">
 <h1>Meteogram</h1>
-<p class="pitch">Meteogram para iPhone mostra a previsão hora a hora de qualquer lugar como um meteograma clássico: temperatura, precipitação, nuvens, vento e pressão em um mesmo eixo de tempo.</p>
+<p class="tagline">A previsão em um único gráfico honesto</p>
+<p class="pitch">Meteogram para iPhone e iPad mostra a previsão hora a hora de qualquer lugar como um meteograma clássico: temperatura, precipitação, nuvens, vento e pressão em um mesmo eixo de tempo.</p>
 <p class="muted">Grátis, sem anúncios, sem conta e sem rastreamento.</p>
 <a class="badge" href="https://apps.apple.com/app/id6838388566"><img src="../assets/badges/pt-BR.svg" alt="Baixar na App Store" width="144" height="48"></a>
 </div>
 <section>
 <h2>O que o app faz</h2>
 <ul class="list">
-<li>Painéis empilhados: temperatura com ponto de orvalho, chuva e neve, nuvens baixas, médias e altas, vento com rajadas e direção, e pressão atmosférica.</li>
+<li>Painéis empilhados: temperatura com sensação térmica e ponto de orvalho, chuva e neve, nuvens baixas, médias e altas, vento com rajadas e direção, e pressão atmosférica.</li>
 <li>Toque no gráfico ou deslize o dedo sobre ele para ver os valores de qualquer hora.</li>
 <li>Os modelos meteorológicos são combinados automaticamente hora a hora, e o gráfico mostra de onde vêm os dados. Você também pode escolher um único modelo.</li>
 <li>Busque uma cidade, salve favoritos ou use Minha localização (opcional, só é pedida quando você toca nela).</li>
-<li>A última previsão fica salva no iPhone, então abre na hora e funciona offline.</li>
+<li>A última previsão fica salva no seu dispositivo, então abre na hora e funciona offline.</li>
 <li>Modo claro e escuro, suporte a Dynamic Type e VoiceOver.</li>
-<li>Em inglês e polonês.</li>
+<li>Em 16 idiomas.</li>
+</ul>
+</section>
+<section class="new">
+<h2>Novidades da versão 1.1</h2>
+<ul class="list">
+<li>Widgets para a Tela de Início e a Tela Bloqueada, também no StandBy.</li>
+<li>Meteogram para iPad, com mais horas na tela maior.</li>
+<li>Sensação térmica, hora a hora.</li>
+<li>Compartilhe o gráfico como imagem, com as fontes de dados.</li>
+<li>Adicione Minha localização aos favoritos com um toque.</li>
+<li>Escolha um entre três ícones alternativos do app.</li>
+<li>Agora em 16 idiomas.</li>
 </ul>
 </section>
 <section>
 <h2>Capturas de tela</h2>
-<p class="muted">As capturas mostram a versão em inglês do app.</p>
 <div class="shots">
-<img src="../assets/screenshots/en/1.jpg" alt="Gráfico da previsão no modo claro" width="600" height="1303" loading="lazy">
-<img src="../assets/screenshots/en/2.jpg" alt="Valores de todos os painéis para a hora escolhida" width="600" height="1303" loading="lazy">
-<img src="../assets/screenshots/en/3.jpg" alt="Gráfico da previsão no modo escuro" width="600" height="1303" loading="lazy">
+<img src="../assets/screenshots/pt-BR/1.jpg" alt="Gráfico da previsão" width="600" height="1303" loading="lazy">
+<img src="../assets/screenshots/pt-BR/2.jpg" alt="Valores de todos os painéis para a hora escolhida" width="600" height="1303" loading="lazy">
+<img src="../assets/screenshots/pt-BR/3.jpg" alt="Widget da Tela de Início com o gráfico da previsão" width="600" height="1303" loading="lazy">
+</div>
+<div class="shots shots-ipad">
+<img src="../assets/screenshots/pt-BR/ipad-1.jpg" alt="Gráfico da previsão no iPad" width="900" height="675" loading="lazy">
+<img src="../assets/screenshots/pt-BR/ipad-2.jpg" alt="Valores da hora selecionada no iPad" width="900" height="675" loading="lazy">
 </div>
 </section>
-<section class="soon">
-<h2>Previsto para a versão 1.1</h2>
-<p class="muted">Em preparação, ainda não disponível.</p>
+<section class="next">
+<h2>Em breve</h2>
+<p class="muted">Planejado, nesta ordem. Os planos podem mudar.</p>
 <ul class="list">
-<li>Widgets para a Tela de Início e a Tela Bloqueada</li>
-<li>Sensação térmica</li>
-<li>Compartilhar o gráfico como imagem</li>
-<li>Uma versão para iPad</li>
-<li>O app em português, 16 idiomas no total</li>
-<li>Ícones alternativos do app</li>
+<li>Escolher quais linhas e painéis o gráfico mostra.</li>
+<li>Unidades à sua escolha para temperatura, vento, precipitação e pressão.</li>
+<li>A temperatura mínima da noite com o horário, com a geada claramente marcada.</li>
+<li>A quantidade de precipitação sempre ao lado da probabilidade.</li>
+<li>Crepúsculo, hora dourada e Lua no eixo de tempo.</li>
+<li>Idioma ucraniano.</li>
+<li>Comparar dois modelos meteorológicos, com uma faixa diária de concordância.</li>
+<li>Um widget extragrande para iPad.</li>
+<li>Atualização em segundo plano e alertas meteorológicos locais opcionais.</li>
+<li>Qualidade do ar e pólen.</li>
+<li>Predefinições de atividade para o gráfico.</li>
 </ul>
 </section>
 </main>
 <footer class="wrap">
-<p><a href="../privacy">Política de privacidade</a> · <a href="../support">Suporte</a></p>
-<p>A política de privacidade e a página de suporte estão disponíveis em inglês e polonês.</p>
+<p><a href="../privacy">Política de privacidade</a> · <a href="../support">Suporte</a> · <a href="../changelog">Novidades</a></p>
 <p>Dados meteorológicos: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0)</p>
 <p lang="en">Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
 </footer>

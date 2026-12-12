@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meteogram: óránkénti előrejelzés egyetlen grafikonon</title>
-<meta name="description" content="A Meteogram iPhone-ra bármely hely óránkénti időjárás-előrejelzését klasszikus meteogramként mutatja. Ingyenes, reklámok, fiók és követés nélkül.">
+<meta name="description" content="A Meteogram iPhone-ra és iPad-re bármely hely óránkénti időjárás-előrejelzését klasszikus meteogramként mutatja. Ingyenes, reklámok, fiók és követés nélkül.">
 <link rel="canonical" href="https://meteogram.dev/hu/">
 <link rel="alternate" hreflang="en-US" href="https://meteogram.dev/">
 <link rel="alternate" hreflang="en-GB" href="https://meteogram.dev/en-gb/">
@@ -24,6 +24,21 @@
 <link rel="alternate" hreflang="da" href="https://meteogram.dev/da/">
 <link rel="alternate" hreflang="fi" href="https://meteogram.dev/fi/">
 <link rel="alternate" hreflang="x-default" href="https://meteogram.dev/">
+<meta name="apple-itunes-app" content="app-id=6838388566">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Meteogram">
+<meta property="og:title" content="Meteogram: óránkénti előrejelzés egyetlen grafikonon">
+<meta property="og:description" content="A Meteogram iPhone-ra és iPad-re bármely hely óránkénti időjárás-előrejelzését klasszikus meteogramként mutatja. Ingyenes, reklámok, fiók és követés nélkül.">
+<meta property="og:url" content="https://meteogram.dev/hu/">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:image" content="https://meteogram.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Meteogram: óránkénti előrejelzés egyetlen grafikonon">
+<meta name="twitter:description" content="A Meteogram iPhone-ra és iPad-re bármely hely óránkénti időjárás-előrejelzését klasszikus meteogramként mutatja. Ingyenes, reklámok, fiók és követés nélkül.">
+<meta name="twitter:image" content="https://meteogram.dev/assets/og.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Meteogram", "description": "A Meteogram iPhone-ra és iPad-re bármely hely óránkénti időjárás-előrejelzését klasszikus meteogramként mutatja. Ingyenes, reklámok, fiók és követés nélkül.", "url": "https://meteogram.dev/hu/", "inLanguage": "hu", "operatingSystem": "iOS 17 and later, iPadOS", "applicationCategory": "WeatherApplication", "image": "https://meteogram.dev/assets/og.png", "downloadUrl": "https://apps.apple.com/app/id6838388566", "installUrl": "https://apps.apple.com/app/id6838388566", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Rafał Pieńkowski"}}</script>
 <link rel="icon" type="image/png" href="../assets/icon.png">
 <style>
 :root{color-scheme:light dark;--bg:#fff;--fg:#1c1c1e;--muted:#5b5f66;--accent:#1f66c8;--line:#d9dde3;--card:#f4f6f9}
@@ -41,6 +56,7 @@ nav a[aria-current]{outline:2px solid var(--accent);outline-offset:-2px;backgrou
 .hero{text-align:center;padding:32px 0 8px}
 .icon{width:96px;height:96px;border-radius:22px}
 h1{font-size:2.2rem;margin:12px 0 4px}
+.tagline{font-size:1.3rem;font-weight:600;margin:4px 0}
 .pitch{font-size:1.15rem;margin:8px auto;max-width:36rem}
 .muted{color:var(--muted)}
 .badge{display:inline-block;padding:12px}
@@ -48,9 +64,10 @@ h1{font-size:2.2rem;margin:12px 0 4px}
 h2{font-size:1.35rem;margin:32px 0 8px}
 ul.list{padding-left:1.2em}
 ul.list li{margin:6px 0}
-.soon{background:var(--card);border-radius:12px;padding:4px 16px 8px;margin-top:32px}
-.soon h2{margin-top:16px}
+.new,.next{background:var(--card);border-radius:12px;padding:4px 16px 8px;margin-top:32px}
+.new h2,.next h2{margin-top:16px}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:12px 0}
+.shots-ipad{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .shots img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 footer{margin:40px 0 24px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
 footer p{margin:6px 0}
@@ -86,47 +103,67 @@ footer p{margin:6px 0}
 <div class="hero">
 <img class="icon" src="../assets/icon.png" alt="" width="96" height="96">
 <h1>Meteogram</h1>
-<p class="pitch">A Meteogram iPhone-ra bármely hely óránkénti előrejelzését klasszikus meteogramként mutatja: hőmérséklet, csapadék, felhőzet, szél és légnyomás egyetlen közös időtengelyen.</p>
+<p class="tagline">Az előrejelzés egyetlen őszinte grafikonon</p>
+<p class="pitch">A Meteogram iPhone-ra és iPad-re bármely hely óránkénti előrejelzését klasszikus meteogramként mutatja: hőmérséklet, csapadék, felhőzet, szél és légnyomás egyetlen közös időtengelyen.</p>
 <p class="muted">Ingyenes, reklámok, fiók és követés nélkül.</p>
 <a class="badge" href="https://apps.apple.com/app/id6838388566"><img src="../assets/badges/hu.svg" alt="Letölthető az App Store-ból" width="181" height="48"></a>
 </div>
 <section>
 <h2>Funkciók</h2>
 <ul class="list">
-<li>Egymás alatti panelek: hőmérséklet harmatponttal, eső és hó, alacsony, közepes és magas felhőzet, szél széllökésekkel és iránnyal, valamint légnyomás.</li>
+<li>Egymás alatti panelek: hőmérséklet hőérzettel és harmatponttal, eső és hó, alacsony, közepes és magas felhőzet, szél széllökésekkel és iránnyal, valamint légnyomás.</li>
 <li>Koppintson a grafikonra, vagy húzza végig rajta az ujját, és bármely óra értékeit leolvashatja.</li>
 <li>Az időjárási modelleket az app óráról órára automatikusan kombinálja, a grafikon pedig mutatja, honnan származnak az adatok. Egyetlen modell is választható.</li>
 <li>Városkeresés, kedvencek mentése és Saját hely (opcionális, az app csak koppintás után kér hozzá engedélyt).</li>
-<li>A legutóbbi előrejelzést az iPhone tárolja, így azonnal megnyílik, és offline is működik.</li>
+<li>A legutóbbi előrejelzést az eszköz tárolja, így azonnal megnyílik, és offline is működik.</li>
 <li>Világos és sötét mód, Dynamic Type és VoiceOver támogatás.</li>
-<li>Angolul és lengyelül.</li>
+<li>16 nyelven.</li>
+</ul>
+</section>
+<section class="new">
+<h2>Újdonságok az 1.1-es verzióban</h2>
+<ul class="list">
+<li>Widgetek a Főképernyőre és a zárolási képernyőre, StandBy módban is.</li>
+<li>Meteogram iPad-re, több órával a nagyobb képernyőn.</li>
+<li>Hőérzet, óráról órára.</li>
+<li>A grafikon megosztása képként, az adatforrásokkal együtt.</li>
+<li>A Saját hely hozzáadása a kedvencekhez egyetlen koppintással.</li>
+<li>Válasszon a három alternatív alkalmazásikon közül.</li>
+<li>Mostantól 16 nyelven.</li>
 </ul>
 </section>
 <section>
 <h2>Képernyőképek</h2>
-<p class="muted">A képernyőképek az app angol változatát mutatják.</p>
 <div class="shots">
-<img src="../assets/screenshots/en/1.jpg" alt="Előrejelzési grafikon világos módban" width="600" height="1303" loading="lazy">
-<img src="../assets/screenshots/en/2.jpg" alt="Az összes panel értékei a kiválasztott órára" width="600" height="1303" loading="lazy">
-<img src="../assets/screenshots/en/3.jpg" alt="Előrejelzési grafikon sötét módban" width="600" height="1303" loading="lazy">
+<img src="../assets/screenshots/hu/1.jpg" alt="Előrejelzési grafikon" width="600" height="1303" loading="lazy">
+<img src="../assets/screenshots/hu/2.jpg" alt="Az összes panel értékei a kiválasztott órára" width="600" height="1303" loading="lazy">
+<img src="../assets/screenshots/hu/3.jpg" alt="Főképernyő-widget az előrejelzési grafikonnal" width="600" height="1303" loading="lazy">
+</div>
+<div class="shots shots-ipad">
+<img src="../assets/screenshots/hu/ipad-1.jpg" alt="Előrejelzési grafikon iPad-en" width="900" height="675" loading="lazy">
+<img src="../assets/screenshots/hu/ipad-2.jpg" alt="A kiválasztott óra értékei iPad-en" width="900" height="675" loading="lazy">
 </div>
 </section>
-<section class="soon">
-<h2>Az 1.1-es verzióba tervezve</h2>
-<p class="muted">Fejlesztés alatt, még nem érhető el.</p>
+<section class="next">
+<h2>Következő lépések</h2>
+<p class="muted">Tervezve, ebben a sorrendben. A tervek változhatnak.</p>
 <ul class="list">
-<li>Widgetek a Főképernyőre és a zárolási képernyőre</li>
-<li>Hőérzet</li>
-<li>A grafikon megosztása képként</li>
-<li>iPad-verzió</li>
-<li>Az app magyarul, összesen 16 nyelven</li>
-<li>Alternatív alkalmazásikonok</li>
+<li>Kiválasztható, hogy a grafikon mely vonalakat és paneleket mutatja.</li>
+<li>Tetszés szerinti mértékegységek a hőmérséklethez, a szélhez, a csapadékhoz és a légnyomáshoz.</li>
+<li>Az éjszaka legalacsonyabb hőmérséklete az időponttal, a fagy egyértelmű jelölésével.</li>
+<li>A csapadék mennyisége mindig a valószínűsége mellett.</li>
+<li>Szürkület, aranyóra és a Hold az időtengelyen.</li>
+<li>Ukrán nyelv.</li>
+<li>Két időjárási modell összehasonlítása napi egyezési sávval.</li>
+<li>Extra nagy widget iPad-re.</li>
+<li>Frissítés a háttérben és opcionális helyi időjárási riasztások.</li>
+<li>Levegőminőség és pollen.</li>
+<li>Tevékenységi előbeállítások a grafikonhoz.</li>
 </ul>
 </section>
 </main>
 <footer class="wrap">
-<p><a href="../privacy">Adatvédelmi irányelvek</a> · <a href="../support">Támogatás</a></p>
-<p>Az adatvédelmi irányelvek és a támogatási oldal angolul és lengyelül érhető el.</p>
+<p><a href="../privacy">Adatvédelmi irányelvek</a> · <a href="../support">Támogatás</a> · <a href="../changelog">Újdonságok</a></p>
 <p>Időjárási adatok: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0)</p>
 <p lang="en">Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
 </footer>

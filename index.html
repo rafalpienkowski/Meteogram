@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meteogram: hourly forecast on one chart</title>
-<meta name="description" content="Meteogram for iPhone shows the hourly weather forecast for any place as a classic meteogram. Free, without ads, without an account and without tracking.">
+<meta name="description" content="Meteogram for iPhone and iPad shows the hourly weather forecast for any place as a classic meteogram. Free, without ads, without an account and without tracking.">
 <link rel="canonical" href="https://meteogram.dev/">
 <link rel="alternate" hreflang="en-US" href="https://meteogram.dev/">
 <link rel="alternate" hreflang="en-GB" href="https://meteogram.dev/en-gb/">
@@ -24,6 +24,21 @@
 <link rel="alternate" hreflang="da" href="https://meteogram.dev/da/">
 <link rel="alternate" hreflang="fi" href="https://meteogram.dev/fi/">
 <link rel="alternate" hreflang="x-default" href="https://meteogram.dev/">
+<meta name="apple-itunes-app" content="app-id=6838388566">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Meteogram">
+<meta property="og:title" content="Meteogram: hourly forecast on one chart">
+<meta property="og:description" content="Meteogram for iPhone and iPad shows the hourly weather forecast for any place as a classic meteogram. Free, without ads, without an account and without tracking.">
+<meta property="og:url" content="https://meteogram.dev/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://meteogram.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Meteogram: hourly forecast on one chart">
+<meta name="twitter:description" content="Meteogram for iPhone and iPad shows the hourly weather forecast for any place as a classic meteogram. Free, without ads, without an account and without tracking.">
+<meta name="twitter:image" content="https://meteogram.dev/assets/og.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Meteogram", "description": "Meteogram for iPhone and iPad shows the hourly weather forecast for any place as a classic meteogram. Free, without ads, without an account and without tracking.", "url": "https://meteogram.dev/", "inLanguage": "en-US", "operatingSystem": "iOS 17 and later, iPadOS", "applicationCategory": "WeatherApplication", "image": "https://meteogram.dev/assets/og.png", "downloadUrl": "https://apps.apple.com/app/id6838388566", "installUrl": "https://apps.apple.com/app/id6838388566", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Rafał Pieńkowski"}}</script>
 <link rel="icon" type="image/png" href="assets/icon.png">
 <style>
 :root{color-scheme:light dark;--bg:#fff;--fg:#1c1c1e;--muted:#5b5f66;--accent:#1f66c8;--line:#d9dde3;--card:#f4f6f9}
@@ -41,6 +56,7 @@ nav a[aria-current]{outline:2px solid var(--accent);outline-offset:-2px;backgrou
 .hero{text-align:center;padding:32px 0 8px}
 .icon{width:96px;height:96px;border-radius:22px}
 h1{font-size:2.2rem;margin:12px 0 4px}
+.tagline{font-size:1.3rem;font-weight:600;margin:4px 0}
 .pitch{font-size:1.15rem;margin:8px auto;max-width:36rem}
 .muted{color:var(--muted)}
 .badge{display:inline-block;padding:12px}
@@ -48,9 +64,10 @@ h1{font-size:2.2rem;margin:12px 0 4px}
 h2{font-size:1.35rem;margin:32px 0 8px}
 ul.list{padding-left:1.2em}
 ul.list li{margin:6px 0}
-.soon{background:var(--card);border-radius:12px;padding:4px 16px 8px;margin-top:32px}
-.soon h2{margin-top:16px}
+.new,.next{background:var(--card);border-radius:12px;padding:4px 16px 8px;margin-top:32px}
+.new h2,.next h2{margin-top:16px}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:12px 0}
+.shots-ipad{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .shots img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 footer{margin:40px 0 24px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
 footer p{margin:6px 0}
@@ -86,45 +103,67 @@ footer p{margin:6px 0}
 <div class="hero">
 <img class="icon" src="assets/icon.png" alt="" width="96" height="96">
 <h1>Meteogram</h1>
-<p class="pitch">Meteogram for iPhone shows the hourly forecast for any place as a classic meteogram: temperature, precipitation, clouds, wind and pressure on one shared time axis.</p>
+<p class="tagline">The forecast as one honest chart</p>
+<p class="pitch">Meteogram for iPhone and iPad shows the hourly forecast for any place as a classic meteogram: temperature, precipitation, clouds, wind and pressure on one shared time axis.</p>
 <p class="muted">Free, without ads, without an account and without tracking.</p>
 <a class="badge" href="https://apps.apple.com/app/id6838388566"><img src="assets/badges/en-US.svg" alt="Download on the App Store" width="144" height="48"></a>
 </div>
 <section>
 <h2>What it does</h2>
 <ul class="list">
-<li>Stacked panels for temperature with dew point, rain and snow, low, mid and high clouds, wind with gusts and direction, and air pressure.</li>
+<li>Stacked panels for temperature with feels-like temperature and dew point, rain and snow, low, mid and high clouds, wind with gusts and direction, and air pressure.</li>
 <li>Touch and drag across the chart, or tap it, to read the values for any hour.</li>
 <li>Weather models are combined automatically hour by hour, and the chart shows where the data comes from. You can also pick a single model.</li>
 <li>Search for a city, save favorites, or use My location (optional, asked only when you tap it).</li>
-<li>The latest forecast is saved on your iPhone, so it opens instantly and works offline.</li>
+<li>The latest forecast is saved on your device, so it opens instantly and works offline.</li>
 <li>Light and dark mode, Dynamic Type and VoiceOver support.</li>
-<li>In English and Polish.</li>
+<li>In 16 languages.</li>
+</ul>
+</section>
+<section class="new">
+<h2>New in 1.1</h2>
+<ul class="list">
+<li>Home Screen and Lock Screen widgets, also in StandBy.</li>
+<li>Meteogram for iPad, with more hours on the wider screen.</li>
+<li>Feels-like temperature, hour by hour.</li>
+<li>Share the chart as an image, with its data sources.</li>
+<li>Add My location to favorites with one tap.</li>
+<li>Choose one of three alternate app icons.</li>
+<li>Now in 16 languages.</li>
 </ul>
 </section>
 <section>
 <h2>Screenshots</h2>
 <div class="shots">
-<img src="assets/screenshots/en/1.jpg" alt="Forecast chart in light mode" width="600" height="1303" loading="lazy">
+<img src="assets/screenshots/en/1.jpg" alt="Forecast chart" width="600" height="1303" loading="lazy">
 <img src="assets/screenshots/en/2.jpg" alt="Values of every panel for the selected hour" width="600" height="1303" loading="lazy">
-<img src="assets/screenshots/en/3.jpg" alt="Forecast chart in dark mode" width="600" height="1303" loading="lazy">
+<img src="assets/screenshots/en/3.jpg" alt="Home Screen widget with the forecast chart" width="600" height="1303" loading="lazy">
+</div>
+<div class="shots shots-ipad">
+<img src="assets/screenshots/en/ipad-1.jpg" alt="Forecast chart on iPad" width="900" height="675" loading="lazy">
+<img src="assets/screenshots/en/ipad-2.jpg" alt="Values for the selected hour on iPad" width="900" height="675" loading="lazy">
 </div>
 </section>
-<section class="soon">
-<h2>Planned for version 1.1</h2>
-<p class="muted">In the works, not available yet.</p>
+<section class="next">
+<h2>Coming next</h2>
+<p class="muted">Planned, in this order. Plans can change.</p>
 <ul class="list">
-<li>Home Screen and Lock Screen widgets</li>
-<li>Feels-like temperature</li>
-<li>Share the chart as an image</li>
-<li>A version for iPad</li>
-<li>14 more European languages</li>
-<li>Alternative app icons</li>
+<li>Choose which lines and panels the chart shows.</li>
+<li>Units of your choice for temperature, wind, precipitation and pressure.</li>
+<li>The lowest temperature of the night with its time, with frost clearly marked.</li>
+<li>The precipitation amount always next to its probability.</li>
+<li>Twilight, golden hour and the Moon on the time axis.</li>
+<li>Ukrainian language.</li>
+<li>Compare two weather models, with a daily agreement band.</li>
+<li>An extra-large widget for iPad.</li>
+<li>Background refresh and optional local weather alerts.</li>
+<li>Air quality and pollen.</li>
+<li>Activity presets for the chart.</li>
 </ul>
 </section>
 </main>
 <footer class="wrap">
-<p><a href="privacy">Privacy policy</a> · <a href="support">Support</a></p>
+<p><a href="privacy">Privacy policy</a> · <a href="support">Support</a> · <a href="changelog">What's new</a></p>
 <p>Weather data: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0)</p>
 <p lang="en">Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
 </footer>

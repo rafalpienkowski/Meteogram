@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Meteogram: verwachting per uur in één grafiek</title>
-<meta name="description" content="Meteogram voor iPhone toont de weersverwachting per uur voor elke plek als een klassiek meteogram. Gratis, zonder advertenties, zonder account en zonder tracking.">
+<meta name="description" content="Meteogram voor iPhone en iPad toont de weersverwachting per uur voor elke plek als een klassiek meteogram. Gratis, zonder advertenties, zonder account en zonder tracking.">
 <link rel="canonical" href="https://meteogram.dev/nl/">
 <link rel="alternate" hreflang="en-US" href="https://meteogram.dev/">
 <link rel="alternate" hreflang="en-GB" href="https://meteogram.dev/en-gb/">
@@ -24,6 +24,21 @@
 <link rel="alternate" hreflang="da" href="https://meteogram.dev/da/">
 <link rel="alternate" hreflang="fi" href="https://meteogram.dev/fi/">
 <link rel="alternate" hreflang="x-default" href="https://meteogram.dev/">
+<meta name="apple-itunes-app" content="app-id=6838388566">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Meteogram">
+<meta property="og:title" content="Meteogram: verwachting per uur in één grafiek">
+<meta property="og:description" content="Meteogram voor iPhone en iPad toont de weersverwachting per uur voor elke plek als een klassiek meteogram. Gratis, zonder advertenties, zonder account en zonder tracking.">
+<meta property="og:url" content="https://meteogram.dev/nl/">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:image" content="https://meteogram.dev/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Meteogram: verwachting per uur in één grafiek">
+<meta name="twitter:description" content="Meteogram voor iPhone en iPad toont de weersverwachting per uur voor elke plek als een klassiek meteogram. Gratis, zonder advertenties, zonder account en zonder tracking.">
+<meta name="twitter:image" content="https://meteogram.dev/assets/og.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Meteogram", "description": "Meteogram voor iPhone en iPad toont de weersverwachting per uur voor elke plek als een klassiek meteogram. Gratis, zonder advertenties, zonder account en zonder tracking.", "url": "https://meteogram.dev/nl/", "inLanguage": "nl", "operatingSystem": "iOS 17 and later, iPadOS", "applicationCategory": "WeatherApplication", "image": "https://meteogram.dev/assets/og.png", "downloadUrl": "https://apps.apple.com/app/id6838388566", "installUrl": "https://apps.apple.com/app/id6838388566", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Rafał Pieńkowski"}}</script>
 <link rel="icon" type="image/png" href="../assets/icon.png">
 <style>
 :root{color-scheme:light dark;--bg:#fff;--fg:#1c1c1e;--muted:#5b5f66;--accent:#1f66c8;--line:#d9dde3;--card:#f4f6f9}
@@ -41,6 +56,7 @@ nav a[aria-current]{outline:2px solid var(--accent);outline-offset:-2px;backgrou
 .hero{text-align:center;padding:32px 0 8px}
 .icon{width:96px;height:96px;border-radius:22px}
 h1{font-size:2.2rem;margin:12px 0 4px}
+.tagline{font-size:1.3rem;font-weight:600;margin:4px 0}
 .pitch{font-size:1.15rem;margin:8px auto;max-width:36rem}
 .muted{color:var(--muted)}
 .badge{display:inline-block;padding:12px}
@@ -48,9 +64,10 @@ h1{font-size:2.2rem;margin:12px 0 4px}
 h2{font-size:1.35rem;margin:32px 0 8px}
 ul.list{padding-left:1.2em}
 ul.list li{margin:6px 0}
-.soon{background:var(--card);border-radius:12px;padding:4px 16px 8px;margin-top:32px}
-.soon h2{margin-top:16px}
+.new,.next{background:var(--card);border-radius:12px;padding:4px 16px 8px;margin-top:32px}
+.new h2,.next h2{margin-top:16px}
 .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:12px 0}
+.shots-ipad{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .shots img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 footer{margin:40px 0 24px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
 footer p{margin:6px 0}
@@ -86,47 +103,67 @@ footer p{margin:6px 0}
 <div class="hero">
 <img class="icon" src="../assets/icon.png" alt="" width="96" height="96">
 <h1>Meteogram</h1>
-<p class="pitch">Meteogram voor iPhone toont de verwachting per uur voor elke plek als een klassiek meteogram: temperatuur, neerslag, bewolking, wind en luchtdruk op één gedeelde tijdas.</p>
+<p class="tagline">De verwachting in één eerlijke grafiek</p>
+<p class="pitch">Meteogram voor iPhone en iPad toont de verwachting per uur voor elke plek als een klassiek meteogram: temperatuur, neerslag, bewolking, wind en luchtdruk op één gedeelde tijdas.</p>
 <p class="muted">Gratis, zonder advertenties, zonder account en zonder tracking.</p>
 <a class="badge" href="https://apps.apple.com/app/id6838388566"><img src="../assets/badges/nl.svg" alt="Download in de App Store" width="144" height="48"></a>
 </div>
 <section>
 <h2>Wat de app doet</h2>
 <ul class="list">
-<li>Panelen onder elkaar: temperatuur met dauwpunt, regen en sneeuw, lage, middelhoge en hoge bewolking, wind met windstoten en richting, en luchtdruk.</li>
+<li>Panelen onder elkaar: temperatuur met gevoelstemperatuur en dauwpunt, regen en sneeuw, lage, middelhoge en hoge bewolking, wind met windstoten en richting, en luchtdruk.</li>
 <li>Tik op de grafiek of veeg erover om de waarden van elk uur af te lezen.</li>
 <li>Weermodellen worden uur voor uur automatisch gecombineerd en de grafiek laat zien waar de gegevens vandaan komen. Je kunt ook één model kiezen.</li>
 <li>Zoek een stad, bewaar favorieten of gebruik Mijn locatie (optioneel, pas gevraagd als je erop tikt).</li>
-<li>De laatste verwachting wordt op je iPhone bewaard, dus die opent meteen en werkt offline.</li>
+<li>De laatste verwachting wordt op je apparaat bewaard, dus die opent meteen en werkt offline.</li>
 <li>Lichte en donkere modus, ondersteuning voor Dynamic Type en VoiceOver.</li>
-<li>In het Engels en het Pools.</li>
+<li>In 16 talen.</li>
+</ul>
+</section>
+<section class="new">
+<h2>Nieuw in versie 1.1</h2>
+<ul class="list">
+<li>Widgets voor het beginscherm en het toegangsscherm, ook in StandBy.</li>
+<li>Meteogram voor iPad, met meer uren op het grotere scherm.</li>
+<li>Gevoelstemperatuur, uur voor uur.</li>
+<li>Deel de grafiek als afbeelding, met de gegevensbronnen.</li>
+<li>Voeg Mijn locatie met één tik toe aan favorieten.</li>
+<li>Kies een van de drie alternatieve appsymbolen.</li>
+<li>Nu in 16 talen.</li>
 </ul>
 </section>
 <section>
 <h2>Schermafbeeldingen</h2>
-<p class="muted">De schermafbeeldingen tonen de Engelse versie van de app.</p>
 <div class="shots">
-<img src="../assets/screenshots/en/1.jpg" alt="Verwachtingsgrafiek in lichte modus" width="600" height="1303" loading="lazy">
-<img src="../assets/screenshots/en/2.jpg" alt="Waarden van alle panelen voor het gekozen uur" width="600" height="1303" loading="lazy">
-<img src="../assets/screenshots/en/3.jpg" alt="Verwachtingsgrafiek in donkere modus" width="600" height="1303" loading="lazy">
+<img src="../assets/screenshots/nl/1.jpg" alt="Verwachtingsgrafiek" width="600" height="1303" loading="lazy">
+<img src="../assets/screenshots/nl/2.jpg" alt="Waarden van alle panelen voor het gekozen uur" width="600" height="1303" loading="lazy">
+<img src="../assets/screenshots/nl/3.jpg" alt="Widget voor het beginscherm met de verwachtingsgrafiek" width="600" height="1303" loading="lazy">
+</div>
+<div class="shots shots-ipad">
+<img src="../assets/screenshots/nl/ipad-1.jpg" alt="Verwachtingsgrafiek op iPad" width="900" height="675" loading="lazy">
+<img src="../assets/screenshots/nl/ipad-2.jpg" alt="Waarden voor het gekozen uur op iPad" width="900" height="675" loading="lazy">
 </div>
 </section>
-<section class="soon">
-<h2>Gepland voor versie 1.1</h2>
-<p class="muted">In voorbereiding, nog niet beschikbaar.</p>
+<section class="next">
+<h2>Hierna</h2>
+<p class="muted">Gepland, in deze volgorde. Plannen kunnen veranderen.</p>
 <ul class="list">
-<li>Widgets voor het beginscherm en het toegangsscherm</li>
-<li>Gevoelstemperatuur</li>
-<li>De grafiek delen als afbeelding</li>
-<li>Een versie voor iPad</li>
-<li>De app in het Nederlands, 16 talen in totaal</li>
-<li>Alternatieve appsymbolen</li>
+<li>Kiezen welke lijnen en panelen de grafiek toont.</li>
+<li>Eenheden naar keuze voor temperatuur, wind, neerslag en luchtdruk.</li>
+<li>De laagste temperatuur van de nacht met het tijdstip, met vorst duidelijk gemarkeerd.</li>
+<li>De hoeveelheid neerslag altijd naast de kans erop.</li>
+<li>Schemering, gouden uur en de Maan op de tijdas.</li>
+<li>Oekraïense taal.</li>
+<li>Twee weermodellen vergelijken, met een dagelijkse overeenstemmingsband.</li>
+<li>Een extra groot widget voor iPad.</li>
+<li>Verversen op de achtergrond en optionele lokale weerwaarschuwingen.</li>
+<li>Luchtkwaliteit en pollen.</li>
+<li>Activiteitsvoorinstellingen voor de grafiek.</li>
 </ul>
 </section>
 </main>
 <footer class="wrap">
-<p><a href="../privacy">Privacybeleid</a> · <a href="../support">Support</a></p>
-<p>Het privacybeleid en de supportpagina zijn beschikbaar in het Engels en het Pools.</p>
+<p><a href="../privacy">Privacybeleid</a> · <a href="../support">Support</a> · <a href="../changelog">Nieuw</a></p>
 <p>Weergegevens: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0)</p>
 <p lang="en">Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
 </footer>
