@@ -21,7 +21,7 @@ The app does not sync this data. The selected place, your favourites, your setti
 
 ### Weather data from Open-Meteo
 
-To get forecasts and search for places, the app connects to Open-Meteo, a service of OpenMeteo GmbH (Switzerland). Each forecast request contains the coordinates of the place, rounded to 2 decimal places. A place search sends the text you type and the app language. Like every internet connection, each request also shows your device's IP address to the server.
+To get forecasts and search for places, the app connects to Open-Meteo, a service of OpenMeteo GmbH (Switzerland). Each forecast request contains the coordinates of the place, rounded to 2 decimal places. If you turn on air quality and pollen, the app also requests the air quality forecast for the place you view from Open-Meteo, with the same rounded coordinates. A place search sends the text you type and the app language. Like every internet connection, each request also shows your device's IP address to the server.
 
 Widgets: if you add a Meteogram widget, the app shares the forecasts it has stored and your list of places with the widget on your device. The widget may download a forecast for its place from Open-Meteo in the same way as the app (coordinates rounded to about 1 km). Lock Screen widgets show the place name and forecast on the locked screen. Nothing leaves your device except these forecast requests.
 
@@ -55,7 +55,7 @@ Send feedback in Settings opens your own mail app with a draft message that cont
 
 If this policy changes, the new version with a new date is published in the app and on the web.
 
-Last updated: 2 December 2026
+Last updated: 13 December 2026
 
 ## Polski
 
@@ -73,7 +73,7 @@ Aplikacja nie synchronizuje tych danych. Wybrane miejsce, ulubione, ustawienia, 
 
 ### Dane pogodowe z Open-Meteo
 
-Aby pobierać prognozy i wyszukiwać miejsca, aplikacja łączy się z Open-Meteo, usługą firmy OpenMeteo GmbH (Szwajcaria). Każde zapytanie o prognozę zawiera współrzędne miejsca zaokrąglone do 2 miejsc po przecinku. Wyszukiwanie miejscowości wysyła wpisany tekst i język aplikacji. Jak każde połączenie z internetem, każde zapytanie pokazuje też serwerowi adres IP Twojego urządzenia.
+Aby pobierać prognozy i wyszukiwać miejsca, aplikacja łączy się z Open-Meteo, usługą firmy OpenMeteo GmbH (Szwajcaria). Każde zapytanie o prognozę zawiera współrzędne miejsca zaokrąglone do 2 miejsc po przecinku. Jeśli włączysz jakość powietrza i pyłki, aplikacja pobiera z Open-Meteo także prognozę jakości powietrza dla oglądanego miejsca, z tymi samymi zaokrąglonymi współrzędnymi. Wyszukiwanie miejscowości wysyła wpisany tekst i język aplikacji. Jak każde połączenie z internetem, każde zapytanie pokazuje też serwerowi adres IP Twojego urządzenia.
 
 Widżety: jeśli dodasz widżet Meteogramu, aplikacja udostępnia mu na Twoim urządzeniu zapisane prognozy i listę Twoich miejsc. Widżet może pobrać prognozę dla swojego miejsca z Open-Meteo tak samo jak aplikacja (współrzędne zaokrąglone do około 1 km). Widżety na ekranie blokady pokazują nazwę miejsca i prognozę na zablokowanym ekranie. Poza tymi zapytaniami o prognozę nic nie opuszcza Twojego urządzenia.
 
@@ -107,7 +107,7 @@ Pozycja Wyślij uwagi w Ustawieniach otwiera Twoją aplikację pocztową z wersj
 
 Jeśli ta polityka się zmieni, nowa wersja z nową datą zostanie opublikowana w aplikacji i w internecie.
 
-Ostatnia aktualizacja: 2 grudnia 2026
+Ostatnia aktualizacja: 13 grudnia 2026
 
 ## Deutsch
 
@@ -125,7 +125,7 @@ Die App synchronisiert diese Daten nicht. Der ausgewählte Ort, Ihre Favoriten, 
 
 ### Wetterdaten von Open-Meteo
 
-Für Vorhersagen und die Ortssuche verbindet sich die App mit Open-Meteo, einem Dienst der OpenMeteo GmbH (Schweiz). Jede Vorhersageanfrage enthält die Koordinaten des Ortes, gerundet auf 2 Dezimalstellen. Eine Ortssuche sendet den eingegebenen Text und die Sprache der App. Wie bei jeder Internetverbindung sieht der Server bei jeder Anfrage auch die IP-Adresse Ihres Geräts.
+Für Vorhersagen und die Ortssuche verbindet sich die App mit Open-Meteo, einem Dienst der OpenMeteo GmbH (Schweiz). Jede Vorhersageanfrage enthält die Koordinaten des Ortes, gerundet auf 2 Dezimalstellen. Wenn Sie Luftqualität und Pollen einschalten, ruft die App von Open-Meteo außerdem die Luftqualitätsvorhersage für den angezeigten Ort ab, mit denselben gerundeten Koordinaten. Eine Ortssuche sendet den eingegebenen Text und die Sprache der App. Wie bei jeder Internetverbindung sieht der Server bei jeder Anfrage auch die IP-Adresse Ihres Geräts.
 
 Widgets: Wenn Sie ein Meteogram-Widget hinzufügen, teilt die App die von ihr gespeicherten Vorhersagen und Ihre Ortsliste mit dem Widget auf Ihrem Gerät. Das Widget kann eine Vorhersage für seinen Ort auf dieselbe Weise wie die App von Open-Meteo laden (Koordinaten auf etwa 1 km gerundet). Widgets auf dem Sperrbildschirm zeigen den Ortsnamen und die Vorhersage auf dem gesperrten Bildschirm. Außer diesen Vorhersageanfragen verlässt nichts Ihr Gerät.
 
@@ -159,7 +159,7 @@ Bei Fragen zum Datenschutz verwenden Sie den Link „Hilfe“ in den Einstellung
 
 Wenn sich diese Datenschutzerklärung ändert, wird die neue Fassung mit neuem Datum in der App und im Web veröffentlicht.
 
-Zuletzt aktualisiert: 2. Dezember 2026
+Zuletzt aktualisiert: 13. Dezember 2026
 
 ## Français
 
@@ -177,7 +177,7 @@ L'app ne synchronise pas ces données. Le lieu sélectionné, vos favoris, vos r
 
 ### Données météo d'Open-Meteo
 
-Pour obtenir les prévisions et rechercher des lieux, l'app se connecte à Open-Meteo, un service d'OpenMeteo GmbH (Suisse). Chaque demande de prévision contient les coordonnées du lieu, arrondies à 2 décimales. Une recherche de lieu envoie le texte que vous saisissez et la langue de l'app. Comme toute connexion Internet, chaque demande révèle aussi au serveur l'adresse IP de votre appareil.
+Pour obtenir les prévisions et rechercher des lieux, l'app se connecte à Open-Meteo, un service d'OpenMeteo GmbH (Suisse). Chaque demande de prévision contient les coordonnées du lieu, arrondies à 2 décimales. Si vous activez la qualité de l'air et les pollens, l'app demande aussi à Open-Meteo la prévision de la qualité de l'air du lieu affiché, avec les mêmes coordonnées arrondies. Une recherche de lieu envoie le texte que vous saisissez et la langue de l'app. Comme toute connexion Internet, chaque demande révèle aussi au serveur l'adresse IP de votre appareil.
 
 Widgets : si vous ajoutez un widget Meteogram, l'app partage avec le widget, sur votre appareil, les prévisions qu'elle a enregistrées et votre liste de lieux. Le widget peut télécharger une prévision pour son lieu depuis Open-Meteo de la même manière que l'app (coordonnées arrondies à environ 1 km). Les widgets de l'écran verrouillé affichent le nom du lieu et la prévision sur l'écran verrouillé. Rien ne quitte votre appareil, hormis ces demandes de prévision.
 
@@ -211,7 +211,7 @@ Envoyer des commentaires dans Réglages ouvre votre propre app de messagerie ave
 
 Si cette politique change, la nouvelle version, avec une nouvelle date, est publiée dans l'app et sur le web.
 
-Dernière mise à jour : 2 décembre 2026
+Dernière mise à jour : 13 décembre 2026
 
 ## Italiano
 
@@ -229,7 +229,7 @@ L'app non sincronizza questi dati. Il luogo selezionato, i suoi preferiti, le su
 
 ### Dati meteo da Open-Meteo
 
-Per ottenere le previsioni e cercare i luoghi, l'app si connette a Open-Meteo, un servizio di OpenMeteo GmbH (Svizzera). Ogni richiesta di previsione contiene le coordinate del luogo, arrotondate a 2 decimali. Una ricerca di luoghi invia il testo digitato e la lingua dell'app. Come ogni connessione a internet, ogni richiesta mostra inoltre al server l'indirizzo IP del suo dispositivo.
+Per ottenere le previsioni e cercare i luoghi, l'app si connette a Open-Meteo, un servizio di OpenMeteo GmbH (Svizzera). Ogni richiesta di previsione contiene le coordinate del luogo, arrotondate a 2 decimali. Se attiva la qualità dell'aria e i pollini, l'app richiede a Open-Meteo anche la previsione della qualità dell'aria per il luogo che sta guardando, con le stesse coordinate arrotondate. Una ricerca di luoghi invia il testo digitato e la lingua dell'app. Come ogni connessione a internet, ogni richiesta mostra inoltre al server l'indirizzo IP del suo dispositivo.
 
 Widget: se aggiunge un widget di Meteogram, l'app condivide con il widget, sul suo dispositivo, le previsioni che ha salvato e il suo elenco di luoghi. Il widget può scaricare da Open-Meteo una previsione per il proprio luogo, nello stesso modo dell'app (coordinate arrotondate a circa 1 km). I widget della schermata di blocco mostrano il nome del luogo e la previsione sulla schermata bloccata. Dal dispositivo non esce nulla oltre a queste richieste di previsione.
 
@@ -263,7 +263,7 @@ Invia feedback in Impostazioni apre la sua app di posta con una bozza di messagg
 
 Se questa informativa cambia, la nuova versione con una nuova data viene pubblicata nell'app e sul web.
 
-Ultimo aggiornamento: 2 dicembre 2026
+Ultimo aggiornamento: 13 dicembre 2026
 
 ## Español
 
@@ -281,7 +281,7 @@ La app no sincroniza estos datos. El lugar seleccionado, sus favoritos, sus ajus
 
 ### Datos meteorológicos de Open-Meteo
 
-Para obtener previsiones y buscar lugares, la app se conecta a Open-Meteo, un servicio de OpenMeteo GmbH (Suiza). Cada solicitud de previsión contiene las coordenadas del lugar, redondeadas a 2 decimales. Una búsqueda de lugares envía el texto que escribe y el idioma de la app. Como toda conexión a internet, cada solicitud también muestra al servidor la dirección IP de su dispositivo.
+Para obtener previsiones y buscar lugares, la app se conecta a Open-Meteo, un servicio de OpenMeteo GmbH (Suiza). Cada solicitud de previsión contiene las coordenadas del lugar, redondeadas a 2 decimales. Si activa la calidad del aire y el polen, la app también solicita a Open-Meteo la previsión de la calidad del aire del lugar que está viendo, con las mismas coordenadas redondeadas. Una búsqueda de lugares envía el texto que escribe y el idioma de la app. Como toda conexión a internet, cada solicitud también muestra al servidor la dirección IP de su dispositivo.
 
 Widgets: si añade un widget de Meteogram, la app comparte con el widget, en su dispositivo, las previsiones que ha guardado y su lista de lugares. El widget puede descargar de Open-Meteo una previsión de su lugar del mismo modo que la app (coordenadas redondeadas a aproximadamente 1 km). Los widgets de la pantalla de bloqueo muestran el nombre del lugar y la previsión en la pantalla bloqueada. Del dispositivo no sale nada salvo estas solicitudes de previsión.
 
@@ -315,7 +315,7 @@ Enviar comentarios en Ajustes abre su propia app de correo con un borrador de me
 
 Si esta política cambia, la nueva versión con una nueva fecha se publica en la app y en la web.
 
-Última actualización: 2 de diciembre de 2026
+Última actualización: 13 de diciembre de 2026
 
 ## Português (Brasil)
 
@@ -333,7 +333,7 @@ O app não sincroniza esses dados. O local selecionado, seus favoritos, seus aju
 
 ### Dados meteorológicos do Open-Meteo
 
-Para obter previsões e buscar locais, o app se conecta ao Open-Meteo, um serviço da OpenMeteo GmbH (Suíça). Cada solicitação de previsão contém as coordenadas do local, arredondadas para 2 casas decimais. Uma busca de locais envia o texto que você digita e o idioma do app. Como toda conexão com a internet, cada solicitação também mostra ao servidor o endereço IP do seu dispositivo.
+Para obter previsões e buscar locais, o app se conecta ao Open-Meteo, um serviço da OpenMeteo GmbH (Suíça). Cada solicitação de previsão contém as coordenadas do local, arredondadas para 2 casas decimais. Se você ativar a qualidade do ar e o pólen, o app também solicita ao Open-Meteo a previsão da qualidade do ar do local que você está vendo, com as mesmas coordenadas arredondadas. Uma busca de locais envia o texto que você digita e o idioma do app. Como toda conexão com a internet, cada solicitação também mostra ao servidor o endereço IP do seu dispositivo.
 
 Widgets: se você adicionar um widget do Meteogram, o app compartilha com o widget, no seu dispositivo, as previsões que armazenou e a sua lista de locais. O widget pode baixar do Open-Meteo uma previsão para o seu local, do mesmo modo que o app (coordenadas arredondadas para cerca de 1 km). Os widgets da Tela Bloqueada mostram o nome do local e a previsão na tela bloqueada. Nada sai do seu dispositivo além dessas solicitações de previsão.
 
@@ -367,7 +367,7 @@ Enviar feedback em Ajustes abre o seu próprio app de e-mail com um rascunho de 
 
 Se esta política mudar, a nova versão, com uma nova data, será publicada no app e na web.
 
-Última atualização: 2 de dezembro de 2026
+Última atualização: 13 de dezembro de 2026
 
 ## Norsk bokmål
 
@@ -385,7 +385,7 @@ Appen synkroniserer ikke disse dataene. Det valgte stedet, favorittene dine, inn
 
 ### Værdata fra Open-Meteo
 
-For å hente prognoser og søke etter steder kobler appen seg til Open-Meteo, en tjeneste fra OpenMeteo GmbH (Sveits). Hver prognoseforespørsel inneholder stedets koordinater, avrundet til 2 desimaler. Et stedssøk sender teksten du skriver og appens språk. Som enhver internettilkobling viser hver forespørsel også enhetens IP-adresse til serveren.
+For å hente prognoser og søke etter steder kobler appen seg til Open-Meteo, en tjeneste fra OpenMeteo GmbH (Sveits). Hver prognoseforespørsel inneholder stedets koordinater, avrundet til 2 desimaler. Hvis du slår på luftkvalitet og pollen, henter appen også luftkvalitetsprognosen for stedet du ser på fra Open-Meteo, med de samme avrundede koordinatene. Et stedssøk sender teksten du skriver og appens språk. Som enhver internettilkobling viser hver forespørsel også enhetens IP-adresse til serveren.
 
 Widgeter: hvis du legger til en Meteogram-widget, deler appen prognosene den har lagret og stedslisten din med widgeten på enheten din. Widgeten kan laste ned en prognose for stedet sitt fra Open-Meteo på samme måte som appen (koordinater avrundet til omtrent 1 km). Widgeter på låsskjermen viser stedsnavnet og prognosen på den låste skjermen. Ingenting forlater enheten din bortsett fra disse prognoseforespørslene.
 
@@ -419,7 +419,7 @@ Send tilbakemelding i Innstillinger åpner din egen e-postapp med et meldingsutk
 
 Hvis denne personvernerklæringen endres, publiseres den nye versjonen med ny dato i appen og på nettet.
 
-Sist oppdatert: 2. desember 2026
+Sist oppdatert: 13. desember 2026
 
 ## Svenska
 
@@ -437,7 +437,7 @@ Appen synkroniserar inte dessa data. Den valda platsen, dina favoriter, dina ins
 
 ### Väderdata från Open-Meteo
 
-För att hämta prognoser och söka efter platser ansluter appen till Open-Meteo, en tjänst från OpenMeteo GmbH (Schweiz). Varje prognosförfrågan innehåller platsens koordinater, avrundade till 2 decimaler. En platssökning skickar texten du skriver och appens språk. Som vid varje internetanslutning visar varje förfrågan också enhetens IP-adress för servern.
+För att hämta prognoser och söka efter platser ansluter appen till Open-Meteo, en tjänst från OpenMeteo GmbH (Schweiz). Varje prognosförfrågan innehåller platsens koordinater, avrundade till 2 decimaler. Om du slår på luftkvalitet och pollen hämtar appen också luftkvalitetsprognosen för platsen du tittar på från Open-Meteo, med samma avrundade koordinater. En platssökning skickar texten du skriver och appens språk. Som vid varje internetanslutning visar varje förfrågan också enhetens IP-adress för servern.
 
 Widgets: om du lägger till en Meteogram-widget delar appen de prognoser den har sparat och din lista över platser med widgeten på din enhet. Widgeten kan hämta en prognos för sin plats från Open-Meteo på samma sätt som appen (koordinater avrundade till cirka 1 km). Widgets på låsskärmen visar platsnamnet och prognosen på den låsta skärmen. Ingenting lämnar din enhet förutom dessa prognosförfrågningar.
 
@@ -471,7 +471,7 @@ Skicka feedback i Inställningar öppnar din egen e-postapp med ett meddelandeut
 
 Om den här integritetspolicyn ändras publiceras den nya versionen med ett nytt datum i appen och på webben.
 
-Senast uppdaterad: 2 december 2026
+Senast uppdaterad: 13 december 2026
 
 ## Čeština
 
@@ -489,7 +489,7 @@ Aplikace tato data nesynchronizuje. Vybrané místo, vaše oblíbená místa, va
 
 ### Data o počasí z Open-Meteo
 
-Pro získání předpovědí a vyhledávání míst se aplikace připojuje k Open-Meteo, službě společnosti OpenMeteo GmbH (Švýcarsko). Každý požadavek na předpověď obsahuje souřadnice místa zaokrouhlené na 2 desetinná místa. Vyhledávání místa odesílá zadaný text a jazyk aplikace. Jako každé připojení k internetu ukazuje každý požadavek serveru také IP adresu vašeho zařízení.
+Pro získání předpovědí a vyhledávání míst se aplikace připojuje k Open-Meteo, službě společnosti OpenMeteo GmbH (Švýcarsko). Každý požadavek na předpověď obsahuje souřadnice místa zaokrouhlené na 2 desetinná místa. Pokud zapnete kvalitu ovzduší a pyly, aplikace stahuje z Open-Meteo také předpověď kvality ovzduší pro zobrazené místo, se stejnými zaokrouhlenými souřadnicemi. Vyhledávání místa odesílá zadaný text a jazyk aplikace. Jako každé připojení k internetu ukazuje každý požadavek serveru také IP adresu vašeho zařízení.
 
 Widgety: pokud přidáte widget Meteogram, aplikace sdílí uložené předpovědi a váš seznam míst s widgetem ve vašem zařízení. Widget si může stáhnout předpověď pro své místo z Open-Meteo stejným způsobem jako aplikace (souřadnice zaokrouhlené na přibližně 1 km). Widgety na zamčené obrazovce zobrazují název místa a předpověď na zamčené obrazovce. Kromě těchto požadavků na předpověď neopouští vaše zařízení nic.
 
@@ -523,7 +523,7 @@ Odeslat zpětnou vazbu v Nastavení otevře vaši vlastní poštovní aplikaci s
 
 Pokud se tyto zásady změní, nová verze s novým datem se zveřejní v aplikaci a na webu.
 
-Poslední aktualizace: 2. prosince 2026
+Poslední aktualizace: 13. prosince 2026
 
 ## Slovenčina
 
@@ -541,7 +541,7 @@ Aplikácia tieto údaje nesynchronizuje. Vybraté miesto, vaše obľúbené mies
 
 ### Údaje o počasí z Open-Meteo
 
-Na získanie predpovedí a vyhľadávanie miest sa aplikácia pripája k Open-Meteo, službe spoločnosti OpenMeteo GmbH (Švajčiarsko). Každá požiadavka na predpoveď obsahuje súradnice miesta zaokrúhlené na 2 desatinné miesta. Vyhľadávanie miesta odosiela zadaný text a jazyk aplikácie. Ako každé pripojenie na internet, každá požiadavka ukazuje serveru aj IP adresu vášho zariadenia.
+Na získanie predpovedí a vyhľadávanie miest sa aplikácia pripája k Open-Meteo, službe spoločnosti OpenMeteo GmbH (Švajčiarsko). Každá požiadavka na predpoveď obsahuje súradnice miesta zaokrúhlené na 2 desatinné miesta. Ak zapnete kvalitu ovzdušia a peľ, aplikácia z Open-Meteo sťahuje aj predpoveď kvality ovzdušia pre zobrazené miesto, s rovnakými zaokrúhlenými súradnicami. Vyhľadávanie miesta odosiela zadaný text a jazyk aplikácie. Ako každé pripojenie na internet, každá požiadavka ukazuje serveru aj IP adresu vášho zariadenia.
 
 Widgety: ak pridáte widget Meteogram, aplikácia zdieľa uložené predpovede a váš zoznam miest s widgetom vo vašom zariadení. Widget si môže stiahnuť predpoveď pre svoje miesto z Open-Meteo rovnakým spôsobom ako aplikácia (súradnice zaokrúhlené na približne 1 km). Widgety na zamknutej obrazovke zobrazujú názov miesta a predpoveď na zamknutej obrazovke. Okrem týchto požiadaviek na predpoveď z vášho zariadenia nič neodchádza.
 
@@ -575,7 +575,7 @@ Odoslať spätnú väzbu v Nastaveniach otvorí vašu vlastnú poštovú apliká
 
 Ak sa tieto zásady zmenia, nová verzia s novým dátumom sa zverejní v aplikácii a na webe.
 
-Posledná aktualizácia: 2. decembra 2026
+Posledná aktualizácia: 13. decembra 2026
 
 ## Magyar
 
@@ -593,7 +593,7 @@ Az alkalmazás nem szinkronizálja ezeket az adatokat. A kiválasztott hely, a k
 
 ### Időjárási adatok az Open-Meteótól
 
-Az előrejelzések lekéréséhez és a helyek kereséséhez az alkalmazás az Open-Meteo szolgáltatáshoz csatlakozik, amelyet az OpenMeteo GmbH (Svájc) üzemeltet. Minden előrejelzés-lekérés a hely koordinátáit tartalmazza 2 tizedesjegyre kerekítve. A helykeresés a beírt szöveget és az alkalmazás nyelvét küldi el. Mint minden internetkapcsolatnál, minden kérés a szerver számára az eszköz IP-címét is láthatóvá teszi.
+Az előrejelzések lekéréséhez és a helyek kereséséhez az alkalmazás az Open-Meteo szolgáltatáshoz csatlakozik, amelyet az OpenMeteo GmbH (Svájc) üzemeltet. Minden előrejelzés-lekérés a hely koordinátáit tartalmazza 2 tizedesjegyre kerekítve. Ha bekapcsolja a levegőminőséget és a pollent, az alkalmazás az Open-Meteótól a megtekintett hely levegőminőség-előrejelzését is lekéri, ugyanazokkal a kerekített koordinátákkal. A helykeresés a beírt szöveget és az alkalmazás nyelvét küldi el. Mint minden internetkapcsolatnál, minden kérés a szerver számára az eszköz IP-címét is láthatóvá teszi.
 
 Widgetek: ha Meteogram widgetet ad hozzá, az alkalmazás megosztja az eltárolt előrejelzéseket és a helyek listáját az eszközön lévő widgettel. A widget az alkalmazással megegyező módon letöltheti a helyéhez tartozó előrejelzést az Open-Meteo szolgáltatástól (kb. 1 km-re kerekített koordináták). A Lezárási képernyő widgetjei a zárolt képernyőn is megjelenítik a hely nevét és az előrejelzést. Ezeken az előrejelzés-lekéréseken kívül semmi sem hagyja el az eszközt.
 
@@ -627,7 +627,7 @@ A Beállítások Visszajelzés küldése pontja megnyitja a saját levelezőalka
 
 Ha ez a szabályzat módosul, az új változat új dátummal jelenik meg az alkalmazásban és a weben.
 
-Utolsó frissítés: 2026. december 2.
+Utolsó frissítés: 2026. december 13.
 
 ## Română
 
@@ -645,7 +645,7 @@ Aplicația nu sincronizează aceste date. Locul selectat, favoritele dvs., confi
 
 ### Date meteo de la Open-Meteo
 
-Pentru a obține prognoze și a căuta locuri, aplicația se conectează la Open-Meteo, un serviciu al OpenMeteo GmbH (Elveția). Fiecare cerere de prognoză conține latitudinea și longitudinea locului, rotunjite la 2 zecimale. O căutare de loc trimite textul pe care îl introduceți și limba aplicației. Ca orice conexiune la internet, fiecare cerere arată serverului și adresa IP a dispozitivului dvs.
+Pentru a obține prognoze și a căuta locuri, aplicația se conectează la Open-Meteo, un serviciu al OpenMeteo GmbH (Elveția). Fiecare cerere de prognoză conține latitudinea și longitudinea locului, rotunjite la 2 zecimale. Dacă activați calitatea aerului și polenul, aplicația solicită de la Open-Meteo și prognoza calității aerului pentru locul afișat, cu aceeași latitudine și longitudine rotunjite. O căutare de loc trimite textul pe care îl introduceți și limba aplicației. Ca orice conexiune la internet, fiecare cerere arată serverului și adresa IP a dispozitivului dvs.
 
 Widgeturi: dacă adăugați un widget Meteogram, aplicația partajează cu widgetul de pe dispozitivul dvs. prognozele stocate și lista dvs. de locuri. Widgetul poate descărca o prognoză pentru locul său de la Open-Meteo în același mod ca aplicația (latitudine și longitudine rotunjite la aproximativ 1 km). Widgeturile de pe Ecranul blocat afișează numele locului și prognoza pe ecranul blocat. Nimic nu părăsește dispozitivul dvs. în afară de aceste cereri de prognoză.
 
@@ -679,7 +679,7 @@ Trimiteți feedback din Configurări deschide propria aplicație de e-mail cu un
 
 Dacă această politică se modifică, noua versiune, cu o dată nouă, este publicată în aplicație și pe web.
 
-Ultima actualizare: 2 decembrie 2026
+Ultima actualizare: 13 decembrie 2026
 
 ## Nederlands
 
@@ -697,7 +697,7 @@ De app synchroniseert deze gegevens niet. De geselecteerde plaats, je favorieten
 
 ### Weergegevens van Open-Meteo
 
-Om verwachtingen op te halen en plaatsen te zoeken, maakt de app verbinding met Open-Meteo, een dienst van OpenMeteo GmbH (Zwitserland). Elk verwachtingsverzoek bevat de coördinaten van de plaats, afgerond op 2 decimalen. Een zoekopdracht naar een plaats verstuurt de tekst die je typt en de taal van de app. Zoals bij elke internetverbinding toont elk verzoek ook het IP-adres van je apparaat aan de server.
+Om verwachtingen op te halen en plaatsen te zoeken, maakt de app verbinding met Open-Meteo, een dienst van OpenMeteo GmbH (Zwitserland). Elk verwachtingsverzoek bevat de coördinaten van de plaats, afgerond op 2 decimalen. Als je luchtkwaliteit en pollen inschakelt, haalt de app ook de luchtkwaliteitsverwachting voor de plaats die je bekijkt op bij Open-Meteo, met dezelfde afgeronde coördinaten. Een zoekopdracht naar een plaats verstuurt de tekst die je typt en de taal van de app. Zoals bij elke internetverbinding toont elk verzoek ook het IP-adres van je apparaat aan de server.
 
 Widgets: als je een Meteogram-widget toevoegt, deelt de app de verwachtingen die ze heeft bewaard en je lijst met plaatsen met de widget op je apparaat. De widget kan een verwachting voor zijn plaats op dezelfde manier als de app downloaden van Open-Meteo (coördinaten afgerond op ongeveer 1 km). Widgets op het toegangsscherm tonen de plaatsnaam en de verwachting terwijl het scherm vergrendeld is. Er verlaat niets je apparaat behalve deze verwachtingsverzoeken.
 
@@ -731,7 +731,7 @@ Stuur feedback in de instellingen van de app opent je eigen mail-app met een con
 
 Als dit beleid verandert, wordt de nieuwe versie met een nieuwe datum gepubliceerd in de app en op het web.
 
-Laatst bijgewerkt: 2 december 2026
+Laatst bijgewerkt: 13 december 2026
 
 ## Dansk
 
@@ -749,7 +749,7 @@ Appen synkroniserer ikke disse data. Det valgte sted, dine favoritter, dine inds
 
 ### Vejrdata fra Open-Meteo
 
-For at hente prognoser og søge efter steder opretter appen forbindelse til Open-Meteo, en tjeneste fra OpenMeteo GmbH (Schweiz). Hver prognoseanmodning indeholder stedets koordinater, afrundet til 2 decimaler. En stedsøgning sender den tekst, du skriver, og appens sprog. Som ved enhver internetforbindelse viser hver anmodning også din enheds IP-adresse for serveren.
+For at hente prognoser og søge efter steder opretter appen forbindelse til Open-Meteo, en tjeneste fra OpenMeteo GmbH (Schweiz). Hver prognoseanmodning indeholder stedets koordinater, afrundet til 2 decimaler. Hvis du slår luftkvalitet og pollen til, henter appen også luftkvalitetsprognosen for det viste sted fra Open-Meteo, med de samme afrundede koordinater. En stedsøgning sender den tekst, du skriver, og appens sprog. Som ved enhver internetforbindelse viser hver anmodning også din enheds IP-adresse for serveren.
 
 Widgets: Hvis du tilføjer en Meteogram-widget, deler appen de prognoser, den har gemt, og din liste over steder med widgetten på din enhed. Widgetten kan hente en prognose for sit sted fra Open-Meteo på samme måde som appen (koordinater afrundet til ca. 1 km). Widgets på låseskærmen viser stednavnet og prognosen, mens skærmen er låst. Intet forlader din enhed bortset fra disse prognoseanmodninger.
 
@@ -783,7 +783,7 @@ Send feedback i appens indstillinger åbner din egen mailapp med en beskedkladde
 
 Hvis denne politik ændres, offentliggøres den nye version med en ny dato i appen og på nettet.
 
-Senest opdateret: 2. december 2026
+Senest opdateret: 13. december 2026
 
 ## Suomi
 
@@ -801,7 +801,7 @@ Sovellus ei synkronoi näitä tietoja. Valittu paikka, suosikkisi, asetuksesi, t
 
 ### Säädata Open-Meteosta
 
-Ennusteiden hakemiseksi ja paikkojen etsimiseksi sovellus muodostaa yhteyden Open-Meteoon, jota ylläpitää OpenMeteo GmbH (Sveitsi). Jokainen ennustepyyntö sisältää paikan koordinaatit pyöristettyinä kahteen desimaaliin. Paikkahaku lähettää kirjoittamasi tekstin ja sovelluksen kielen. Kuten jokaisessa internetyhteydessä, jokainen pyyntö näyttää palvelimelle myös laitteesi IP-osoitteen.
+Ennusteiden hakemiseksi ja paikkojen etsimiseksi sovellus muodostaa yhteyden Open-Meteoon, jota ylläpitää OpenMeteo GmbH (Sveitsi). Jokainen ennustepyyntö sisältää paikan koordinaatit pyöristettyinä kahteen desimaaliin. Jos otat ilmanlaadun ja siitepölyn käyttöön, sovellus hakee Open-Meteosta myös katsomasi paikan ilmanlaatuennusteen samoilla pyöristetyillä koordinaateilla. Paikkahaku lähettää kirjoittamasi tekstin ja sovelluksen kielen. Kuten jokaisessa internetyhteydessä, jokainen pyyntö näyttää palvelimelle myös laitteesi IP-osoitteen.
 
 Widgetit: jos lisäät Meteogram-widgetin, sovellus jakaa tallentamansa ennusteet ja paikkaluettelosi laitteellasi olevan widgetin kanssa. Widget voi ladata ennusteen paikalleen Open-Meteosta samalla tavalla kuin sovellus (koordinaatit pyöristettyinä noin 1 km:iin). Lukitusnäytön widgetit näyttävät paikan nimen ja ennusteen lukitulla näytöllä. Mitään ei poistu laitteeltasi näitä ennustepyyntöjä lukuun ottamatta.
 
@@ -835,4 +835,4 @@ Lähetä palaute Asetuksissa avaa oman sähköpostisovelluksesi viestiluonnoksel
 
 Jos tämä käytäntö muuttuu, uusi versio julkaistaan uudella päivämäärällä apissa ja verkossa.
 
-Viimeksi päivitetty: 2. joulukuuta 2026
+Viimeksi päivitetty: 13. joulukuuta 2026
