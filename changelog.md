@@ -7,6 +7,14 @@ layout: default
 
 ## English
 
+### Version 1.2
+
+- Units of your choice: wind in knots or on the Beaufort scale, and units for temperature, precipitation and pressure.
+- Choose which lines and panels the chart shows.
+- Compare two weather models on one chart, with a daily agreement band.
+- The precipitation amount always next to its probability.
+- The weather icon now comes from the same model as the chart.
+
 ### Version 1.1
 
 - Home Screen and Lock Screen widgets, also in StandBy.
@@ -24,6 +32,14 @@ layout: default
 - Light and dark mode, Dynamic Type and VoiceOver support, in English and Polish.
 
 ## Polski
+
+### Wersja 1.2
+
+- Jednostki do wyboru: wiatr w węzłach lub w skali Beauforta oraz jednostki temperatury, opadów i ciśnienia.
+- Wybór linii i paneli, które pokazuje wykres.
+- Porównanie dwóch modeli pogodowych na jednym wykresie, z dziennym pasmem zgodności.
+- Ilość opadów zawsze obok prawdopodobieństwa.
+- Ikona pogody pochodzi teraz z tego samego modelu co wykres.
 
 ### Wersja 1.1
 
