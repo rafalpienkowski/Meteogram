@@ -7,6 +7,12 @@ layout: default
 
 ## English
 
+### Version 1.3
+
+- Forecast for any point you pick on a map (Choose on map in Locations).
+- With no town nearby, the header shows the point's coordinates.
+- Save map points as favourites, also for the widget.
+
 ### Version 1.2
 
 - Units of your choice: wind in knots or on the Beaufort scale, and units for temperature, precipitation and pressure.
@@ -32,6 +38,12 @@ layout: default
 - Light and dark mode, Dynamic Type and VoiceOver support, in English and Polish.
 
 ## Polski
+
+### Wersja 1.3
+
+- Prognoza dla dowolnego punktu wybranego na mapie (Wybierz na mapie w Lokalizacjach).
+- Gdy w pobliżu nie ma miejscowości, nagłówek pokazuje współrzędne punktu.
+- Punkty z mapy można zapisać w ulubionych, także dla widżetu.
 
 ### Wersja 1.2
 
