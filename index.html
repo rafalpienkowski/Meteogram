@@ -34,122 +34,400 @@
 <meta property="og:image" content="https://meteogram.dev/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Meteogram: an evening chart of temperature, rain, cloud, wind and pressure on one time axis.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Meteogram: hourly forecast on one chart">
 <meta name="twitter:description" content="Meteogram for iPhone and iPad shows the hourly weather forecast for any place as a classic meteogram. Free, without ads and without an account. The app does not track you.">
 <meta name="twitter:image" content="https://meteogram.dev/assets/og.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Meteogram", "description": "Meteogram for iPhone and iPad shows the hourly weather forecast for any place as a classic meteogram. Free, without ads and without an account. The app does not track you.", "url": "https://meteogram.dev/", "inLanguage": "en-US", "operatingSystem": "iOS 17 and later, iPadOS", "applicationCategory": "WeatherApplication", "image": "https://meteogram.dev/assets/og.png", "downloadUrl": "https://apps.apple.com/app/id6838388566", "installUrl": "https://apps.apple.com/app/id6838388566", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<meta name="twitter:image:alt" content="Meteogram: an evening chart of temperature, rain, cloud, wind and pressure on one time axis.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Meteogram", "description": "Meteogram for iPhone and iPad shows the hourly weather forecast for any place as a classic meteogram. Free, without ads and without an account. The app does not track you.", "url": "https://meteogram.dev/", "inLanguage": "en-US", "softwareVersion": "1.3", "applicationCategory": "WeatherApplication", "image": "https://meteogram.dev/assets/og.png", "screenshot": ["https://meteogram.dev/assets/screenshots/en/map.jpg", "https://meteogram.dev/assets/screenshots/en/widget.jpg"], "downloadUrl": "https://apps.apple.com/app/id6838388566", "installUrl": "https://apps.apple.com/app/id6838388566", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+<link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="assets/icon.png">
-<style>
-:root{color-scheme:light dark;--bg:#fff;--fg:#1c1c1e;--muted:#5b5f66;--accent:#1f66c8;--line:#d9dde3;--card:#f4f6f9}
-@media (prefers-color-scheme:dark){:root{--bg:#000;--fg:#f2f2f7;--muted:#a1a6ad;--accent:#6aa8ff;--line:#38383a;--card:#1c1c1e}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.5 -apple-system,system-ui,sans-serif;-webkit-text-size-adjust:100%}
-a{color:var(--accent)}
-a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.wrap{max-width:46rem;margin:0 auto;padding:0 16px}
-nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;padding:8px 0;border-bottom:1px solid var(--line)}
-.nav-label{font-size:15px;color:var(--muted)}
-nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:2px}
-nav a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;font-size:26px;line-height:1;text-decoration:none;border-radius:10px}
-nav a[aria-current]{outline:2px solid var(--accent);outline-offset:-2px;background:var(--card)}
-.hero{text-align:center;padding:32px 0 8px}
-.icon{width:96px;height:96px;border-radius:22px}
-h1{font-size:2.2rem;margin:12px 0 4px}
-.tagline{font-size:1.3rem;font-weight:600;margin:4px 0}
-.pitch{font-size:1.15rem;margin:8px auto;max-width:36rem}
-.muted{color:var(--muted)}
-.badge{display:inline-block;padding:12px}
-.badge img{height:48px;width:auto;display:block}
-h2{font-size:1.35rem;margin:32px 0 8px}
-ul.list{padding-left:1.2em}
-ul.list li{margin:6px 0}
-.new,.next{background:var(--card);border-radius:12px;padding:4px 16px 8px;margin-top:32px}
-.new h2,.next h2{margin-top:16px}
-.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:12px 0}
-.shots-ipad{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.shots img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
-footer{margin:40px 0 24px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
-footer p{margin:6px 0}
-</style>
+<link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6ce9f46a77ee417ea2d4642272cf37ef"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
-<header class="wrap">
-<nav aria-label="Language">
-<span class="nav-label" lang="en">Language:</span>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top"><div class="wrap top-in">
+<a class="brand" href="./"><img src="assets/icon.png" alt="" width="36" height="36">Meteogram</a>
+<nav class="top-nav" aria-label="Site">
+<details class="lang">
+<summary><span class="visually-hidden">Language</span> English (US)</summary>
 <ul>
-<li><a href="./" hreflang="en-US" lang="en-US" title="English (US)" aria-label="English (US)" aria-current="page">🇺🇸</a></li>
-<li><a href="en-gb/" hreflang="en-GB" lang="en-GB" title="English (UK)" aria-label="English (UK)">🇬🇧</a></li>
-<li><a href="pl/" hreflang="pl" lang="pl" title="Polski" aria-label="Polski">🇵🇱</a></li>
-<li><a href="de/" hreflang="de" lang="de" title="Deutsch" aria-label="Deutsch">🇩🇪</a></li>
-<li><a href="fr/" hreflang="fr" lang="fr" title="Français" aria-label="Français">🇫🇷</a></li>
-<li><a href="it/" hreflang="it" lang="it" title="Italiano" aria-label="Italiano">🇮🇹</a></li>
-<li><a href="es/" hreflang="es" lang="es" title="Español" aria-label="Español">🇪🇸</a></li>
-<li><a href="pt-br/" hreflang="pt-BR" lang="pt-BR" title="Português (Brasil)" aria-label="Português (Brasil)">🇧🇷</a></li>
-<li><a href="nb/" hreflang="nb" lang="nb" title="Norsk bokmål" aria-label="Norsk bokmål">🇳🇴</a></li>
-<li><a href="sv/" hreflang="sv" lang="sv" title="Svenska" aria-label="Svenska">🇸🇪</a></li>
-<li><a href="cs/" hreflang="cs" lang="cs" title="Čeština" aria-label="Čeština">🇨🇿</a></li>
-<li><a href="sk/" hreflang="sk" lang="sk" title="Slovenčina" aria-label="Slovenčina">🇸🇰</a></li>
-<li><a href="hu/" hreflang="hu" lang="hu" title="Magyar" aria-label="Magyar">🇭🇺</a></li>
-<li><a href="ro/" hreflang="ro" lang="ro" title="Română" aria-label="Română">🇷🇴</a></li>
-<li><a href="nl/" hreflang="nl" lang="nl" title="Nederlands" aria-label="Nederlands">🇳🇱</a></li>
-<li><a href="da/" hreflang="da" lang="da" title="Dansk" aria-label="Dansk">🇩🇰</a></li>
-<li><a href="fi/" hreflang="fi" lang="fi" title="Suomi" aria-label="Suomi">🇫🇮</a></li>
+<li><a href="./" hreflang="en-US" lang="en-US" aria-current="page">English (US)</a></li>
+<li><a href="en-gb/" hreflang="en-GB" lang="en-GB">English (UK)</a></li>
+<li><a href="pl/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="de/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="fr/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="it/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="es/" hreflang="es" lang="es">Español</a></li>
+<li><a href="pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="nb/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="sv/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="cs/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="sk/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="hu/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="ro/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="nl/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="da/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="fi/" hreflang="fi" lang="fi">Suomi</a></li>
 </ul>
+</details>
+<a class="dl" href="https://apps.apple.com/app/id6838388566">Download</a>
 </nav>
-</header>
-<main class="wrap">
-<div class="hero">
-<img class="icon" src="assets/icon.png" alt="" width="96" height="96">
-<h1>Meteogram</h1>
-<p class="tagline">The forecast as one honest chart</p>
-<p class="pitch">Meteogram for iPhone and iPad shows the hourly forecast for any place as a classic meteogram: temperature, precipitation, clouds, wind and pressure on one shared time axis.</p>
-<p class="muted">Free, without ads and without an account. The app does not track you.</p>
-<a class="badge" href="https://apps.apple.com/app/id6838388566"><img src="assets/badges/en-US.svg" alt="Download on the App Store" width="144" height="48"></a>
+</div></header>
+
+<main id="main">
+<div class="sky">
+<section class="hero wrap" id="hero" aria-labelledby="hero-h">
+<div class="hero-copy">
+<h1 id="hero-h">The whole forecast on one chart.</h1>
+<p class="hero-sub">Temperature, rain, cloud, wind and pressure, hour by hour, on one time axis. See when the rain starts, when the wind picks up and when it clears.</p>
+<a class="badge" href="https://apps.apple.com/app/id6838388566"><img src="assets/badges/en-US.svg" alt="Download on the App Store" width="156" height="52"></a>
+<p class="hero-facts">Free, no ads, no account. The app does not track you.</p>
 </div>
-<section>
-<h2>What it does</h2>
-<ul class="list">
-<li>Stacked panels for temperature with feels-like temperature and dew point, rain and snow, low, mid and high clouds, wind with gusts and direction, and air pressure.</li>
-<li>Touch and drag across the chart, or tap it, to read the values for any hour.</li>
-<li>Weather models are combined automatically hour by hour, and the chart shows where the data comes from. You can also pick a single model.</li>
-<li>Search for a city, save favorites, or use My location (optional, asked only when you tap it).</li>
-<li>The latest forecast is saved on your device, so it opens instantly and works offline.</li>
-<li>Light and dark mode, Dynamic Type and VoiceOver support.</li>
-<li>In 16 languages.</li>
-</ul>
-</section>
-<section class="new">
-<h2>New in 1.3</h2>
-<ul class="list">
-<li>Pick any point on a map and see its forecast, and save it as a favorite.</li>
-</ul>
-</section>
-<section>
-<h2>Screenshots</h2>
-<div class="shots">
-<img src="assets/screenshots/en/1.jpg" alt="Forecast chart" width="600" height="1303" loading="lazy">
-<img src="assets/screenshots/en/2.jpg" alt="Choosing a point on the map" width="600" height="1303" loading="lazy">
-<img src="assets/screenshots/en/3.jpg" alt="Home Screen widget with the forecast chart" width="600" height="1303" loading="lazy">
+<figure class="hero-chart" id="chart">
+<div class="chart-card">
+<div class="chart-scroll" id="hero-scrub" tabindex="0" role="group" aria-label="Example chart" data-js-label="Example chart. Use the left and right arrow keys to select an hour.">
+<svg id="hero-mg" class="mg" viewBox="0 0 760 500" role="img" aria-label="Example meteogram of 48 hours in which a cold front passes in the evening: temperature falls from 20 to 6 degrees, rain peaks at 4.4 millimetres an hour, gusts reach 66 km/h and pressure dips to 1000 hPa before rising again.">
+<g id="mg-body">
+<rect class="g-panel" x="40" y="28" width="686" height="108"/>
+<rect class="g-night" x="147.2" y="28" width="142.9" height="108"/>
+<rect class="g-night" x="490.2" y="28" width="142.9" height="108"/>
+<rect class="g-coarse" x="640.2" y="28" width="85.8" height="108"/>
+<rect class="g-panel" x="40" y="148" width="686" height="84"/>
+<rect class="g-night" x="147.2" y="148" width="142.9" height="84"/>
+<rect class="g-night" x="490.2" y="148" width="142.9" height="84"/>
+<rect class="g-coarse" x="640.2" y="148" width="85.8" height="84"/>
+<rect class="g-panel" x="40" y="244" width="686" height="60"/>
+<rect class="g-night" x="147.2" y="244" width="142.9" height="60"/>
+<rect class="g-night" x="490.2" y="244" width="142.9" height="60"/>
+<rect class="g-coarse" x="640.2" y="244" width="85.8" height="60"/>
+<rect class="g-panel" x="40" y="316" width="686" height="88"/>
+<rect class="g-night" x="147.2" y="316" width="142.9" height="88"/>
+<rect class="g-night" x="490.2" y="316" width="142.9" height="88"/>
+<rect class="g-coarse" x="640.2" y="316" width="85.8" height="88"/>
+<rect class="g-panel" x="40" y="416" width="686" height="68"/>
+<rect class="g-night" x="147.2" y="416" width="142.9" height="68"/>
+<rect class="g-night" x="490.2" y="416" width="142.9" height="68"/>
+<rect class="g-coarse" x="640.2" y="416" width="85.8" height="68"/>
+<text class="g-num" x="40.0" y="17" text-anchor="start">12</text>
+<text class="g-num" x="125.8" y="17" text-anchor="middle">18</text>
+<line class="g-tick" x1="125.8" y1="22" x2="125.8" y2="28"/>
+<text class="g-num" x="211.5" y="17" text-anchor="middle">00</text>
+<text class="g-num" x="297.2" y="17" text-anchor="middle">06</text>
+<line class="g-tick" x1="297.2" y1="22" x2="297.2" y2="28"/>
+<text class="g-num" x="383.0" y="17" text-anchor="middle">12</text>
+<line class="g-tick" x1="383.0" y1="22" x2="383.0" y2="28"/>
+<text class="g-num" x="468.8" y="17" text-anchor="middle">18</text>
+<line class="g-tick" x1="468.8" y1="22" x2="468.8" y2="28"/>
+<text class="g-num" x="554.5" y="17" text-anchor="middle">00</text>
+<text class="g-num" x="640.2" y="17" text-anchor="middle">06</text>
+<line class="g-tick" x1="640.2" y1="22" x2="640.2" y2="28"/>
+<text class="g-num" x="726.0" y="17" text-anchor="end">12</text>
+<line class="g-grid" x1="40" y1="111.1" x2="726" y2="111.1"/>
+<text class="g-num" x="34" y="115.1" text-anchor="end">5</text>
+<line class="g-grid" x1="40" y1="90.2" x2="726" y2="90.2"/>
+<text class="g-num" x="34" y="94.2" text-anchor="end">10</text>
+<line class="g-grid" x1="40" y1="69.3" x2="726" y2="69.3"/>
+<text class="g-num" x="34" y="73.3" text-anchor="end">15</text>
+<line class="g-grid" x1="40" y1="48.4" x2="726" y2="48.4"/>
+<text class="g-num" x="34" y="52.4" text-anchor="end">20</text>
+<text class="g-unit" x="45" y="41">°C</text>
+<line class="g-grid" x1="40" y1="208.0" x2="726" y2="208.0"/>
+<text class="g-num" x="34" y="212.0" text-anchor="end">2</text>
+<line class="g-grid" x1="40" y1="184.0" x2="726" y2="184.0"/>
+<text class="g-num" x="34" y="188.0" text-anchor="end">4</text>
+<text class="g-unit" x="45" y="161">mm</text>
+<line class="g-grid" x1="40" y1="366.6" x2="726" y2="366.6"/>
+<text class="g-num" x="34" y="370.6" text-anchor="end">20</text>
+<line class="g-grid" x1="40" y1="351.1" x2="726" y2="351.1"/>
+<text class="g-num" x="34" y="355.1" text-anchor="end">40</text>
+<line class="g-grid" x1="40" y1="335.7" x2="726" y2="335.7"/>
+<text class="g-num" x="34" y="339.7" text-anchor="end">60</text>
+<text class="g-unit" x="45" y="329">km/h</text>
+<line class="g-grid" x1="40" y1="471.3" x2="726" y2="471.3"/>
+<text class="g-num" x="34" y="475.3" text-anchor="end">1000</text>
+<line class="g-grid" x1="40" y1="454.0" x2="726" y2="454.0"/>
+<text class="g-num" x="34" y="458.0" text-anchor="end">1010</text>
+<line class="g-grid" x1="40" y1="436.7" x2="726" y2="436.7"/>
+<text class="g-num" x="34" y="440.7" text-anchor="end">1020</text>
+<text class="g-unit" x="45" y="429">hPa</text>
+<path class="g-prob-area" d="M40.0,228.4 L47.1,228.0 L54.3,226.7 L61.4,224.7 L68.6,222.2 L75.7,219.4 L82.9,216.6 L90.0,214.1 L97.2,212.1 L104.3,210.8 L111.5,210.4 L118.6,207.6 L125.8,200.0 L132.9,189.5 L140.0,179.1 L147.2,171.4 L154.3,168.6 L161.5,167.7 L168.6,165.4 L175.8,163.1 L182.9,162.2 L190.1,163.0 L197.2,165.2 L204.4,168.3 L211.5,171.3 L218.6,173.6 L225.8,174.4 L232.9,176.8 L240.1,183.4 L247.2,192.4 L254.4,201.4 L261.5,208.0 L268.7,210.4 L275.8,210.9 L283.0,212.5 L290.1,214.8 L297.2,217.6 L304.4,220.4 L311.5,222.7 L318.7,224.3 L325.8,224.8 L333.0,224.4 L340.1,223.4 L347.3,221.8 L354.4,219.8 L361.6,217.6 L368.7,215.4 L375.9,213.4 L383.0,211.8 L390.1,210.8 L397.3,210.4 L404.4,208.5 L411.6,203.9 L418.7,199.3 L425.9,197.4 L433.0,199.3 L440.2,203.9 L447.3,208.5 L454.5,210.4 L461.6,211.5 L468.8,214.4 L475.9,218.3 L483.0,222.3 L490.2,225.2 L497.3,226.2 L504.5,226.2 L511.6,226.3 L518.8,226.3 L525.9,226.3 L533.1,226.4 L540.2,226.5 L547.4,226.6 L554.5,226.7 L561.6,226.8 L568.8,226.9 L575.9,227.0 L583.1,227.1 L590.2,227.3 L597.4,227.4 L604.5,227.5 L611.7,227.7 L618.8,227.8 L626.0,228.0 L633.1,228.1 L640.2,228.2 L647.4,228.4 L654.5,228.5 L661.7,228.6 L668.8,228.7 L676.0,228.8 L683.1,228.9 L690.3,228.9 L697.4,229.0 L704.6,229.1 L711.7,229.1 L718.9,229.1 L726.0,229.1 L726.0,232 L40,232 Z"/>
+<path class="g-prob" d="M40.0,228.4 L47.1,228.0 L54.3,226.7 L61.4,224.7 L68.6,222.2 L75.7,219.4 L82.9,216.6 L90.0,214.1 L97.2,212.1 L104.3,210.8 L111.5,210.4 L118.6,207.6 L125.8,200.0 L132.9,189.5 L140.0,179.1 L147.2,171.4 L154.3,168.6 L161.5,167.7 L168.6,165.4 L175.8,163.1 L182.9,162.2 L190.1,163.0 L197.2,165.2 L204.4,168.3 L211.5,171.3 L218.6,173.6 L225.8,174.4 L232.9,176.8 L240.1,183.4 L247.2,192.4 L254.4,201.4 L261.5,208.0 L268.7,210.4 L275.8,210.9 L283.0,212.5 L290.1,214.8 L297.2,217.6 L304.4,220.4 L311.5,222.7 L318.7,224.3 L325.8,224.8 L333.0,224.4 L340.1,223.4 L347.3,221.8 L354.4,219.8 L361.6,217.6 L368.7,215.4 L375.9,213.4 L383.0,211.8 L390.1,210.8 L397.3,210.4 L404.4,208.5 L411.6,203.9 L418.7,199.3 L425.9,197.4 L433.0,199.3 L440.2,203.9 L447.3,208.5 L454.5,210.4 L461.6,211.5 L468.8,214.4 L475.9,218.3 L483.0,222.3 L490.2,225.2 L497.3,226.2 L504.5,226.2 L511.6,226.3 L518.8,226.3 L525.9,226.3 L533.1,226.4 L540.2,226.5 L547.4,226.6 L554.5,226.7 L561.6,226.8 L568.8,226.9 L575.9,227.0 L583.1,227.1 L590.2,227.3 L597.4,227.4 L604.5,227.5 L611.7,227.7 L618.8,227.8 L626.0,228.0 L633.1,228.1 L640.2,228.2 L647.4,228.4 L654.5,228.5 L661.7,228.6 L668.8,228.7 L676.0,228.8 L683.1,228.9 L690.3,228.9 L697.4,229.0 L704.6,229.1 L711.7,229.1 L718.9,229.1 L726.0,229.1"/>
+<text class="g-num" x="731" y="200.0">50</text>
+<text class="g-num" x="731" y="164.0">100</text>
+<text class="g-num" x="731" y="231">%</text>
+<path class="g-rain" d="M127.2,229.6h11.3v2.4h-11.3zM141.5,221.2h11.3v10.8h-11.3zM155.8,200.8h11.3v31.2h-11.3zM170.1,179.2h11.3v52.8h-11.3zM184.4,193.6h11.3v38.4h-11.3zM198.7,210.4h11.3v21.6h-11.3zM213.0,221.2h11.3v10.8h-11.3zM227.3,227.2h11.3v4.8h-11.3zM241.6,230.8h11.3v1.2h-11.3zM398.8,229.6h11.3v2.4h-11.3zM413.1,224.8h11.3v7.2h-11.3zM427.4,228.4h11.3v3.6h-11.3z"/>
+<path class="g-cloud-high" d="M40.0,251.8h14.29v4.4h-14.29zM54.3,249.7h14.29v8.5h-14.29zM68.6,247.7h14.29v12.7h-14.29zM82.9,247.2h14.29v13.7h-14.29zM97.2,245.9h14.29v16.1h-14.29zM111.5,244.7h14.29v18.6h-14.29zM125.8,244.5h14.29v19.0h-14.29zM140.0,244.6h14.29v18.8h-14.29zM154.3,244.7h14.29v18.6h-14.29zM168.6,244.9h14.29v18.2h-14.29zM182.9,245.1h14.29v17.9h-14.29zM197.2,245.2h14.29v17.5h-14.29zM211.5,245.4h14.29v17.3h-14.29zM225.8,245.4h14.29v17.1h-14.29zM240.1,245.8h14.29v16.3h-14.29zM254.4,248.3h14.29v11.4h-14.29zM268.7,250.8h14.29v6.5h-14.29zM283.0,251.2h14.29v5.6h-14.29zM297.2,251.5h14.29v4.9h-14.29zM311.5,252.1h14.29v3.8h-14.29zM325.8,252.7h14.29v2.7h-14.29zM340.1,253.0h14.29v2.0h-14.29zM354.4,253.0h14.29v2.0h-14.29zM368.7,252.8h14.29v2.5h-14.29zM383.0,252.3h14.29v3.4h-14.29zM397.3,251.7h14.29v4.6h-14.29zM411.6,251.1h14.29v5.9h-14.29zM425.9,250.5h14.29v7.1h-14.29zM440.2,250.0h14.29v8.0h-14.29zM454.5,249.8h14.29v8.5h-14.29zM468.8,249.7h14.29v8.5h-14.29zM483.0,249.9h14.29v8.2h-14.29zM497.3,250.2h14.29v7.6h-14.29zM511.6,250.6h14.29v6.7h-14.29zM525.9,251.1h14.29v5.7h-14.29zM540.2,251.6h14.29v4.7h-14.29zM554.5,252.1h14.29v3.7h-14.29zM568.8,252.6h14.29v2.9h-14.29zM583.1,252.9h14.29v2.3h-14.29zM597.4,253.0h14.29v1.9h-14.29zM611.7,253.0h14.29v2.0h-14.29zM626.0,252.7h14.29v2.5h-14.29zM640.2,252.2h14.29v3.6h-14.29zM654.5,251.5h14.29v5.0h-14.29zM668.8,250.8h14.29v6.4h-14.29zM683.1,250.1h14.29v7.8h-14.29zM697.4,249.6h14.29v8.9h-14.29zM711.7,249.3h14.29v9.4h-14.29z"/>
+<path class="g-cloud-mid" d="M54.3,273.4h14.29v1.2h-14.29zM68.6,273.1h14.29v1.8h-14.29zM82.9,272.8h14.29v2.5h-14.29zM97.2,270.7h14.29v6.6h-14.29zM111.5,267.8h14.29v12.4h-14.29zM125.8,265.7h14.29v16.5h-14.29zM140.0,265.4h14.29v17.1h-14.29zM154.3,265.3h14.29v17.4h-14.29zM168.6,265.1h14.29v17.8h-14.29zM182.9,264.9h14.29v18.3h-14.29zM197.2,264.6h14.29v18.7h-14.29zM211.5,264.5h14.29v19.0h-14.29zM225.8,264.9h14.29v18.2h-14.29zM240.1,267.4h14.29v13.3h-14.29zM254.4,269.8h14.29v8.4h-14.29zM268.7,270.4h14.29v7.2h-14.29zM283.0,271.6h14.29v4.8h-14.29zM297.2,272.9h14.29v2.3h-14.29zM311.5,273.0h14.29v2.0h-14.29zM325.8,272.6h14.29v2.8h-14.29zM340.1,271.8h14.29v4.3h-14.29zM354.4,270.9h14.29v6.2h-14.29zM368.7,270.0h14.29v8.0h-14.29zM383.0,269.2h14.29v9.5h-14.29zM397.3,268.8h14.29v10.3h-14.29zM411.6,268.8h14.29v10.4h-14.29zM425.9,269.0h14.29v10.0h-14.29zM440.2,269.2h14.29v9.6h-14.29zM454.5,269.5h14.29v9.0h-14.29zM468.8,271.1h14.29v5.7h-14.29zM483.0,272.8h14.29v2.4h-14.29zM497.3,273.1h14.29v1.9h-14.29zM511.6,273.1h14.29v1.9h-14.29zM525.9,273.1h14.29v1.9h-14.29zM540.2,273.1h14.29v1.9h-14.29zM554.5,273.1h14.29v1.9h-14.29zM568.8,273.1h14.29v1.9h-14.29zM583.1,273.1h14.29v1.9h-14.29zM597.4,273.1h14.29v1.9h-14.29zM611.7,273.1h14.29v1.9h-14.29zM626.0,273.1h14.29v1.9h-14.29zM640.2,273.1h14.29v1.9h-14.29zM654.5,273.1h14.29v1.9h-14.29zM668.8,273.1h14.29v1.9h-14.29zM683.1,273.1h14.29v1.9h-14.29zM697.4,273.1h14.29v1.9h-14.29zM711.7,273.1h14.29v1.9h-14.29z"/>
+<line class="g-grid" x1="40" y1="264.0" x2="726" y2="264.0"/>
+<path class="g-cloud-low" d="M82.9,293.4h14.29v1.2h-14.29zM97.2,293.2h14.29v1.6h-14.29zM111.5,293.1h14.29v1.9h-14.29zM125.8,292.1h14.29v3.8h-14.29zM140.0,287.4h14.29v13.3h-14.29zM154.3,286.1h14.29v15.8h-14.29zM168.6,284.8h14.29v18.4h-14.29zM182.9,284.6h14.29v18.9h-14.29zM197.2,285.1h14.29v17.8h-14.29zM211.5,285.8h14.29v16.4h-14.29zM225.8,286.3h14.29v15.3h-14.29zM240.1,286.9h14.29v14.2h-14.29zM254.4,289.2h14.29v9.5h-14.29zM268.7,289.1h14.29v9.7h-14.29zM283.0,287.4h14.29v13.3h-14.29zM297.2,289.2h14.29v9.7h-14.29zM311.5,292.1h14.29v3.8h-14.29zM325.8,292.5h14.29v3.0h-14.29zM340.1,291.9h14.29v4.2h-14.29zM354.4,290.9h14.29v6.2h-14.29zM368.7,289.9h14.29v8.1h-14.29zM383.0,289.3h14.29v9.3h-14.29zM397.3,289.3h14.29v9.4h-14.29zM411.6,289.5h14.29v8.9h-14.29zM425.9,289.9h14.29v8.2h-14.29zM440.2,290.2h14.29v7.7h-14.29zM454.5,290.3h14.29v7.3h-14.29zM468.8,291.4h14.29v5.3h-14.29zM483.0,292.8h14.29v2.3h-14.29z"/>
+<line class="g-grid" x1="40" y1="284.0" x2="726" y2="284.0"/>
+<path class="g-gust" d="M40.0,363.5 L47.1,363.3 L54.3,362.9 L61.4,362.1 L68.6,361.2 L75.7,360.1 L82.9,358.9 L90.0,357.7 L97.2,356.5 L104.3,355.6 L111.5,354.8 L118.6,354.4 L125.8,354.2 L132.9,353.0 L140.0,349.6 L147.2,345.0 L154.3,340.3 L161.5,337.0 L168.6,335.7 L175.8,333.4 L182.9,331.1 L190.1,332.7 L197.2,336.5 L204.4,340.3 L211.5,341.9 L218.6,342.5 L225.8,344.1 L232.9,346.6 L240.1,349.6 L247.2,352.6 L254.4,355.1 L261.5,356.7 L268.7,357.3 L275.8,357.4 L283.0,357.8 L290.1,358.4 L297.2,359.2 L304.4,360.2 L311.5,361.2 L318.7,362.2 L325.8,363.1 L333.0,363.9 L340.1,364.5 L347.3,364.9 L354.4,365.0 L361.6,364.8 L368.7,364.3 L375.9,363.4 L383.0,362.3 L390.1,361.0 L397.3,359.6 L404.4,358.2 L411.6,356.9 L418.7,355.8 L425.9,355.0 L433.0,354.4 L440.2,354.2 L447.3,354.5 L454.5,355.3 L461.6,356.5 L468.8,358.1 L475.9,359.9 L483.0,361.9 L490.2,363.9 L497.3,365.8 L504.5,367.4 L511.6,368.6 L518.8,369.4 L525.9,369.7 L533.1,369.7 L540.2,369.7 L547.4,369.8 L554.5,369.9 L561.6,370.0 L568.8,370.1 L575.9,370.3 L583.1,370.4 L590.2,370.6 L597.4,370.7 L604.5,370.9 L611.7,371.0 L618.8,371.1 L626.0,371.1 L633.1,371.2 L640.2,371.2 L647.4,371.1 L654.5,370.7 L661.7,370.1 L668.8,369.3 L676.0,368.3 L683.1,367.3 L690.3,366.3 L697.4,365.4 L704.6,364.6 L711.7,364.0 L718.9,363.6 L726.0,363.5"/>
+<path class="g-wind" d="M40.0,371.2 L47.1,371.1 L54.3,370.9 L61.4,370.5 L68.6,370.0 L75.7,369.5 L82.9,368.9 L90.0,368.3 L97.2,367.7 L104.3,367.2 L111.5,366.9 L118.6,366.7 L125.8,366.6 L132.9,365.8 L140.0,363.9 L147.2,361.2 L154.3,358.5 L161.5,356.5 L168.6,355.8 L175.8,354.2 L182.9,352.7 L190.1,353.6 L197.2,355.8 L204.4,358.0 L211.5,358.9 L218.6,359.2 L225.8,360.2 L232.9,361.7 L240.1,363.5 L247.2,365.3 L254.4,366.8 L261.5,367.8 L268.7,368.1 L275.8,368.2 L283.0,368.4 L290.1,368.8 L297.2,369.3 L304.4,369.8 L311.5,370.4 L318.7,371.0 L325.8,371.6 L333.0,372.1 L340.1,372.4 L347.3,372.7 L354.4,372.7 L361.6,372.6 L368.7,372.3 L375.9,371.8 L383.0,371.2 L390.1,370.5 L397.3,369.7 L404.4,368.9 L411.6,368.1 L418.7,367.5 L425.9,367.0 L433.0,366.7 L440.2,366.6 L447.3,366.7 L454.5,367.1 L461.6,367.8 L468.8,368.7 L475.9,369.7 L483.0,370.8 L490.2,371.9 L497.3,372.9 L504.5,373.8 L511.6,374.5 L518.8,374.9 L525.9,375.1 L533.1,375.1 L540.2,375.1 L547.4,375.1 L554.5,375.2 L561.6,375.2 L568.8,375.3 L575.9,375.4 L583.1,375.4 L590.2,375.5 L597.4,375.6 L604.5,375.7 L611.7,375.7 L618.8,375.8 L626.0,375.8 L633.1,375.8 L640.2,375.8 L647.4,375.7 L654.5,375.5 L661.7,375.2 L668.8,374.7 L676.0,374.1 L683.1,373.5 L690.3,372.9 L697.4,372.4 L704.6,371.9 L711.7,371.5 L718.9,371.3 L726.0,371.2"/>
+<path class="g-arrow" transform="translate(82.9 393) rotate(-37)" d="M-7,0H6M2,-4L7,0L2,4"/>
+<path class="g-arrow" transform="translate(125.8 393) rotate(-31)" d="M-7,0H6M2,-4L7,0L2,4"/>
+<path class="g-arrow" transform="translate(168.6 393) rotate(-13)" d="M-7,0H6M2,-4L7,0L2,4"/>
+<path class="g-arrow" transform="translate(211.5 393) rotate(40)" d="M-7,0H6M2,-4L7,0L2,4"/>
+<path class="g-arrow" transform="translate(254.4 393) rotate(41)" d="M-7,0H6M2,-4L7,0L2,4"/>
+<path class="g-arrow" transform="translate(297.2 393) rotate(43)" d="M-7,0H6M2,-4L7,0L2,4"/>
+<path class="g-arrow" transform="translate(340.1 393) rotate(45)" d="M-7,0H6M2,-4L7,0L2,4"/>
+<path class="g-arrow" transform="translate(383.0 393) rotate(48)" d="M-7,0H6M2,-4L7,0L2,4"/>
+<path class="g-arrow" transform="translate(425.9 393) rotate(49)" d="M-7,0H6M2,-4L7,0L2,4"/>
+<path class="g-arrow" transform="translate(468.8 393) rotate(50)" d="M-7,0H6M2,-4L7,0L2,4"/>
+<path class="g-arrow" transform="translate(511.6 393) rotate(48)" d="M-7,0H6M2,-4L7,0L2,4"/>
+<path class="g-arrow" transform="translate(554.5 393) rotate(42)" d="M-7,0H6M2,-4L7,0L2,4"/>
+<path class="g-arrow" transform="translate(597.4 393) rotate(35)" d="M-7,0H6M2,-4L7,0L2,4"/>
+<path class="g-arrow" transform="translate(640.2 393) rotate(28)" d="M-7,0H6M2,-4L7,0L2,4"/>
+<path class="g-arrow" transform="translate(683.1 393) rotate(22)" d="M-7,0H6M2,-4L7,0L2,4"/>
+<path class="g-pres" d="M40.0,450.5 L47.1,450.7 L54.3,451.0 L61.4,451.5 L68.6,452.3 L75.7,453.1 L82.9,454.0 L90.0,454.9 L97.2,455.7 L104.3,456.5 L111.5,457.0 L118.6,457.3 L125.8,457.5 L132.9,457.9 L140.0,459.1 L147.2,460.9 L154.3,463.1 L161.5,465.3 L168.6,467.1 L175.8,468.3 L182.9,468.7 L190.1,469.6 L197.2,470.5 L204.4,469.9 L211.5,468.5 L218.6,466.6 L225.8,464.6 L232.9,463.2 L240.1,462.7 L247.2,462.5 L254.4,461.9 L261.5,460.9 L268.7,459.6 L275.8,458.2 L283.0,456.6 L290.1,455.0 L297.2,453.6 L304.4,452.3 L311.5,451.3 L318.7,450.7 L325.8,450.5 L333.0,450.5 L340.1,450.3 L347.3,450.0 L354.4,449.5 L361.6,449.0 L368.7,448.4 L375.9,447.7 L383.0,446.9 L390.1,446.1 L397.3,445.3 L404.4,444.5 L411.6,443.7 L418.7,443.0 L425.9,442.3 L433.0,441.7 L440.2,441.1 L447.3,440.7 L454.5,440.4 L461.6,440.2 L468.8,440.1 L475.9,440.1 L483.0,440.0 L490.2,439.8 L497.3,439.6 L504.5,439.4 L511.6,439.1 L518.8,438.7 L525.9,438.3 L533.1,437.9 L540.2,437.5 L547.4,437.1 L554.5,436.7 L561.6,436.4 L568.8,436.0 L575.9,435.7 L583.1,435.4 L590.2,435.2 L597.4,435.1 L604.5,435.0 L611.7,434.9 L618.8,434.9 L626.0,434.9 L633.1,434.8 L640.2,434.7 L647.4,434.5 L654.5,434.4 L661.7,434.2 L668.8,434.1 L676.0,433.9 L683.1,433.7 L690.3,433.6 L697.4,433.5 L704.6,433.3 L711.7,433.3 L718.9,433.2 L726.0,433.2"/>
+<path class="g-dew" d="M40.0,86.0 L47.1,85.8 L54.3,85.4 L61.4,84.6 L68.6,83.6 L75.7,82.4 L82.9,81.1 L90.0,79.7 L97.2,78.3 L104.3,77.0 L111.5,75.8 L118.6,74.8 L125.8,74.1 L132.9,73.6 L140.0,73.5 L147.2,73.8 L154.3,74.5 L161.5,75.2 L168.6,75.5 L175.8,77.2 L182.9,81.8 L190.1,88.1 L197.2,94.4 L204.4,99.0 L211.5,100.6 L218.6,100.8 L225.8,101.4 L232.9,102.4 L240.1,103.5 L247.2,104.8 L254.4,106.1 L261.5,107.3 L268.7,108.2 L275.8,108.8 L283.0,109.0 L290.1,109.1 L297.2,109.5 L304.4,110.0 L311.5,110.6 L318.7,111.0 L325.8,111.1 L333.0,111.1 L340.1,111.3 L347.3,111.5 L354.4,111.9 L361.6,112.3 L368.7,112.7 L375.9,113.2 L383.0,113.6 L390.1,114.1 L397.3,114.5 L404.4,114.8 L411.6,115.1 L418.7,115.2 L425.9,115.3 L433.0,115.3 L440.2,115.5 L447.3,115.7 L454.5,116.1 L461.6,116.5 L468.8,116.9 L475.9,117.4 L483.0,117.8 L490.2,118.3 L497.3,118.7 L504.5,119.0 L511.6,119.2 L518.8,119.4 L525.9,119.5 L533.1,119.5 L540.2,119.5 L547.4,119.6 L554.5,119.8 L561.6,119.9 L568.8,120.1 L575.9,120.3 L583.1,120.5 L590.2,120.7 L597.4,120.8 L604.5,120.9 L611.7,121.0 L618.8,121.1 L626.0,121.1 L633.1,121.2 L640.2,121.3 L647.4,121.4 L654.5,121.6 L661.7,121.8 L668.8,122.1 L676.0,122.4 L683.1,122.7 L690.3,122.9 L697.4,123.2 L704.6,123.4 L711.7,123.5 L718.9,123.6 L726.0,123.6"/>
+<line class="g-midnight" x1="211.5" y1="28" x2="211.5" y2="136"/>
+<line class="g-midnight" x1="554.5" y1="28" x2="554.5" y2="136"/>
+<line class="g-switch" x1="640.2" y1="28" x2="640.2" y2="136"/>
+<rect class="g-frame" x="40" y="28" width="686" height="108"/>
+<line class="g-midnight" x1="211.5" y1="148" x2="211.5" y2="232"/>
+<line class="g-midnight" x1="554.5" y1="148" x2="554.5" y2="232"/>
+<line class="g-switch" x1="640.2" y1="148" x2="640.2" y2="232"/>
+<rect class="g-frame" x="40" y="148" width="686" height="84"/>
+<line class="g-midnight" x1="211.5" y1="244" x2="211.5" y2="304"/>
+<line class="g-midnight" x1="554.5" y1="244" x2="554.5" y2="304"/>
+<line class="g-switch" x1="640.2" y1="244" x2="640.2" y2="304"/>
+<rect class="g-frame" x="40" y="244" width="686" height="60"/>
+<line class="g-midnight" x1="211.5" y1="316" x2="211.5" y2="404"/>
+<line class="g-midnight" x1="554.5" y1="316" x2="554.5" y2="404"/>
+<line class="g-switch" x1="640.2" y1="316" x2="640.2" y2="404"/>
+<rect class="g-frame" x="40" y="316" width="686" height="88"/>
+<line class="g-midnight" x1="211.5" y1="416" x2="211.5" y2="484"/>
+<line class="g-midnight" x1="554.5" y1="416" x2="554.5" y2="484"/>
+<line class="g-switch" x1="640.2" y1="416" x2="640.2" y2="484"/>
+<rect class="g-frame" x="40" y="416" width="686" height="68"/>
+<line class="g-now" x1="82.9" y1="24" x2="82.9" y2="484"/>
+<path class="g-now-mark" d="M78.9,19h8l-4,6z"/>
+</g>
+<path class="g-temp draw" pathLength="1" d="M40.0,56.7 L47.1,56.0 L54.3,54.1 L61.4,51.5 L68.6,48.9 L75.7,47.0 L82.9,46.3 L90.0,46.8 L97.2,48.1 L104.3,50.1 L111.5,52.5 L118.6,54.9 L125.8,57.0 L132.9,58.3 L140.0,58.8 L147.2,60.0 L154.3,63.0 L161.5,66.0 L168.6,67.2 L175.8,68.9 L182.9,73.5 L190.1,79.7 L197.2,86.0 L204.4,90.6 L211.5,92.3 L218.6,92.7 L225.8,93.8 L232.9,95.5 L240.1,97.6 L247.2,100.0 L254.4,102.4 L261.5,104.6 L268.7,106.3 L275.8,107.4 L283.0,107.7 L290.1,107.1 L297.2,105.4 L304.4,103.1 L311.5,100.8 L318.7,99.2 L325.8,98.5 L333.0,98.3 L340.1,97.4 L347.3,96.0 L354.4,94.2 L361.6,92.0 L368.7,89.6 L375.9,87.0 L383.0,84.5 L390.1,82.1 L397.3,79.9 L404.4,78.1 L411.6,76.7 L418.7,75.8 L425.9,75.5 L433.0,76.1 L440.2,77.7 L447.3,80.1 L454.5,82.9 L461.6,85.7 L468.8,88.0 L475.9,89.6 L483.0,90.2 L490.2,90.3 L497.3,90.8 L504.5,91.7 L511.6,92.8 L518.8,94.2 L525.9,95.8 L533.1,97.6 L540.2,99.6 L547.4,101.6 L554.5,103.8 L561.6,105.9 L568.8,108.0 L575.9,109.9 L583.1,111.8 L590.2,113.4 L597.4,114.8 L604.5,115.9 L611.7,116.7 L618.8,117.2 L626.0,117.4 L633.1,116.7 L640.2,114.8 L647.4,112.1 L654.5,109.5 L661.7,107.6 L668.8,106.9 L676.0,106.3 L683.1,104.5 L690.3,101.7 L697.4,98.5 L704.6,95.3 L711.7,92.6 L718.9,90.8 L726.0,90.2"/>
+<g class="scrub" display="none">
+<line x1="0" x2="0" y1="0" y2="0"/>
+<g class="scrub-label"><rect height="18" rx="4"/><text></text></g>
+<g class="scrub-label"><rect height="18" rx="4"/><text></text></g>
+<g class="scrub-label"><rect height="18" rx="4"/><text></text></g>
+<g class="scrub-label"><rect height="18" rx="4"/><text></text></g>
+<g class="scrub-label"><rect height="18" rx="4"/><text></text></g>
+</g>
+</svg>
 </div>
-<div class="shots shots-ipad">
-<img src="assets/screenshots/en/ipad-1.jpg" alt="Forecast chart on iPad" width="900" height="675" loading="lazy">
-<img src="assets/screenshots/en/ipad-2.jpg" alt="Values for the selected hour on iPad" width="900" height="675" loading="lazy">
+</div>
+<figcaption class="narrow-only">Swipe the chart sideways to see the second day.</figcaption>
+</figure>
+</section>
+<svg class="ribbon" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<path class="ribbon-ground" d="M-10.0,26.5 L5.2,26.0 L20.4,24.9 L35.6,23.2 L50.8,21.6 L66.0,20.4 L81.2,20.0 L96.5,20.3 L111.7,21.1 L126.9,22.4 L142.1,23.9 L157.3,25.4 L172.5,26.6 L187.7,27.5 L202.9,27.8 L218.1,28.5 L233.3,30.4 L248.5,32.2 L263.8,32.9 L279.0,34.0 L294.2,36.8 L309.4,40.7 L324.6,44.6 L339.8,47.4 L355.0,48.5 L370.2,48.7 L385.4,49.4 L400.6,50.4 L415.8,51.8 L431.0,53.3 L446.2,54.7 L461.5,56.1 L476.7,57.1 L491.9,57.8 L507.1,58.0 L522.3,57.7 L537.5,56.6 L552.7,55.2 L567.9,53.8 L583.1,52.7 L598.3,52.4 L613.5,52.2 L628.8,51.6 L644.0,50.8 L659.2,49.7 L674.4,48.3 L689.6,46.8 L704.8,45.2 L720.0,43.7 L735.2,42.1 L750.4,40.8 L765.6,39.7 L780.8,38.8 L796.0,38.3 L811.2,38.1 L826.5,38.5 L841.7,39.4 L856.9,40.9 L872.1,42.6 L887.3,44.4 L902.5,45.8 L917.7,46.8 L932.9,47.2 L948.1,47.3 L963.3,47.6 L978.5,48.1 L993.8,48.8 L1009.0,49.6 L1024.2,50.6 L1039.4,51.8 L1054.6,53.0 L1069.8,54.3 L1085.0,55.6 L1100.2,56.9 L1115.4,58.2 L1130.6,59.4 L1145.8,60.5 L1161.0,61.5 L1176.2,62.4 L1191.5,63.1 L1206.7,63.6 L1221.9,63.9 L1237.1,64.0 L1252.3,63.6 L1267.5,62.4 L1282.7,60.8 L1297.9,59.1 L1313.1,58.0 L1328.3,57.5 L1343.5,57.1 L1358.8,56.0 L1374.0,54.3 L1389.2,52.4 L1404.4,50.4 L1419.6,48.7 L1434.8,47.6 L1450.0,47.2 V80 H-10 Z"/>
+<path d="M-10.0,26.5 L5.2,26.0 L20.4,24.9 L35.6,23.2 L50.8,21.6 L66.0,20.4 L81.2,20.0 L96.5,20.3 L111.7,21.1 L126.9,22.4 L142.1,23.9 L157.3,25.4 L172.5,26.6 L187.7,27.5 L202.9,27.8 L218.1,28.5 L233.3,30.4 L248.5,32.2 L263.8,32.9 L279.0,34.0 L294.2,36.8 L309.4,40.7 L324.6,44.6 L339.8,47.4 L355.0,48.5 L370.2,48.7 L385.4,49.4 L400.6,50.4 L415.8,51.8 L431.0,53.3 L446.2,54.7 L461.5,56.1 L476.7,57.1 L491.9,57.8 L507.1,58.0 L522.3,57.7 L537.5,56.6 L552.7,55.2 L567.9,53.8 L583.1,52.7 L598.3,52.4 L613.5,52.2 L628.8,51.6 L644.0,50.8 L659.2,49.7 L674.4,48.3 L689.6,46.8 L704.8,45.2 L720.0,43.7 L735.2,42.1 L750.4,40.8 L765.6,39.7 L780.8,38.8 L796.0,38.3 L811.2,38.1 L826.5,38.5 L841.7,39.4 L856.9,40.9 L872.1,42.6 L887.3,44.4 L902.5,45.8 L917.7,46.8 L932.9,47.2 L948.1,47.3 L963.3,47.6 L978.5,48.1 L993.8,48.8 L1009.0,49.6 L1024.2,50.6 L1039.4,51.8 L1054.6,53.0 L1069.8,54.3 L1085.0,55.6 L1100.2,56.9 L1115.4,58.2 L1130.6,59.4 L1145.8,60.5 L1161.0,61.5 L1176.2,62.4 L1191.5,63.1 L1206.7,63.6 L1221.9,63.9 L1237.1,64.0 L1252.3,63.6 L1267.5,62.4 L1282.7,60.8 L1297.9,59.1 L1313.1,58.0 L1328.3,57.5 L1343.5,57.1 L1358.8,56.0 L1374.0,54.3 L1389.2,52.4 L1404.4,50.4 L1419.6,48.7 L1434.8,47.6 L1450.0,47.2"/>
+</svg>
+</div>
+
+<section class="band b-read" id="read" aria-labelledby="read-h">
+<div class="wrap">
+<h2 id="read-h">Read the day in one look</h2>
+<p class="lede">Five panels share one time axis, so everything that happens at nine in the evening sits on one vertical line. Here is the same chart again, with six things worth noticing.</p>
+<figure class="read-figure">
+<div class="chart-card">
+<div class="chart-scroll" tabindex="0" role="group" aria-label="Example chart with six numbered marks, explained in the list below">
+<svg class="mg" viewBox="0 0 760 500" role="img" aria-label="The example meteogram with marks 1 to 6: the night band, the rain bars, the dew point meeting the temperature, the gust peak, the pressure minimum and the model switch line.">
+<use href="#mg-body"/>
+<path class="g-temp" d="M40.0,56.7 L47.1,56.0 L54.3,54.1 L61.4,51.5 L68.6,48.9 L75.7,47.0 L82.9,46.3 L90.0,46.8 L97.2,48.1 L104.3,50.1 L111.5,52.5 L118.6,54.9 L125.8,57.0 L132.9,58.3 L140.0,58.8 L147.2,60.0 L154.3,63.0 L161.5,66.0 L168.6,67.2 L175.8,68.9 L182.9,73.5 L190.1,79.7 L197.2,86.0 L204.4,90.6 L211.5,92.3 L218.6,92.7 L225.8,93.8 L232.9,95.5 L240.1,97.6 L247.2,100.0 L254.4,102.4 L261.5,104.6 L268.7,106.3 L275.8,107.4 L283.0,107.7 L290.1,107.1 L297.2,105.4 L304.4,103.1 L311.5,100.8 L318.7,99.2 L325.8,98.5 L333.0,98.3 L340.1,97.4 L347.3,96.0 L354.4,94.2 L361.6,92.0 L368.7,89.6 L375.9,87.0 L383.0,84.5 L390.1,82.1 L397.3,79.9 L404.4,78.1 L411.6,76.7 L418.7,75.8 L425.9,75.5 L433.0,76.1 L440.2,77.7 L447.3,80.1 L454.5,82.9 L461.6,85.7 L468.8,88.0 L475.9,89.6 L483.0,90.2 L490.2,90.3 L497.3,90.8 L504.5,91.7 L511.6,92.8 L518.8,94.2 L525.9,95.8 L533.1,97.6 L540.2,99.6 L547.4,101.6 L554.5,103.8 L561.6,105.9 L568.8,108.0 L575.9,109.9 L583.1,111.8 L590.2,113.4 L597.4,114.8 L604.5,115.9 L611.7,116.7 L618.8,117.2 L626.0,117.4 L633.1,116.7 L640.2,114.8 L647.4,112.1 L654.5,109.5 L661.7,107.6 L668.8,106.9 L676.0,106.3 L683.1,104.5 L690.3,101.7 L697.4,98.5 L704.6,95.3 L711.7,92.6 L718.9,90.8 L726.0,90.2"/>
+<g class="g-marker" transform="translate(257.2 44.0)"><circle r="10"/><text y="4.5" text-anchor="middle">1</text></g>
+<g class="g-marker" transform="translate(220.1 183.2)"><circle r="10"/><text y="4.5" text-anchor="middle">2</text></g>
+<g class="g-marker" transform="translate(285.8 91.7)"><circle r="10"/><text y="4.5" text-anchor="middle">3</text></g>
+<g class="g-marker" transform="translate(205.8 333.1)"><circle r="10"/><text y="4.5" text-anchor="middle">4</text></g>
+<g class="g-marker" transform="translate(197.2 453.5)"><circle r="10"/><text y="4.5" text-anchor="middle">5</text></g>
+<g class="g-marker" transform="translate(660.3 44.0)"><circle r="10"/><text y="4.5" text-anchor="middle">6</text></g>
+</svg>
+</div>
+</div>
+<p class="narrow-only swipe-note muted">Swipe the chart sideways to see all six marks.</p>
+<ul class="legend" aria-label="Legend">
+<li><svg viewBox="0 0 26 12" aria-hidden="true" focusable="false"><path class="g-temp" d="M2,6H24"/></svg>Temperature</li>
+<li><svg viewBox="0 0 26 12" aria-hidden="true" focusable="false"><path class="g-dew" d="M2,6H24"/></svg>Dew point</li>
+<li><svg viewBox="0 0 26 12" aria-hidden="true" focusable="false"><rect class="g-rain" x="4" y="1" width="7" height="10"/><rect class="g-rain" x="14" y="5" width="7" height="6"/></svg>Rain</li>
+<li><svg viewBox="0 0 26 12" aria-hidden="true" focusable="false"><path class="g-prob" d="M2,6H24"/></svg>Chance of precipitation</li>
+<li><svg viewBox="0 0 26 12" aria-hidden="true" focusable="false"><rect class="g-cloud-high" x="2" y="0" width="22" height="3"/><rect class="g-cloud-mid" x="2" y="4.5" width="22" height="3"/><rect class="g-cloud-low" x="2" y="9" width="22" height="3"/></svg>High, mid and low cloud</li>
+<li><svg viewBox="0 0 26 12" aria-hidden="true" focusable="false"><path class="g-wind" d="M2,6H24"/></svg>Wind</li>
+<li><svg viewBox="0 0 26 12" aria-hidden="true" focusable="false"><path class="g-gust" d="M2,6H24"/></svg>Gusts</li>
+<li><svg viewBox="0 0 26 12" aria-hidden="true" focusable="false"><path class="g-pres" d="M2,6H24"/></svg>Pressure</li>
+</ul>
+</figure>
+<ol class="callouts">
+<li>The darker background marks night, from sunset to sunrise.</li>
+<li>A filled bar is the rain that falls in that hour, in millimetres. The line over a light area is the chance of precipitation, read on the 0 to 100 percent scale at the right edge.</li>
+<li>The dashed line is the dew point: the closer it comes to the solid temperature line, the more humid the air, and where the two meet, fog or dew is likely.</li>
+<li>The dashed line is the gusts, the strongest short bursts of wind. The arrows point where the wind blows: an arrow pointing right is a west wind.</li>
+<li>Falling pressure often means the weather is getting worse, and rising pressure that it is improving.</li>
+<li>A dashed vertical line marks the hour where the forecast switches to another weather model.</li>
+</ol>
 </div>
 </section>
-<section class="next">
-<h2>Coming next</h2>
-<p class="muted">Planned, in this order. Plans can change.</p>
-<ul class="list">
-<li>Smaller improvements based on your feedback.</li>
+
+<section class="band b-places" id="places" aria-label="Places and widgets">
+<div class="wrap pair">
+<div class="map">
+<h2>Any place</h2>
+<p>Search for a town, save favorites, or drop a pin anywhere on the map.</p>
+<figure><img src="assets/screenshots/en/map.jpg" alt="Choosing a point on the map: a pin on the map, with its coordinates shown below." width="600" height="990" loading="lazy"></figure>
+</div>
+<div class="widget">
+<h2>On your Home Screen</h2>
+<p>The chart also comes as a widget for the Home Screen and the Lock Screen, and in StandBy. A saved map point can have its own widget.</p>
+<figure><img src="assets/screenshots/en/widget.jpg" alt="Large Home Screen widget with the temperature line, cloud lanes and wind for the next two days." width="512" height="534" loading="lazy"></figure>
+</div>
+</div>
+</section>
+
+<section class="band b-sources" id="sources" aria-labelledby="sources-h">
+<div class="wrap split even">
+<div>
+<h2 id="sources-h">It shows its sources</h2>
+<p>A forecast is the output of a weather model, and models differ. Meteogram tells you which one you are looking at, for every hour.</p>
+<ul class="points">
+<li><strong>Auto</strong> In Auto mode the app uses the best available model for each hour, and a dashed line marks the hour where it switches to another one.</li>
+<li><strong>One model</strong> Prefer a single model? Choose it in Settings. The chart then shows no switch lines.</li>
+<li><strong>Two models</strong> Lay two models on one chart. A band under it shows, day by day, how closely they agree.</li>
 </ul>
+<p class="models muted">Models include ICON-D2, ICON-EU, HARMONIE AROME Europe, AROME Austria, ECMWF IFS and ECMWF AIFS. The data comes from <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0).</p>
+</div>
+<figure class="shot">
+<div class="figure-card">
+<svg class="figure-svg" viewBox="0 0 560 210" role="img" aria-labelledby="cmp-cap"><rect class="g-panel" x="34" y="14" width="514" height="136"/><rect class="g-night" x="92.7" y="14" width="29.4" height="136"/><rect class="g-night" x="166.2" y="14" width="29.4" height="136"/><rect class="g-night" x="239.6" y="14" width="29.4" height="136"/><rect class="g-night" x="313.0" y="14" width="29.4" height="136"/><rect class="g-night" x="386.5" y="14" width="29.4" height="136"/><rect class="g-night" x="459.9" y="14" width="29.4" height="136"/><rect class="g-night" x="533.3" y="14" width="14.7" height="136"/><rect class="g-night" x="34" y="14" width="14.7" height="136"/><line class="g-grid" x1="34" y1="127.3" x2="548" y2="127.3"/><text class="g-num" x="28" y="131.3" text-anchor="end">5</text><line class="g-grid" x1="34" y1="89.6" x2="548" y2="89.6"/><text class="g-num" x="28" y="93.6" text-anchor="end">10</text><line class="g-grid" x1="34" y1="51.8" x2="548" y2="51.8"/><text class="g-num" x="28" y="55.8" text-anchor="end">15</text><text class="g-unit" x="39" y="27">°C</text><path class="g-model-b" d="M34.0,97.1 L40.1,94.0 L46.2,85.4 L52.4,73.7 L58.5,62.0 L64.6,53.4 L70.7,50.3 L76.8,53.8 L83.0,63.5 L89.1,76.7 L95.2,89.9 L101.3,99.6 L107.4,103.2 L113.5,99.4 L119.7,89.2 L125.8,75.2 L131.9,61.2 L138.0,51.0 L144.1,47.2 L150.3,50.4 L156.4,59.0 L162.5,70.7 L168.6,82.4 L174.7,91.0 L180.9,94.1 L187.0,90.7 L193.1,81.6 L199.2,69.2 L205.3,56.7 L211.5,47.6 L217.6,44.2 L223.7,47.0 L229.8,54.4 L235.9,64.6 L242.0,74.8 L248.2,82.3 L254.3,85.0 L260.4,81.4 L266.5,71.4 L272.6,57.8 L278.8,44.2 L284.9,34.3 L291.0,30.6 L297.1,33.6 L303.2,41.6 L309.4,52.5 L315.5,63.5 L321.6,71.5 L327.7,74.4 L333.8,71.7 L340.0,64.1 L346.1,53.7 L352.2,43.3 L358.3,35.7 L364.4,32.9 L370.5,36.2 L376.7,45.2 L382.8,57.4 L388.9,69.7 L395.0,78.7 L401.1,82.0 L407.3,79.5 L413.4,72.6 L419.5,63.1 L425.6,53.7 L431.7,46.8 L437.9,44.2 L444.0,47.5 L450.1,56.5 L456.2,68.8 L462.3,81.1 L468.5,90.0 L474.6,93.3 L480.7,90.5 L486.8,82.9 L492.9,72.6 L499.0,62.2 L505.2,54.6 L511.3,51.8 L517.4,54.8 L523.5,63.1 L529.6,74.4 L535.8,85.8 L541.9,94.1 L548.0,97.1"/><path class="g-temp" d="M34.0,97.1 L40.1,94.1 L46.2,85.8 L52.4,74.4 L58.5,63.1 L64.6,54.8 L70.7,51.8 L76.8,55.3 L83.0,65.0 L89.1,78.2 L95.2,91.4 L101.3,101.1 L107.4,104.7 L113.5,100.6 L119.7,89.6 L125.8,74.4 L131.9,59.3 L138.0,48.3 L144.1,44.2 L150.3,47.8 L156.4,57.4 L162.5,70.7 L168.6,83.9 L174.7,93.6 L180.9,97.1 L187.0,93.1 L193.1,82.0 L199.2,66.9 L205.3,51.8 L211.5,40.7 L217.6,36.7 L223.7,40.2 L229.8,49.9 L235.9,63.1 L242.0,76.3 L248.2,86.0 L254.3,89.6 L260.4,86.5 L266.5,78.2 L272.6,66.9 L278.8,55.6 L284.9,47.3 L291.0,44.2 L297.1,47.8 L303.2,57.4 L309.4,70.7 L315.5,83.9 L321.6,93.6 L327.7,97.1 L333.8,95.1 L340.0,89.6 L346.1,82.0 L352.2,74.4 L358.3,68.9 L364.4,66.9 L370.5,70.4 L376.7,80.1 L382.8,93.3 L388.9,106.6 L395.0,116.2 L401.1,119.8 L407.3,117.2 L413.4,110.3 L419.5,100.9 L425.6,91.4 L431.7,84.5 L437.9,82.0 L444.0,85.0 L450.1,93.3 L456.2,104.7 L462.3,116.0 L468.5,124.3 L474.6,127.3 L480.7,123.8 L486.8,114.1 L492.9,100.9 L499.0,87.7 L505.2,78.0 L511.3,74.4 L517.4,77.5 L523.5,85.8 L529.6,97.1 L535.8,108.4 L541.9,116.7 L548.0,119.8"/><rect class="g-frame" x="34" y="14" width="514" height="136"/><rect class="g-agree" opacity="1" x="35.5" y="160" width="70.4" height="14" rx="3"/><rect class="g-agree-frame" x="35.5" y="160" width="70.4" height="14" rx="3"/><text class="g-num" x="70.7" y="192" text-anchor="middle">1</text><rect class="g-agree" opacity="1" x="108.9" y="160" width="70.4" height="14" rx="3"/><rect class="g-agree-frame" x="108.9" y="160" width="70.4" height="14" rx="3"/><text class="g-num" x="144.1" y="192" text-anchor="middle">2</text><rect class="g-agree" opacity="0.9" x="182.4" y="160" width="70.4" height="14" rx="3"/><rect class="g-agree-frame" x="182.4" y="160" width="70.4" height="14" rx="3"/><text class="g-num" x="217.6" y="192" text-anchor="middle">3</text><rect class="g-agree" opacity="0.7" x="255.8" y="160" width="70.4" height="14" rx="3"/><rect class="g-agree-frame" x="255.8" y="160" width="70.4" height="14" rx="3"/><text class="g-num" x="291.0" y="192" text-anchor="middle">4</text><rect class="g-agree" opacity="0.35" x="329.2" y="160" width="70.4" height="14" rx="3"/><rect class="g-agree-frame" x="329.2" y="160" width="70.4" height="14" rx="3"/><text class="g-num" x="364.4" y="192" text-anchor="middle">5</text><rect class="g-agree" opacity="0.3" x="402.6" y="160" width="70.4" height="14" rx="3"/><rect class="g-agree-frame" x="402.6" y="160" width="70.4" height="14" rx="3"/><text class="g-num" x="437.9" y="192" text-anchor="middle">6</text><rect class="g-agree" opacity="0.45" x="476.1" y="160" width="70.4" height="14" rx="3"/><rect class="g-agree-frame" x="476.1" y="160" width="70.4" height="14" rx="3"/><text class="g-num" x="511.3" y="192" text-anchor="middle">7</text></svg>
+</div>
+<figcaption id="cmp-cap">
+<span class="key">
+<span><svg viewBox="0 0 26 12" aria-hidden="true" focusable="false"><path class="g-temp" d="M2,6H24"/></svg>First model</span>
+<span><svg viewBox="0 0 26 12" aria-hidden="true" focusable="false"><path class="g-model-b" d="M2,6H24"/></svg>Second model</span>
+<span><svg viewBox="0 0 26 12" aria-hidden="true" focusable="false"><rect class="g-agree" x="2" y="1" width="22" height="10" rx="3"/></svg>Daily agreement</span>
+</span>
+A drawing of the idea, not a screenshot: two models agree for three days, then part ways.
+</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="band b-facts" id="facts" aria-labelledby="facts-h">
+<div class="wrap night">
+<h2 id="facts-h">Other features</h2>
+<dl class="facts">
+<div><dt>Units</dt><dd>°C or °F, millimetres or inches, hPa or inHg. Wind in km/h, m/s, mph, knots or Beaufort.</dd></div>
+<div><dt>Panels</dt><dd>Choose which panels and lines the chart shows.</dd></div>
+<div><dt>Offline</dt><dd>The latest forecast is saved on your device, so it opens at once and works without a connection.</dd></div>
+<div><dt>Sharing</dt><dd>Send the chart as an image, with its data sources on it.</dd></div>
+<div><dt>Accessibility</dt><dd>VoiceOver reads the chart hour by hour. Dynamic Type, light and dark mode.</dd></div>
+<div><dt>Devices</dt><dd>iPhone and iPad, with more hours on the wider screen.</dd></div>
+<div><dt>Languages</dt><dd>16 languages available.</dd></div>
+<div><dt>Readout</dt><dd>Touch the chart to read the exact values for any hour.</dd></div>
+</dl>
+</div>
+</section>
+
+<div class="evening">
+<section class="band b-free" id="free" aria-labelledby="free-h">
+<div class="wrap night">
+<div class="note">
+<h2 id="free-h">Free, no catch</h2>
+<p>I build Meteogram on my own. It is free, every feature of it, with no ads and no account, and the app does not track you.</p>
+<p>Your location is used only to fetch the forecast, and only when you tap My location.</p>
+<p class="sign">The details are in the <a href="privacy">privacy policy</a>. Questions go to the <a href="support">support page</a>.</p>
+<a class="badge" href="https://apps.apple.com/app/id6838388566"><img src="assets/badges/en-US.svg" alt="Download on the App Store" width="156" height="52"></a>
+</div>
+</div>
+</section>
+
+<section class="band b-faq" id="faq" aria-labelledby="faq-h">
+<div class="wrap night">
+<h2 id="faq-h">Questions</h2>
+<div class="faq">
+<details>
+<summary>What is a meteogram?</summary>
+<p>A chart that draws several weather values over the same hours, one panel above the other. Meteorologists have used it for decades because it shows how the values move together: the pressure falls, the wind turns, the rain starts.</p>
+</details>
+<details>
+<summary>Where does the data come from?</summary>
+<p>From Open-Meteo.com, which publishes the forecasts of several national weather services’ models under the CC BY 4.0 license. The app names the model behind each hour.</p>
+</details>
+<details>
+<summary>How far ahead does it go?</summary>
+<p>Seven days, hour by hour. Further ahead some models report only every three or six hours; the chart tints those hours and says so.</p>
+</details>
+<details>
+<summary>Why do two models disagree?</summary>
+<p>Each model computes the atmosphere on its own grid, from its own starting data. Close to now they usually agree; a few days out they can part ways. That is why the app lets you compare two of them on one chart.</p>
+</details>
+<details>
+<summary>Does it work outside Europe?</summary>
+<p>Yes. The high-resolution regional models cover Europe; elsewhere the forecast comes from global models such as ECMWF IFS, with less local detail.</p>
+</details>
+<details>
+<summary>What data does the app collect?</summary>
+<p>The app has no account, no ads and no analytics. To fetch a forecast it sends the coordinates of the place to the forecast service. The <a href="privacy">privacy policy</a> lists everything, including the cookie-free visit counter on this website.</p>
+</details>
+<details>
+<summary>What is the in-app purchase?</summary>
+<p>It is an optional tip. It unlocks nothing.</p>
+</details>
+<details>
+<summary>Is there a version for Android, Apple Watch or Mac?</summary>
+<p>No. Meteogram is for iPhone and iPad.</p>
+</details>
+</div>
+</div>
+</section>
+</div>
+
+<section class="band b-close" id="close" aria-labelledby="close-h">
+<div class="wrap night close">
+<h2 id="close-h">Seven days, hour by hour</h2>
+<a class="badge" href="https://apps.apple.com/app/id6838388566"><img src="assets/badges/en-US.svg" alt="Download on the App Store" width="156" height="52"></a>
+</div>
+<svg class="ribbon" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+<path d="M-10.0,26.5 L5.2,26.0 L20.4,24.9 L35.6,23.2 L50.8,21.6 L66.0,20.4 L81.2,20.0 L96.5,20.3 L111.7,21.1 L126.9,22.4 L142.1,23.9 L157.3,25.4 L172.5,26.6 L187.7,27.5 L202.9,27.8 L218.1,28.5 L233.3,30.4 L248.5,32.2 L263.8,32.9 L279.0,34.0 L294.2,36.8 L309.4,40.7 L324.6,44.6 L339.8,47.4 L355.0,48.5 L370.2,48.7 L385.4,49.4 L400.6,50.4 L415.8,51.8 L431.0,53.3 L446.2,54.7 L461.5,56.1 L476.7,57.1 L491.9,57.8 L507.1,58.0 L522.3,57.7 L537.5,56.6 L552.7,55.2 L567.9,53.8 L583.1,52.7 L598.3,52.4 L613.5,52.2 L628.8,51.6 L644.0,50.8 L659.2,49.7 L674.4,48.3 L689.6,46.8 L704.8,45.2 L720.0,43.7 L735.2,42.1 L750.4,40.8 L765.6,39.7 L780.8,38.8 L796.0,38.3 L811.2,38.1 L826.5,38.5 L841.7,39.4 L856.9,40.9 L872.1,42.6 L887.3,44.4 L902.5,45.8 L917.7,46.8 L932.9,47.2 L948.1,47.3 L963.3,47.6 L978.5,48.1 L993.8,48.8 L1009.0,49.6 L1024.2,50.6 L1039.4,51.8 L1054.6,53.0 L1069.8,54.3 L1085.0,55.6 L1100.2,56.9 L1115.4,58.2 L1130.6,59.4 L1145.8,60.5 L1161.0,61.5 L1176.2,62.4 L1191.5,63.1 L1206.7,63.6 L1221.9,63.9 L1237.1,64.0 L1252.3,63.6 L1267.5,62.4 L1282.7,60.8 L1297.9,59.1 L1313.1,58.0 L1328.3,57.5 L1343.5,57.1 L1358.8,56.0 L1374.0,54.3 L1389.2,52.4 L1404.4,50.4 L1419.6,48.7 L1434.8,47.6 L1450.0,47.2"/>
+</svg>
 </section>
 </main>
-<footer class="wrap">
-<p><a href="privacy">Privacy policy</a> · <a href="support">Support</a> · <a href="changelog">What's new</a></p>
+
+<footer class="b-foot">
+<div class="wrap night">
+<ul class="foot-links">
+<li><a href="support">Support</a></li>
+<li><a href="privacy">Privacy policy</a></li>
+<li><a href="changelog">What’s new</a></li>
+</ul>
+<h2>Language</h2>
+<ul class="foot-langs">
+<li><a href="./" hreflang="en-US" lang="en-US" aria-current="page">English (US)</a></li>
+<li><a href="en-gb/" hreflang="en-GB" lang="en-GB">English (UK)</a></li>
+<li><a href="pl/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="de/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="fr/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="it/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="es/" hreflang="es" lang="es">Español</a></li>
+<li><a href="pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="nb/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="sv/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="cs/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="sk/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="hu/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="ro/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="nl/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="da/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="fi/" hreflang="fi" lang="fi">Suomi</a></li>
+</ul>
 <p>Weather data: <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0)</p>
 <p lang="en">Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+</div>
 </footer>
+
 </body>
 </html>

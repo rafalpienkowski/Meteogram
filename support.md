@@ -133,4 +133,4 @@ Meteogramissa ei ole tiliä, joten millään palvelimella ei ole mitään nollat
 
 Sovelluksen tietojenkäsittely on kuvattu [tietosuojakäytännössä](privacy.md).
 
-[Home / Strona główna / Startseite](index.md)
+[Home / Strona główna / Startseite](./)
