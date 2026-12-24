@@ -304,6 +304,16 @@ figcaption { margin-top: 0.75rem; font-size: 0.95rem; color: var(--fg); }
   .read-shot img { width: clamp(14rem, 19vw, 17rem); }
 }
 
+/* ---------- What's new: the latest version in a few lines (between Read and Places) ---------- */
+.b-new { background: var(--bg-day); padding-block: clamp(2.5rem, 1.75rem + 3vw, 4rem); }
+.b-new .wrap { display: grid; gap: 1.25rem var(--gutter); }
+.b-new h2 { font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.15rem); }
+.new-version { margin-top: 0.5rem; color: var(--muted); }
+.b-new ul { margin: 0; padding-inline-start: 1.25rem; max-width: var(--measure-lede); }
+.b-new li + li { margin-top: 0.35rem; }
+.new-more a { display: inline-flex; align-items: center; min-height: 44px; margin-top: 0.5rem; font-weight: 600; }
+@media (min-width: 52rem) { .b-new .wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
+
 /* ---------- Places and widgets (light band after Read, before the sources) ---------- */
 .b-places { background: var(--bg-dusk-1); }
 .pair { display: grid; gap: 3rem var(--gutter); }
@@ -421,25 +431,23 @@ main > table { display: block; border-collapse: collapse; }
 main > table :is(th, td) { padding: 0.4rem 0.75rem 0.4rem 0; border-bottom: 1px solid var(--rule); text-align: start; vertical-align: top; }
 main > .badge { margin-inline-start: calc(var(--gutter) - 13px); }
 
-/* ---------- Changelog only: two language blocks, the latest version with its screenshot, older ones as rows ---------- */
-.news { padding-bottom: 1rem; }
-.news + .news { margin-top: 3rem; padding-top: 3rem; border-top: 1px solid var(--rule); }
-.news :is(h1, .news-title) { font-size: clamp(2.2rem, 1.6rem + 2.4vw, 3.4rem); line-height: 1.05; }
-.news-langs { display: flex; gap: 0 1.5rem; margin: 0.75rem 0 0; padding: 0; list-style: none; }
-.news-langs a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
-.news-langs a[aria-current] { color: var(--fg); text-decoration: none; }
+/* ---------- Version history (layout changelog): the latest version with its screenshot, older ones as rows ---------- */
+.crumbs ol { display: flex; flex-wrap: wrap; margin: 0 0 0.75rem; padding: 0; list-style: none; }
+.crumbs li { display: inline-flex; align-items: center; color: var(--muted); }
+.crumbs li + li::before { content: "/"; margin-inline: 0.6rem; }
+.crumbs a { display: inline-flex; align-items: center; min-height: 44px; }
+.news h1 { font-size: clamp(2.2rem, 1.6rem + 2.4vw, 3.4rem); line-height: 1.05; }
 .news-date { color: var(--muted); }
 .news-latest { display: grid; gap: 2rem clamp(2rem, 6vw, 5rem); margin-block: 2rem 3rem; }
-.news-latest :is(h2, h3) { font-size: clamp(1.7rem, 1.2rem + 2.1vw, 2.75rem); line-height: 1.1; }
+.news-latest h2 { font-size: clamp(1.7rem, 1.2rem + 2.1vw, 2.75rem); line-height: 1.1; }
 .news-latest .news-date { margin-top: 0.5rem; }
 .news-latest p:not(.news-date, :has(img)) { margin-top: 1.25rem; font-size: 1.2rem; line-height: 1.5; max-width: var(--measure-lede); }
 .news-latest ul { margin: 1.25rem 0 0; padding-inline-start: 1.25rem; max-width: var(--measure-lede); }
 .news-latest img { width: min(100%, 17rem); border: 1px solid var(--rule); border-radius: 12px; }
 .news-item { padding-block: 1.5rem; border-top: 1px solid var(--rule); }
-.news-item :is(h2, h3) { font-size: 1.3rem; line-height: 1.2; }
+.news-item h2 { font-size: 1.3rem; line-height: 1.2; }
 .news-item ul { margin: 0.75rem 0 0; padding-inline-start: 1.25rem; max-width: var(--measure-prose); }
-.news li + li { margin-top: 0.35rem; }
-.news-langs li + li { margin-top: 0; }
+.news ul li + li { margin-top: 0.35rem; }
 @media (min-width: 48rem) {
   .news-latest { grid-template-columns: minmax(0, 1fr) auto; align-items: start; }
   .news-latest img { width: 17rem; }

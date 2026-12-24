@@ -1,0 +1,63 @@
+{% assign langs = "en,/,English|pl,/pl/,Polski|de,/de/,Deutsch|fr,/fr/,Français|it,/it/,Italiano|es,/es/,Español|pt-BR,/pt-br/,Português (Brasil)|nb,/nb/,Norsk bokmål|sv,/sv/,Svenska|cs,/cs/,Čeština|sk,/sk/,Slovenčina|hu,/hu/,Magyar|ro,/ro/,Română|nl,/nl/,Nederlands|da,/da/,Dansk|fi,/fi/,Suomi" | split: "|" -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }}</title>
+<link rel="canonical" href="https://meteogram.dev{{ page.home }}changelog">
+{% for item in langs %}{% assign l = item | split: "," %}<link rel="alternate" hreflang="{{ l[0] }}" href="https://meteogram.dev{{ l[1] }}changelog">
+{% endfor %}<link rel="alternate" hreflang="x-default" href="https://meteogram.dev/changelog">
+{% if page.lang == "en" %}<script>
+/* The Polish text used to be on this page: old links to #polski and #wersja-… go to the Polish page. */
+if (/^#(polski|co-nowego|wersja-\d+)$/.test(location.hash)) {
+  location.replace("/pl/changelog" + (location.hash.indexOf("#wersja") === 0 ? location.hash : ""));
+}
+</script>
+{% endif %}<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/assets/icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6ce9f46a77ee417ea2d4642272cf37ef"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+<a class="skip" href="#main">{{ page.skip }}</a>
+
+<header class="top"><div class="wrap top-in">
+<a class="brand" href="{{ page.home }}"><img src="/assets/icon.png" alt="" width="36" height="36">Meteogram</a>
+<nav class="top-nav" aria-label="{{ page.site_label }}">
+<details class="lang">
+<summary><span class="visually-hidden">{{ page.language }}</span> {% for item in langs %}{% assign l = item | split: "," %}{% if l[0] == page.lang %}{{ l[2] }}{% endif %}{% endfor %}</summary>
+<ul>
+{% for item in langs %}{% assign l = item | split: "," %}<li><a href="{{ l[1] }}changelog" hreflang="{{ l[0] }}" lang="{{ l[0] }}"{% if l[0] == page.lang %} aria-current="page"{% endif %}>{{ l[2] }}</a></li>
+{% endfor %}</ul>
+</details>
+<a class="dl" href="https://apps.apple.com/app/apple-store/id6838388566?pt=129855580&amp;ct=website&amp;mt=8">{{ page.download }}</a>
+</nav>
+</div></header>
+
+<main id="main">
+<div class="wrap prose news">
+<nav class="crumbs" aria-label="Meteogram">
+<ol>
+<li><a href="{{ page.home }}">{{ page.home_label }}</a></li>
+<li><span aria-current="page">{{ page.heading }}</span></li>
+</ol>
+</nav>
+{{ content }}
+</div>
+</main>
+
+<footer class="b-foot">
+<div class="wrap night">
+<ul class="foot-links">
+<li><a href="{{ page.home }}">{{ page.home_label }}</a></li>
+<li><a href="{{ page.support_url }}">{{ page.support_label }}</a></li>
+<li><a href="{{ page.privacy_url }}">{{ page.privacy_label }}</a></li>
+</ul>
+<p>{{ page.weather_label }} <a href="https://open-meteo.com/">Open-Meteo.com</a> (CC BY 4.0)</p>
+<p lang="en">Apple, the Apple logo, iPhone and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+</div>
+</footer>
+</body>
+</html>
