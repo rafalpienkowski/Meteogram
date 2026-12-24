@@ -421,6 +421,32 @@ main > table { display: block; border-collapse: collapse; }
 main > table :is(th, td) { padding: 0.4rem 0.75rem 0.4rem 0; border-bottom: 1px solid var(--rule); text-align: start; vertical-align: top; }
 main > .badge { margin-inline-start: calc(var(--gutter) - 13px); }
 
+/* ---------- Changelog only: two language blocks, the latest version with its screenshot, older ones as rows ---------- */
+.news { padding-bottom: 1rem; }
+.news + .news { margin-top: 3rem; padding-top: 3rem; border-top: 1px solid var(--rule); }
+.news :is(h1, .news-title) { font-size: clamp(2.2rem, 1.6rem + 2.4vw, 3.4rem); line-height: 1.05; }
+.news-langs { display: flex; gap: 0 1.5rem; margin: 0.75rem 0 0; padding: 0; list-style: none; }
+.news-langs a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+.news-langs a[aria-current] { color: var(--fg); text-decoration: none; }
+.news-date { color: var(--muted); }
+.news-latest { display: grid; gap: 2rem clamp(2rem, 6vw, 5rem); margin-block: 2rem 3rem; }
+.news-latest :is(h2, h3) { font-size: clamp(1.7rem, 1.2rem + 2.1vw, 2.75rem); line-height: 1.1; }
+.news-latest .news-date { margin-top: 0.5rem; }
+.news-latest p:not(.news-date, :has(img)) { margin-top: 1.25rem; font-size: 1.2rem; line-height: 1.5; max-width: var(--measure-lede); }
+.news-latest ul { margin: 1.25rem 0 0; padding-inline-start: 1.25rem; max-width: var(--measure-lede); }
+.news-latest img { width: min(100%, 17rem); border: 1px solid var(--rule); border-radius: 12px; }
+.news-item { padding-block: 1.5rem; border-top: 1px solid var(--rule); }
+.news-item :is(h2, h3) { font-size: 1.3rem; line-height: 1.2; }
+.news-item ul { margin: 0.75rem 0 0; padding-inline-start: 1.25rem; max-width: var(--measure-prose); }
+.news li + li { margin-top: 0.35rem; }
+.news-langs li + li { margin-top: 0; }
+@media (min-width: 48rem) {
+  .news-latest { grid-template-columns: minmax(0, 1fr) auto; align-items: start; }
+  .news-latest img { width: 17rem; }
+  .news-item { display: grid; grid-template-columns: 12rem minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: var(--gutter); }
+  .news-item > ul { grid-area: 1 / 2 / span 2; margin-top: 0; }
+}
+
 /* ---------- Fonts: self-hosted variable WOFF2 subsets (SIL OFL), Google Fonts latin and latin-ext ranges ---------- */
 @font-face {
   font-family: "Fraunces";
